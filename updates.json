@@ -1,13 +1,133 @@
 {
  "items": [
   {
-   "id": "f615e45253107da3",
-   "time": "2026-11-29T02:13:13+00:00",
+   "id": "1410278321152b7d",
+   "time": "2026-11-29T14:18:33+00:00",
    "source": "The Hindu",
-   "title": "Iran urges Iraq to reject U.S. interference in cross-border trade",
-   "url": "https://www.thehindu.com/news/international/iran-urges-iraq-to-reject-us-interference-in-cross-border-trade/article71756783.ece",
+   "title": "Praja Arogya Vedika welcomes Sanjeevani scheme, calls for safeguarding public healthcare system",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/praja-arogya-vedika-welcomes-sanjeevani-scheme-calls-for-safeguarding-public-healthcare-system/article71757507.ece",
+   "paper": "GS-II",
+   "topic": "Health",
+   "exam": "Both"
+  },
+  {
+   "id": "53880ade1946e52d",
+   "time": "2026-11-29T14:15:18+00:00",
+   "source": "The Hindu",
+   "title": "Karnataka: Admissions to PGCET courses persist despite Supreme Court deadline",
+   "url": "https://www.thehindu.com/news/national/karnataka/karnataka-admissions-for-pgcet-courses-persist-despite-supreme-court-deadline/article71755045.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "ed919d3fe6ec09ac",
+   "time": "2026-11-29T14:11:12+00:00",
+   "source": "The Hindu",
+   "title": "Durga Temple officials inspect dilapidated historic Pasupateswara Swamy shrine atop Indrakeeladri",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/durga-temple-officials-inspect-dilapidated-historic-pasupateswara-swamy-shrine-atop-indrakeeladri/article71757326.ece",
+   "paper": "GS-I",
+   "topic": "Art & Culture",
+   "exam": "Both"
+  },
+  {
+   "id": "7581541e85eee3db",
+   "time": "2026-11-29T14:11:00+00:00",
+   "source": "The Hindu",
+   "title": "Local bodies in Kollam told to tap VB-G RAM G scheme to prevent summer water scarcity",
+   "url": "https://www.thehindu.com/news/national/kerala/local-bodies-in-kollam-told-to-tap-vb-g-ram-g-scheme-to-prevent-summer-water-scarcity/article71757542.ece",
+   "paper": "GS-II",
+   "topic": "Schemes",
+   "exam": "Both"
+  },
+  {
+   "id": "3cc4957a6cf68204",
+   "time": "2026-11-29T14:10:58+00:00",
+   "source": "The Hindu",
+   "title": "Delimitation Bill: Supporting the Bill is a do or die situation for Tamil Nadu, says Stalin",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/delimitation-bill-supporting-the-bill-is-a-do-or-die-situation-for-tamil-nadu-says-stalin/article71757894.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "3f7a95520d719621",
+   "time": "2026-11-29T14:08:49+00:00",
+   "source": "The Hindu",
+   "title": "Kannur University to provide train fare, accommodation for PhD entrance candidates from other States",
+   "url": "https://www.thehindu.com/news/national/kerala/kannur-university-to-provide-train-fare-accommodation-for-phd-entrance-candidates-from-other-states/article71757351.ece",
+   "paper": "GS-II",
+   "topic": "Education",
+   "exam": "Both"
+  },
+  {
+   "id": "8437b319e04f23c6",
+   "time": "2026-11-29T14:03:48+00:00",
+   "source": "The Hindu",
+   "title": "Keralam must prioritise academic excellence in private university push: Rajan Gurukkal",
+   "url": "https://www.thehindu.com/news/national/kerala/keralam-must-prioritise-academic-excellence-in-private-university-push-rajan-gurukkal/article71757707.ece",
+   "paper": "GS-II",
+   "topic": "Education",
+   "exam": "Both"
+  },
+  {
+   "id": "14b4199a51c84350",
+   "time": "2026-11-29T13:51:29+00:00",
+   "source": "The Hindu",
+   "title": "Keralam’s new anti-ragging Bill proposes wider definition of ragging",
+   "url": "https://www.thehindu.com/news/national/kerala/keralams-new-anti-ragging-bill-proposes-wider-definition-of-ragging/article71757478.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "10f092bc075bd810",
+   "time": "2026-11-29T13:49:39+00:00",
+   "source": "The Hindu",
+   "title": "Special queue for women devotees at Guruvayur Temple from December 1",
+   "url": "https://www.thehindu.com/news/national/kerala/special-queue-for-women-devotees-at-guruvayur-temple-from-december-1/article71757469.ece",
+   "paper": "GS-I",
+   "topic": "Art & Culture",
+   "exam": "Both"
+  },
+  {
+   "id": "0ebec781ec3366df",
+   "time": "2026-11-29T13:48:00+00:00",
+   "source": "The Hindu",
+   "title": "Make Raichur Mother and Child Hospital a model for the State, says Minister",
+   "url": "https://www.thehindu.com/news/national/karnataka/make-raichur-mother-and-child-hospital-a-model-for-the-state-says-minister/article71757341.ece",
+   "paper": "GS-II",
+   "topic": "Health",
+   "exam": "Both"
+  },
+  {
+   "id": "3088c2c27f557aa7",
+   "time": "2026-11-29T13:40:54+00:00",
+   "source": "Indian Express",
+   "title": "‘Even if they hide in paataal…’ J&K L-G issues stern warning against terror",
+   "url": "https://indianexpress.com/article/india/no-place-for-terrorism-or-separatism-in-new-jammu-kashmir-l-g-manoj-sinha-10983678/",
    "paper": "GS-III",
    "topic": "Internal Security",
+   "exam": "Both"
+  },
+  {
+   "id": "38c67357689fc9cb",
+   "time": "2026-11-29T13:23:20+00:00",
+   "source": "The Hindu",
+   "title": "Wide use of AI is opening up new career opportunities, says IT entrepreneur",
+   "url": "https://www.thehindu.com/news/national/karnataka/wide-use-of-ai-is-opening-up-new-career-opportunities-says-it-entrepreneur/article71750449.ece",
+   "paper": "GS-III",
+   "topic": "Science & Tech",
+   "exam": "Both"
+  },
+  {
+   "id": "3befcc92059cf0ee",
+   "time": "2026-11-29T13:00:02+00:00",
+   "source": "The Hindu",
+   "title": "Keralam’s new private universities’ Bill drops fixed endowment fund norm, replaces 40% domicile quota, includes provision to notify Knowledge Valley zones",
+   "url": "https://www.thehindu.com/news/national/kerala/keralams-new-private-universities-bill-drops-fixed-endowment-fund-norm-replaces-40-domicile-quota-includes-provision-to-notify-knowledge-valley-zones/article71757403.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
    "exam": "Both"
   },
   {
@@ -28,116 +148,6 @@
    "url": "https://indianexpress.com/article/india/sheikh-hasina-bangladesh-return-land-border-crossing-10982862/",
    "paper": "GS-III",
    "topic": "Internal Security",
-   "exam": "Both"
-  },
-  {
-   "id": "a2ece9662d142f1a",
-   "time": "2026-11-28T23:50:26+00:00",
-   "source": "The Hindu",
-   "title": "Surging prices, stagnant wages hit household budget",
-   "url": "https://www.thehindu.com/news/national/surging-prices-stagnant-wages-hit-household-budget/article71754586.ece",
-   "paper": "GS-III",
-   "topic": "Economy",
-   "exam": "Both"
-  },
-  {
-   "id": "a387184c2a63078d",
-   "time": "2026-11-28T23:04:27+00:00",
-   "source": "The Hindu",
-   "title": "Magnitude 5 earthquake hits California: USGS",
-   "url": "https://www.thehindu.com/news/international/magnitude-5-earthquake-hits-california-usgs/article71755728.ece",
-   "paper": "GS-III",
-   "topic": "Disaster Management",
-   "exam": "Both"
-  },
-  {
-   "id": "3a510a8ece747559",
-   "time": "2026-11-28T22:50:57+00:00",
-   "source": "The Hindu",
-   "title": "Will follow INDIA bloc on delimitation Bills: National Conference MP",
-   "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/will-follow-india-bloc-on-delimitation-bills-national-conference-mp/article71755178.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "37166429ff3be68a",
-   "time": "2026-11-28T22:40:57+00:00",
-   "source": "The Hindu",
-   "title": "J&K govt. notifies National Law University with headquarters in Budgam, campus in Jammu",
-   "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jk-govt-notifies-national-law-university-with-headquarters-in-budgam-campus-in-jammu/article71755293.ece",
-   "paper": "GS-II",
-   "topic": "Education",
-   "exam": "Both"
-  },
-  {
-   "id": "bcbdca3c05e42fac",
-   "time": "2026-11-28T19:21:32+00:00",
-   "source": "The Hindu",
-   "title": "Farmers of T.N. and Karnataka should not be divided: Vasan",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/farmers-of-tn-and-karnataka-should-not-be-divided-vasan/article71754855.ece",
-   "paper": "GS-III",
-   "topic": "Agriculture",
-   "exam": "Both"
-  },
-  {
-   "id": "49e6bd61a5fe9f52",
-   "time": "2026-11-28T18:40:33+00:00",
-   "source": "The Hindu",
-   "title": "AI stack to streamline legal governance, litigation management in Andhra Pradesh, says CM Naidu",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/ai-stack-to-streamline-legal-governance-litigation-management-in-andhra-pradesh-says-cm-naidu/article71754370.ece",
-   "paper": "GS-III",
-   "topic": "Science & Tech",
-   "exam": "Both"
-  },
-  {
-   "id": "28b6947fd3e84879",
-   "time": "2026-11-28T18:36:15+00:00",
-   "source": "The Hindu",
-   "title": "Input subsidies must reach farmers affected by drought and cyclones without delay, says Andhra Pradesh CM",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/input-subsidies-must-reach-farmers-affected-by-drought-and-cyclones-without-delay-says-andhra-pradesh-cm/article71754715.ece",
-   "paper": "GS-III",
-   "topic": "Agriculture",
-   "exam": "Both"
-  },
-  {
-   "id": "fe47970df7d3ef96",
-   "time": "2026-11-28T18:27:34+00:00",
-   "source": "The Hindu",
-   "title": "Former civil servants, activists seek 30-day consultation on 132nd Constitution Amendment, Delimitation Bills",
-   "url": "https://www.thehindu.com/news/national/former-civil-servants-activists-seek-30-day-consultation-on-132nd-constitution-amendment-delimitation-bills/article71755306.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "d4fb98ea459f3e03",
-   "time": "2026-11-28T17:47:23+00:00",
-   "source": "The Hindu",
-   "title": "Even hardy crops like ragi fail as Karnataka faces one of its worst droughts",
-   "url": "https://www.thehindu.com/news/national/karnataka/even-hardy-crops-like-ragi-fail-as-karnataka-faces-one-of-its-worst-droughts/article71751401.ece",
-   "paper": "GS-III",
-   "topic": "Agriculture",
-   "exam": "Both"
-  },
-  {
-   "id": "9f84c2f7192e41f3",
-   "time": "2026-11-28T16:49:09+00:00",
-   "source": "The Hindu",
-   "title": "Cybercrime takes a darker turn: Deepfakes, revenge and stalking fuel surge in online abuse",
-   "url": "https://www.thehindu.com/sci-tech/technology/cybercrime-takes-a-darker-turn-deepfakes-revenge-and-stalking-fuel-surge-in-online-abuse/article71752293.ece",
-   "paper": "GS-III",
-   "topic": "Internal Security",
-   "exam": "Both"
-  },
-  {
-   "id": "05374b68601657e0",
-   "time": "2026-11-28T16:39:19+00:00",
-   "source": "The Hindu",
-   "title": "Sri Lanka appoints parliamentary panel to study 1983 anti-Tamil riots",
-   "url": "https://www.thehindu.com/news/international/sri-lanka-appoints-parliamentary-panel-to-study-1983-anti-tamil-riots/article71755349.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
    "exam": "Both"
   },
   {
@@ -319,17 +329,7 @@
    "paper": "GS-III",
    "topic": "Economy",
    "exam": "Both"
-  },
-  {
-   "id": "280018130d21266f",
-   "time": "2026-11-25T14:12:00+00:00",
-   "source": "Indian Express",
-   "title": "RESERVE BANK OF INDIA NEWS",
-   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b08eb4e13084e1e982c39bcb477bde9&url=https%3a%2f%2findianexpress.com%2fabout%2freserve-bank-of-india%2f&c=5879795876497599758&mkt=en-us",
-   "paper": "GS-III",
-   "topic": "Economy",
-   "exam": "Both"
   }
  ],
- "updated": "2026-11-29T02:23:58.853178+00:00"
+ "updated": "2026-11-29T14:19:28.770592+00:00"
 }
