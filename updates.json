@@ -1,103 +1,123 @@
 {
  "items": [
   {
-   "id": "1410278321152b7d",
-   "time": "2026-11-29T14:18:33+00:00",
+   "id": "db507fd1fa1a12c2",
+   "time": "2026-11-30T01:44:26+00:00",
    "source": "The Hindu",
-   "title": "Praja Arogya Vedika welcomes Sanjeevani scheme, calls for safeguarding public healthcare system",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/praja-arogya-vedika-welcomes-sanjeevani-scheme-calls-for-safeguarding-public-healthcare-system/article71757507.ece",
-   "paper": "GS-II",
-   "topic": "Health",
-   "exam": "Both"
-  },
-  {
-   "id": "53880ade1946e52d",
-   "time": "2026-11-29T14:15:18+00:00",
-   "source": "The Hindu",
-   "title": "Karnataka: Admissions to PGCET courses persist despite Supreme Court deadline",
-   "url": "https://www.thehindu.com/news/national/karnataka/karnataka-admissions-for-pgcet-courses-persist-despite-supreme-court-deadline/article71755045.ece",
+   "title": "Special Parliamentary session on Delimitation LIVE: Constitutional Amendment Bill likely to be tabled today",
+   "url": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-live-updates-november-30-2026/article71759548.ece",
    "paper": "GS-II",
    "topic": "Polity",
    "exam": "Both"
   },
   {
-   "id": "ed919d3fe6ec09ac",
-   "time": "2026-11-29T14:11:12+00:00",
+   "id": "a73cb9ae82b2861f",
+   "time": "2026-11-30T01:41:37+00:00",
    "source": "The Hindu",
-   "title": "Durga Temple officials inspect dilapidated historic Pasupateswara Swamy shrine atop Indrakeeladri",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/durga-temple-officials-inspect-dilapidated-historic-pasupateswara-swamy-shrine-atop-indrakeeladri/article71757326.ece",
+   "title": "29 activists held over attempt to protest against Delimitation Bill in Dadar; Marathi Abhyas Kendra chief injured",
+   "url": "https://www.thehindu.com/news/cities/mumbai/29-activists-held-over-attempt-to-protest-against-delimitation-bill-in-dadar-marathi-abhyas-kendra-chief-injured/article71758525.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "8b6940cd621a361f",
+   "time": "2026-11-30T01:32:26+00:00",
+   "source": "The Hindu",
+   "title": "PM Modi takes swipe at ‘naraz fufa’ ahead of Parliament debate on delimitation, invokes Bhupen-da’s songs",
+   "url": "https://www.thehindu.com/news/national/pm-modi-takes-swipe-at-naraz-fufa-ahead-of-parliament-debate-on-delimitation-invokes-bhupen-das-songs/article71758629.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "e26b1629b963305f",
+   "time": "2026-11-30T01:30:02+00:00",
+   "source": "The Hindu",
+   "title": "Last push before vote: INDIA bloc leaders to meet on November 30 on Delimitation Bills",
+   "url": "https://www.thehindu.com/news/national/last-push-before-vote-india-bloc-leaders-to-meet-on-november-30-on-delimitation-bills/article71757971.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "5b09696cab86cbf3",
+   "time": "2026-11-29T20:58:54+00:00",
+   "source": "The Hindu",
+   "title": "Uttar Pradesh’s imploding household budgets are a crisis in the making",
+   "url": "https://www.thehindu.com/news/national/uttar-pradesh/uttar-pradeshs-imploding-household-budgets-are-a-crisis-in-the-making/article71757693.ece",
+   "paper": "GS-III",
+   "topic": "Economy",
+   "exam": "Both"
+  },
+  {
+   "id": "f12dd59d32a46757",
+   "time": "2026-11-29T20:34:06+00:00",
+   "source": "The Hindu",
+   "title": "INDIA bloc’s outreach fails to convince Stalin, Pawar against delimitation Bills",
+   "url": "https://www.thehindu.com/news/national/stalin-pawar-delimitation-bills-india-bloc-outreach-dmk-ncp-sp/article71758439.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "14b527b501242377",
+   "time": "2026-11-29T20:32:31+00:00",
+   "source": "The Hindu",
+   "title": "Find courage to withstand pressure: Rohit Pawar urges Supriya Sule to oppose delimitation Bill",
+   "url": "https://www.thehindu.com/news/national/maharashtra/do-not-support-delimitation-bill-rohit-tells-sule-says-bjp-sympathisers-in-ncp-sp-pushing-move/article71758071.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "0a293195e1bea65e",
+   "time": "2026-11-29T20:04:46+00:00",
+   "source": "The Hindu",
+   "title": "NPF seeks two more Lok Sabha berths, one additional RS seat for Nagaland under delimitation",
+   "url": "https://www.thehindu.com/news/national/nagaland/npf-seeks-two-more-lok-sabha-berths-one-additional-rs-seat-for-nagaland-under-delimitation/article71758535.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "cad1d74bb9877279",
+   "time": "2026-11-29T19:33:45+00:00",
+   "source": "The Hindu",
+   "title": "Creating more blue collared jobs a focus amid AI rise: Labour Minister Vivek Venkataswamy",
+   "url": "https://www.thehindu.com/news/national/telangana/creating-more-blue-collared-jobs-a-focus-amid-ai-rise-labour-minister-vivek-venkataswamy/article71758459.ece",
+   "paper": "GS-III",
+   "topic": "Science & Tech",
+   "exam": "Both"
+  },
+  {
+   "id": "e93bf784ce088291",
+   "time": "2026-11-29T18:58:01+00:00",
+   "source": "The Hindu",
+   "title": "AIDS Society seeks sustained investment in HIV prevention, diagnosis, treatment",
+   "url": "https://www.thehindu.com/news/cities/chennai/aids-society-seeks-sustained-investment-in-hiv-prevention-diagnosis-treatment/article71757280.ece",
+   "paper": "GS-III",
+   "topic": "Economy",
+   "exam": "Both"
+  },
+  {
+   "id": "2343a198ed42de8f",
+   "time": "2026-11-29T18:56:09+00:00",
+   "source": "The Hindu",
+   "title": "Kancheepuram Subramaniyaswamy Temple kumbabhishekam held",
+   "url": "https://www.thehindu.com/news/cities/chennai/kancheepuram-subramaniyaswamy-temple-kumbabhishekam-held/article71758344.ece",
    "paper": "GS-I",
    "topic": "Art & Culture",
    "exam": "Both"
   },
   {
-   "id": "7581541e85eee3db",
-   "time": "2026-11-29T14:11:00+00:00",
+   "id": "38d9aac3d2a0e1bb",
+   "time": "2026-11-29T18:45:56+00:00",
    "source": "The Hindu",
-   "title": "Local bodies in Kollam told to tap VB-G RAM G scheme to prevent summer water scarcity",
-   "url": "https://www.thehindu.com/news/national/kerala/local-bodies-in-kollam-told-to-tap-vb-g-ram-g-scheme-to-prevent-summer-water-scarcity/article71757542.ece",
+   "title": "Govt. sanctions third set of infrastructure projects for local bodies under CM urban mission",
+   "url": "https://www.thehindu.com/news/cities/chennai/govt-sanctions-third-set-of-infrastructure-projects-for-local-bodies-under-cm-urban-mission/article71754877.ece",
    "paper": "GS-II",
    "topic": "Schemes",
-   "exam": "Both"
-  },
-  {
-   "id": "3cc4957a6cf68204",
-   "time": "2026-11-29T14:10:58+00:00",
-   "source": "The Hindu",
-   "title": "Delimitation Bill: Supporting the Bill is a do or die situation for Tamil Nadu, says Stalin",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/delimitation-bill-supporting-the-bill-is-a-do-or-die-situation-for-tamil-nadu-says-stalin/article71757894.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "3f7a95520d719621",
-   "time": "2026-11-29T14:08:49+00:00",
-   "source": "The Hindu",
-   "title": "Kannur University to provide train fare, accommodation for PhD entrance candidates from other States",
-   "url": "https://www.thehindu.com/news/national/kerala/kannur-university-to-provide-train-fare-accommodation-for-phd-entrance-candidates-from-other-states/article71757351.ece",
-   "paper": "GS-II",
-   "topic": "Education",
-   "exam": "Both"
-  },
-  {
-   "id": "8437b319e04f23c6",
-   "time": "2026-11-29T14:03:48+00:00",
-   "source": "The Hindu",
-   "title": "Keralam must prioritise academic excellence in private university push: Rajan Gurukkal",
-   "url": "https://www.thehindu.com/news/national/kerala/keralam-must-prioritise-academic-excellence-in-private-university-push-rajan-gurukkal/article71757707.ece",
-   "paper": "GS-II",
-   "topic": "Education",
-   "exam": "Both"
-  },
-  {
-   "id": "14b4199a51c84350",
-   "time": "2026-11-29T13:51:29+00:00",
-   "source": "The Hindu",
-   "title": "Keralam’s new anti-ragging Bill proposes wider definition of ragging",
-   "url": "https://www.thehindu.com/news/national/kerala/keralams-new-anti-ragging-bill-proposes-wider-definition-of-ragging/article71757478.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "10f092bc075bd810",
-   "time": "2026-11-29T13:49:39+00:00",
-   "source": "The Hindu",
-   "title": "Special queue for women devotees at Guruvayur Temple from December 1",
-   "url": "https://www.thehindu.com/news/national/kerala/special-queue-for-women-devotees-at-guruvayur-temple-from-december-1/article71757469.ece",
-   "paper": "GS-I",
-   "topic": "Art & Culture",
-   "exam": "Both"
-  },
-  {
-   "id": "0ebec781ec3366df",
-   "time": "2026-11-29T13:48:00+00:00",
-   "source": "The Hindu",
-   "title": "Make Raichur Mother and Child Hospital a model for the State, says Minister",
-   "url": "https://www.thehindu.com/news/national/karnataka/make-raichur-mother-and-child-hospital-a-model-for-the-state-says-minister/article71757341.ece",
-   "paper": "GS-II",
-   "topic": "Health",
    "exam": "Both"
   },
   {
@@ -108,26 +128,6 @@
    "url": "https://indianexpress.com/article/india/no-place-for-terrorism-or-separatism-in-new-jammu-kashmir-l-g-manoj-sinha-10983678/",
    "paper": "GS-III",
    "topic": "Internal Security",
-   "exam": "Both"
-  },
-  {
-   "id": "38c67357689fc9cb",
-   "time": "2026-11-29T13:23:20+00:00",
-   "source": "The Hindu",
-   "title": "Wide use of AI is opening up new career opportunities, says IT entrepreneur",
-   "url": "https://www.thehindu.com/news/national/karnataka/wide-use-of-ai-is-opening-up-new-career-opportunities-says-it-entrepreneur/article71750449.ece",
-   "paper": "GS-III",
-   "topic": "Science & Tech",
-   "exam": "Both"
-  },
-  {
-   "id": "3befcc92059cf0ee",
-   "time": "2026-11-29T13:00:02+00:00",
-   "source": "The Hindu",
-   "title": "Keralam’s new private universities’ Bill drops fixed endowment fund norm, replaces 40% domicile quota, includes provision to notify Knowledge Valley zones",
-   "url": "https://www.thehindu.com/news/national/kerala/keralams-new-private-universities-bill-drops-fixed-endowment-fund-norm-replaces-40-domicile-quota-includes-provision-to-notify-knowledge-valley-zones/article71757403.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
    "exam": "Both"
   },
   {
@@ -269,67 +269,7 @@
    "paper": "GS-III",
    "topic": "Economy",
    "exam": "Both"
-  },
-  {
-   "id": "d8c2a834b97830c5",
-   "time": "2026-11-26T02:27:45.172602+00:00",
-   "source": "DD News",
-   "title": "UGC नेट दिसंबर 2026: परीक्षा शहर सूचना पर्ची जारी, 14 से 21 दिसंबर तक होंगे एग्जाम",
-   "url": "https://ddnews.gov.in/ugc-net-december-2026-exam-city-intimation-slip-released-exams-to-be-held-from-december-14-to-21/",
-   "paper": "GS-II",
-   "topic": "Education",
-   "exam": "Both"
-  },
-  {
-   "id": "8181ff1a50e96809",
-   "time": "2026-11-26T02:27:45.172602+00:00",
-   "source": "DD News",
-   "title": "वैश्विक अनिश्चितताओं के बीच भारतीय अर्थव्यवस्था ने दिखाई मजबूती; रिकॉर्ड निर्यात और विदेशी निवेश से मिला सहारा: RBI",
-   "url": "https://ddnews.gov.in/indian-economy-shows-resilience-amidst-global-uncertainties-bolstered-by-record-exports-and-foreign-investment-rbi/",
-   "paper": "GS-III",
-   "topic": "Economy",
-   "exam": "Both"
-  },
-  {
-   "id": "fb4d74d3f87ff7cc",
-   "time": "2026-11-25T14:35:23.634803+00:00",
-   "source": "DD News",
-   "title": "National Constitution Day: हाथ से लिखा गया था भारत का संविधान, रायजादा ने बिना फीस के किया था तैयार",
-   "url": "https://ddnews.gov.in/national-constitution-day-indias-constitution-was-handwritten-raizada-prepared-it-without-charging-any-fee/",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "ca084b29d6ef4efa",
-   "time": "2026-11-25T14:35:23.634803+00:00",
-   "source": "DD News",
-   "title": "भारत में विकसित स्वदेशी AI मॉडल Chariot-1 लॉन्च, 10 भारतीय भाषाओं में करेगा काम",
-   "url": "https://ddnews.gov.in/chariot-1-an-indigenous-ai-model-developed-in-india-has-been-launched-it-will-operate-in-10-indian-languages/",
-   "paper": "GS-III",
-   "topic": "Science & Tech",
-   "exam": "Both"
-  },
-  {
-   "id": "ef4bf244f816cc95",
-   "time": "2026-11-25T14:35:23.634803+00:00",
-   "source": "DD News",
-   "title": "Nvidia के सीईओ जेनसन हुआंग की वापसी के बाद अमेरिका में ओपन-वेट AI पर बहस तेज",
-   "url": "https://ddnews.gov.in/debate-over-open-weight-ai-intensifies-in-the-us-following-remarks-by-nvidia-ceo-jensen-huang/",
-   "paper": "GS-III",
-   "topic": "Science & Tech",
-   "exam": "Both"
-  },
-  {
-   "id": "79700c27c3015478",
-   "time": "2026-11-25T14:35:23.634803+00:00",
-   "source": "DD News",
-   "title": "त्योहारी सीजन में क्रेडिट कार्ड से खर्च 20% बढ़ा, अक्टूबर में 2.45 लाख करोड़ रुपये के लेनदेन: RBI",
-   "url": "https://ddnews.gov.in/credit-card-spending-rose-by-20-during-the-festive-season-with-transactions-totaling-rs-2-45-lakh-crore-in-october-rbi/",
-   "paper": "GS-III",
-   "topic": "Economy",
-   "exam": "Both"
   }
  ],
- "updated": "2026-11-29T14:19:28.770592+00:00"
+ "updated": "2026-11-30T02:31:32.904771+00:00"
 }
