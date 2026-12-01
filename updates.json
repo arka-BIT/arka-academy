@@ -1,6 +1,126 @@
 {
  "items": [
   {
+   "id": "b329007880f43a9d",
+   "time": "2026-12-01T03:19:31+00:00",
+   "source": "The Hindu",
+   "title": "What lies beneath the tumult within NCP(SP) over support to delimitation Bill? | Explained",
+   "url": "https://www.thehindu.com/news/national/maharashtra/what-lies-beneath-the-tumult-within-ncpsp-over-support-to-delimitation-bill-explained/article71763666.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "ba0d0f1845a2b779",
+   "time": "2026-12-01T03:16:27+00:00",
+   "source": "The Hindu",
+   "title": "Special Parliament session on delimitation: Opposition reaches out to individual MPs, Lok Sabha set to vote on Bills today",
+   "url": "https://www.thehindu.com/news/national/delimitation-bill-constitution-amendment-bill-special-parliament-session-live-updates-december-1-2026/article71763584.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "462c53de1bfaef2d",
+   "time": "2026-12-01T01:50:07+00:00",
+   "source": "The Hindu",
+   "title": "Los Angeles faces ‘life-threatening’ flooding as potent storm brews",
+   "url": "https://www.thehindu.com/news/international/los-angeles-faces-life-threatening-flooding-as-potent-storm-brews/article71763583.ece",
+   "paper": "GS-III",
+   "topic": "Disaster Management",
+   "exam": "Both"
+  },
+  {
+   "id": "bb14e9a9683a7734",
+   "time": "2026-12-01T01:20:41+00:00",
+   "source": "The Hindu",
+   "title": "Delimitation Bill Parliament debate: Key developments on Day 1",
+   "url": "https://www.thehindu.com/news/national/delimitation-bill-parliament-debate-key-developments-on-day-1/article71761441.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "a1b0cbe66b1909b6",
+   "time": "2026-12-01T00:14:18+00:00",
+   "source": "The Hindu",
+   "title": "China says reports of satellite activity during Pahalgam terror attack are ‘ill-motivated’",
+   "url": "https://www.thehindu.com/news/international/china-says-reports-of-satellite-activity-during-pahalgam-terror-attack-are-ill-motivated/article71763555.ece",
+   "paper": "GS-III",
+   "topic": "Science & Tech",
+   "exam": "Both"
+  },
+  {
+   "id": "daadae2a30dfcb77",
+   "time": "2026-11-30T23:02:21+00:00",
+   "source": "The Hindu",
+   "title": "Cong. protests over sugarcane SAP in Haryana; farmers threaten to gherao CM’s residence",
+   "url": "https://www.thehindu.com/news/national/cong-protests-over-sugarcane-sap-in-haryana-farmers-threaten-to-gherao-cms-residence/article71762043.ece",
+   "paper": "GS-III",
+   "topic": "Agriculture",
+   "exam": "Both"
+  },
+  {
+   "id": "cdf8651c0e180ef6",
+   "time": "2026-11-30T22:28:35+00:00",
+   "source": "The Hindu",
+   "title": "If the Constitution Amendment is defeated, is re-allocation of Lok Sabha seats as per latest Census really inevitable?",
+   "url": "https://www.thehindu.com/news/national/constitution-amendment-bill-parliament-vote-delimitation-latest-census-lok-sabha-seats/article71762887.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "85c1edb3282e0352",
+   "time": "2026-11-30T20:34:32+00:00",
+   "source": "The Hindu",
+   "title": "Delimitation Bill: Rahul, Rijiju urge each other to vote in favour of the opposite side",
+   "url": "https://www.thehindu.com/news/national/delimitation-bill-rahul-rijiju-urge-each-other-to-vote-in-favour-of-the-opposite-side/article71762727.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "ea7223f2518de885",
+   "time": "2026-11-30T19:54:57+00:00",
+   "source": "The Hindu",
+   "title": "K. Varish and Shyjal, accused in CMRL-Exalogic payoff case, approach Kerala High Court against ED investigation",
+   "url": "https://www.thehindu.com/news/national/kerala/k-varish-and-shyjal-accused-in-cmrl-exalogic-payoff-case-approach-kerala-high-court-against-ed-investigation/article71762282.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "4f12a0221c6193fe",
+   "time": "2026-11-30T19:43:16+00:00",
+   "source": "The Hindu",
+   "title": "Kerala High Court revokes suspension of Cusat employees",
+   "url": "https://www.thehindu.com/news/national/kerala/kerala-high-court-revokes-suspension-of-cusat-employees/article71762056.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "d0495348c95f3bce",
+   "time": "2026-11-30T19:33:13+00:00",
+   "source": "The Hindu",
+   "title": "10,023 matrimonial disputes recorded during COVID-19 pandemic in Tamil Nadu and Puducherry, says Madras High Court",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/10023-matrimonial-disputes-recorded-during-covid-19-pandemic-in-tamil-nadu-and-puducherry-says-madras-high-court/article71761240.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "a72da174962c1f4e",
+   "time": "2026-11-30T19:19:50+00:00",
+   "source": "The Hindu",
+   "title": "Box of ornaments found at Melukote temple to be probed",
+   "url": "https://www.thehindu.com/news/national/karnataka/box-of-ornaments-found-at-melukote-temple-to-be-probed/article71762383.ece",
+   "paper": "GS-I",
+   "topic": "Art & Culture",
+   "exam": "Both"
+  },
+  {
    "id": "213ae801a2fd7d25",
    "time": "2026-11-30T14:39:39.953746+00:00",
    "source": "DD News",
@@ -28,126 +148,6 @@
    "url": "https://ddnews.gov.in/parliament-delimitation-bill-introduced-in-lok-sabha-proceedings-adjourned-amidst-sloganeering-by-the-opposition/",
    "paper": "GS-II",
    "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "e939e2a1958b73f8",
-   "time": "2026-11-30T14:28:50+00:00",
-   "source": "The Hindu",
-   "title": "PM tells women MPs over lunch diplomacy that he built such a large Parliament ‘to do something’",
-   "url": "https://www.thehindu.com/news/national/pm-tells-women-mps-over-lunch-diplomacy-that-he-built-such-a-large-parliament-to-do-something/article71761160.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "6c49dc0f4300b7ff",
-   "time": "2026-11-30T14:28:10+00:00",
-   "source": "The Hindu",
-   "title": "Round-table conference urges MPs to oppose Delimitation Bills",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/round-table-conference-urges-mps-to-oppose-delimitation-bills/article71761438.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "71a548c35ada088d",
-   "time": "2026-11-30T14:18:45+00:00",
-   "source": "The Hindu",
-   "title": "Karnataka High Court dismisses PIL challenging renaming of Hemmigepura ward as Kengeri Kote",
-   "url": "https://www.thehindu.com/news/national/karnataka/karnataka-high-court-dismisses-pil-challenging-renaming-of-hemmigepura-ward-as-kengeri-kote/article71761343.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "418ff6053ed2894e",
-   "time": "2026-11-30T14:02:11+00:00",
-   "source": "The Hindu",
-   "title": "Karnatak University hosts model BRICS summit to train students in diplomacy",
-   "url": "https://www.thehindu.com/news/national/karnataka/karnatak-university-hosts-model-brics-summit-to-train-students-in-diplomacy/article71757729.ece",
-   "paper": "GS-II",
-   "topic": "International Relations",
-   "exam": "Both"
-  },
-  {
-   "id": "fc63b7c25cec8cfd",
-   "time": "2026-11-30T13:57:23+00:00",
-   "source": "The Hindu",
-   "title": "Farmers demanding water from Bhadra reservoir block roads in Shivamogga",
-   "url": "https://www.thehindu.com/news/national/karnataka/farmers-demanding-water-from-bhadra-reservoir-block-roads-in-shivamogga/article71761171.ece",
-   "paper": "GS-III",
-   "topic": "Agriculture",
-   "exam": "Both"
-  },
-  {
-   "id": "4bb1c6861df04e02",
-   "time": "2026-11-30T13:53:41+00:00",
-   "source": "The Hindu",
-   "title": "Man sentenced to five months in prison for stealing silver, gold, cash from temple in Hyderabad",
-   "url": "https://www.thehindu.com/news/national/telangana/five-months-of-imprisonment/article71761479.ece",
-   "paper": "GS-I",
-   "topic": "Art & Culture",
-   "exam": "Both"
-  },
-  {
-   "id": "d198f931818d926e",
-   "time": "2026-11-30T13:48:49+00:00",
-   "source": "The Hindu",
-   "title": "Increase income by adopting modern farming practices, Agriculture Minister tells farmers at Krishi Mela",
-   "url": "https://www.thehindu.com/news/national/karnataka/increase-income-by-adopting-modern-farming-practices-agriculture-minister-tells-farmers-at-krishi-mela/article71761324.ece",
-   "paper": "GS-III",
-   "topic": "Agriculture",
-   "exam": "Both"
-  },
-  {
-   "id": "eb3be85aa686e43d",
-   "time": "2026-11-30T13:45:53+00:00",
-   "source": "The Hindu",
-   "title": "Pawan Kalyan begins 126-day ‘Devasenani Deeksha’ with visit to Tiruttani temple",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/pawan-kalyan-begins-126-day-devasenani-deeksha-with-visit-to-tiruttani-temple/article71760710.ece",
-   "paper": "GS-I",
-   "topic": "Art & Culture",
-   "exam": "Both"
-  },
-  {
-   "id": "fa9ece2f53facbe6",
-   "time": "2026-11-30T13:45:01+00:00",
-   "source": "The Hindu",
-   "title": "₹8.55-crore benami banking racket unearthed in Telangana’s Adilabad; accounts opened on workers’ names",
-   "url": "https://www.thehindu.com/news/national/telangana/855-crore-benami-banking-racket-unearthed-in-telanganas-adilabad-accounts-opened-on-workers-names/article71760223.ece",
-   "paper": "GS-III",
-   "topic": "Economy",
-   "exam": "Both"
-  },
-  {
-   "id": "2a573fbbf9445bca",
-   "time": "2026-11-30T13:39:18+00:00",
-   "source": "The Hindu",
-   "title": "GM University to host national tech festival starting Thursday",
-   "url": "https://www.thehindu.com/news/national/karnataka/gm-university-to-host-national-tech-festival-starting-thursday/article71760691.ece",
-   "paper": "GS-II",
-   "topic": "Education",
-   "exam": "Both"
-  },
-  {
-   "id": "97242d897c2a8db3",
-   "time": "2026-11-30T11:29:53+00:00",
-   "source": "The Hindu",
-   "title": "India’s GDP grows 7.9% in July-September, beating forecasts",
-   "url": "https://www.thehindu.com/business/Economy/indias-gdp-grows-79-in-july-september-2026-quarter-fy/article71760815.ece",
-   "paper": "GS-III",
-   "topic": "Economy",
-   "exam": "Both"
-  },
-  {
-   "id": "cf60a894b9e33640",
-   "time": "2026-11-30T09:13:29+00:00",
-   "source": "The Hindu",
-   "title": "Israel probes alleged attacks on foreign journalists in West Bank",
-   "url": "https://www.thehindu.com/news/international/israel-probes-alleged-attacks-on-foreign-journalists-in-west-bank/article71759906.ece",
-   "paper": "GS-III",
-   "topic": "Economy",
    "exam": "Both"
   },
   {
@@ -289,17 +289,7 @@
    "paper": "GS-II",
    "topic": "Polity",
    "exam": "Both"
-  },
-  {
-   "id": "9eadcc5381d8c077",
-   "time": "2026-11-27T01:30:49+00:00",
-   "source": "Indian Express",
-   "title": "He retired from Bank of Baroda. Then it took Rs 1.2 crore from his savings",
-   "url": "https://indianexpress.com/article/india/bank-of-baroda-senior-citizen-fixed-deposit-deduction-bombay-high-court-10980358/",
-   "paper": "GS-III",
-   "topic": "Economy",
-   "exam": "Both"
   }
  ],
- "updated": "2026-11-30T14:39:39.953746+00:00"
+ "updated": "2026-12-01T03:23:15.614709+00:00"
 }
