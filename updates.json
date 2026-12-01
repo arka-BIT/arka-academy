@@ -1,123 +1,153 @@
 {
  "items": [
   {
-   "id": "b329007880f43a9d",
-   "time": "2026-12-01T03:19:31+00:00",
-   "source": "The Hindu",
-   "title": "What lies beneath the tumult within NCP(SP) over support to delimitation Bill? | Explained",
-   "url": "https://www.thehindu.com/news/national/maharashtra/what-lies-beneath-the-tumult-within-ncpsp-over-support-to-delimitation-bill-explained/article71763666.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "ba0d0f1845a2b779",
-   "time": "2026-12-01T03:16:27+00:00",
-   "source": "The Hindu",
-   "title": "Special Parliament session on delimitation: Opposition reaches out to individual MPs, Lok Sabha set to vote on Bills today",
-   "url": "https://www.thehindu.com/news/national/delimitation-bill-constitution-amendment-bill-special-parliament-session-live-updates-december-1-2026/article71763584.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "462c53de1bfaef2d",
-   "time": "2026-12-01T01:50:07+00:00",
-   "source": "The Hindu",
-   "title": "Los Angeles faces ‘life-threatening’ flooding as potent storm brews",
-   "url": "https://www.thehindu.com/news/international/los-angeles-faces-life-threatening-flooding-as-potent-storm-brews/article71763583.ece",
-   "paper": "GS-III",
-   "topic": "Disaster Management",
-   "exam": "Both"
-  },
-  {
-   "id": "bb14e9a9683a7734",
-   "time": "2026-12-01T01:20:41+00:00",
-   "source": "The Hindu",
-   "title": "Delimitation Bill Parliament debate: Key developments on Day 1",
-   "url": "https://www.thehindu.com/news/national/delimitation-bill-parliament-debate-key-developments-on-day-1/article71761441.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "a1b0cbe66b1909b6",
-   "time": "2026-12-01T00:14:18+00:00",
-   "source": "The Hindu",
-   "title": "China says reports of satellite activity during Pahalgam terror attack are ‘ill-motivated’",
-   "url": "https://www.thehindu.com/news/international/china-says-reports-of-satellite-activity-during-pahalgam-terror-attack-are-ill-motivated/article71763555.ece",
+   "id": "52819061acfc3bbe",
+   "time": "2026-12-01T15:32:33.851372+00:00",
+   "source": "DD News",
+   "title": "अंतरिक्ष तकनीक के इस्तेमाल को बढ़ावा देने के लिए IN-SPACe और BISAG-N में समझौता",
+   "url": "https://ddnews.gov.in/the-global-technology-summit-will-begin-in-delhi-on-december-2-representatives-from-over-20-countries-will-participate/",
    "paper": "GS-III",
    "topic": "Science & Tech",
    "exam": "Both"
   },
   {
-   "id": "daadae2a30dfcb77",
-   "time": "2026-11-30T23:02:21+00:00",
+   "id": "66cf9a759051e45d",
+   "time": "2026-12-01T15:32:33.851372+00:00",
+   "source": "DD News",
+   "title": "नवंबर में GST कलेक्शन 27.2% बढ़कर 2.16 लाख करोड़ रुपये पर पहुंचा",
+   "url": "https://ddnews.gov.in/gst-collection-rose-by-27-2-in-november-to-reach-rs-2-16-lakh-crore/",
+   "paper": "GS-III",
+   "topic": "Economy",
+   "exam": "Both"
+  },
+  {
+   "id": "041273d6546131b7",
+   "time": "2026-12-01T15:32:33.851372+00:00",
+   "source": "DD News",
+   "title": "वैश्विक सुस्ती पर भारी भारत की रफ्तार: FY27 की पहली छमाही में 7.9% रही GDP ग्रोथ, औद्योगिक उत्पादन में 13.2% का उछाल",
+   "url": "https://ddnews.gov.in/indias-momentum-defies-global-slowdown-gdp-growth-stood-at-7-9-in-the-first-half-of-fy27/",
+   "paper": "GS-III",
+   "topic": "Economy",
+   "exam": "Both"
+  },
+  {
+   "id": "07c18088951ad5f0",
+   "time": "2026-12-01T15:25:53+00:00",
    "source": "The Hindu",
-   "title": "Cong. protests over sugarcane SAP in Haryana; farmers threaten to gherao CM’s residence",
-   "url": "https://www.thehindu.com/news/national/cong-protests-over-sugarcane-sap-in-haryana-farmers-threaten-to-gherao-cms-residence/article71762043.ece",
+   "title": "Mandya Krishi Mela draws farmers in big numbers on second day",
+   "url": "https://www.thehindu.com/news/national/karnataka/mandya-krishi-mela-draws-farmers-in-big-numbers-on-second-day/article71765202.ece",
    "paper": "GS-III",
    "topic": "Agriculture",
    "exam": "Both"
   },
   {
-   "id": "cdf8651c0e180ef6",
-   "time": "2026-11-30T22:28:35+00:00",
+   "id": "c17ce2667076e97b",
+   "time": "2026-12-01T15:23:02+00:00",
    "source": "The Hindu",
-   "title": "If the Constitution Amendment is defeated, is re-allocation of Lok Sabha seats as per latest Census really inevitable?",
-   "url": "https://www.thehindu.com/news/national/constitution-amendment-bill-parliament-vote-delimitation-latest-census-lok-sabha-seats/article71762887.ece",
+   "title": "Left parties flay Delimitation Bill, allege Centre undermining parliamentary democracy, secularism",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/left-parties-flay-delimitation-bill-allege-centre-undermining-parliamentary-democracy-secularism/article71765465.ece",
    "paper": "GS-II",
    "topic": "Polity",
    "exam": "Both"
   },
   {
-   "id": "85c1edb3282e0352",
-   "time": "2026-11-30T20:34:32+00:00",
+   "id": "729bb3a7d724a41d",
+   "time": "2026-12-01T15:12:10+00:00",
    "source": "The Hindu",
-   "title": "Delimitation Bill: Rahul, Rijiju urge each other to vote in favour of the opposite side",
-   "url": "https://www.thehindu.com/news/national/delimitation-bill-rahul-rijiju-urge-each-other-to-vote-in-favour-of-the-opposite-side/article71762727.ece",
+   "title": "Keralam govt. to issue uniform guidelines for patients admitted to hospitals without companions",
+   "url": "https://www.thehindu.com/news/national/kerala/keralam-govt-to-issue-uniform-guidelines-for-patients-admitted-to-hospitals-without-companions/article71765902.ece",
+   "paper": "GS-II",
+   "topic": "Health",
+   "exam": "Both"
+  },
+  {
+   "id": "8a39a274d850ac52",
+   "time": "2026-12-01T15:06:21+00:00",
+   "source": "The Hindu",
+   "title": "Keralam Assembly refers University Laws Amendment Bills to subject committee",
+   "url": "https://www.thehindu.com/news/national/kerala/keralam-assembly-refers-university-laws-amendment-bills-to-subject-committee/article71765842.ece",
    "paper": "GS-II",
    "topic": "Polity",
    "exam": "Both"
   },
   {
-   "id": "ea7223f2518de885",
-   "time": "2026-11-30T19:54:57+00:00",
+   "id": "203493bb2622f947",
+   "time": "2026-12-01T14:57:25+00:00",
    "source": "The Hindu",
-   "title": "K. Varish and Shyjal, accused in CMRL-Exalogic payoff case, approach Kerala High Court against ED investigation",
-   "url": "https://www.thehindu.com/news/national/kerala/k-varish-and-shyjal-accused-in-cmrl-exalogic-payoff-case-approach-kerala-high-court-against-ed-investigation/article71762282.ece",
+   "title": "Farmers’ forum calls for handing over wild elephant calves to temples",
+   "url": "https://www.thehindu.com/news/national/kerala/farmers-forum-calls-for-handing-over-wild-elephant-calves-to-temples/article71765898.ece",
+   "paper": "GS-III",
+   "topic": "Agriculture",
+   "exam": "Both"
+  },
+  {
+   "id": "620657c2f133a28e",
+   "time": "2026-12-01T14:51:55+00:00",
+   "source": "The Hindu",
+   "title": "Keralam’s private universities, Knowledge Valley Bill sparks debate, referred to subject committee",
+   "url": "https://www.thehindu.com/news/national/kerala/keralams-private-universities-knowledge-valley-bill-sparks-debate-referred-to-subject-committee/article71765848.ece",
    "paper": "GS-II",
    "topic": "Polity",
    "exam": "Both"
   },
   {
-   "id": "4f12a0221c6193fe",
-   "time": "2026-11-30T19:43:16+00:00",
+   "id": "bc069fcdd260eb80",
+   "time": "2026-12-01T14:41:08+00:00",
    "source": "The Hindu",
-   "title": "Kerala High Court revokes suspension of Cusat employees",
-   "url": "https://www.thehindu.com/news/national/kerala/kerala-high-court-revokes-suspension-of-cusat-employees/article71762056.ece",
+   "title": "Karnataka High Court rejects plea for demolishing old taluk office building in Udupi",
+   "url": "https://www.thehindu.com/news/national/karnataka/karnataka-high-court-rejects-plea-for-demolishing-old-taluk-office-building-in-udupi/article71765521.ece",
    "paper": "GS-II",
    "topic": "Polity",
    "exam": "Both"
   },
   {
-   "id": "d0495348c95f3bce",
-   "time": "2026-11-30T19:33:13+00:00",
+   "id": "1b69423935ea03ce",
+   "time": "2026-12-01T14:34:32+00:00",
    "source": "The Hindu",
-   "title": "10,023 matrimonial disputes recorded during COVID-19 pandemic in Tamil Nadu and Puducherry, says Madras High Court",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/10023-matrimonial-disputes-recorded-during-covid-19-pandemic-in-tamil-nadu-and-puducherry-says-madras-high-court/article71761240.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "a72da174962c1f4e",
-   "time": "2026-11-30T19:19:50+00:00",
-   "source": "The Hindu",
-   "title": "Box of ornaments found at Melukote temple to be probed",
-   "url": "https://www.thehindu.com/news/national/karnataka/box-of-ornaments-found-at-melukote-temple-to-be-probed/article71762383.ece",
+   "title": "Beyond heritage and monuments: Badami’s rocks draw adventure seekers from India, abroad",
+   "url": "https://www.thehindu.com/news/national/karnataka/beyond-heritage-and-monuments-badamis-rocks-draw-adventure-seekers-from-india-abroad/article71765453.ece",
    "paper": "GS-I",
    "topic": "Art & Culture",
+   "exam": "Both"
+  },
+  {
+   "id": "6febf0528df7e1d7",
+   "time": "2026-12-01T14:33:06+00:00",
+   "source": "The Hindu",
+   "title": "Expatriates’ pension, health insurance schemes will have to be overhauled, says Keralam CM Satheesan",
+   "url": "https://www.thehindu.com/news/national/kerala/expatriates-pension-health-insurance-schemes-will-have-to-be-overhauled-says-keralam-cm-satheesan/article71765383.ece",
+   "paper": "GS-II",
+   "topic": "Health",
+   "exam": "Both"
+  },
+  {
+   "id": "fbccb66e51ad60d8",
+   "time": "2026-12-01T14:31:47+00:00",
+   "source": "The Hindu",
+   "title": "Lula picks banker Trabuco to balance fiscal discipline with social spending",
+   "url": "https://www.thehindu.com/news/international/lula-picks-banker-trabuco-to-balance-fiscal-discipline-with-social-spending/article71764712.ece",
+   "paper": "GS-III",
+   "topic": "Economy",
+   "exam": "Both"
+  },
+  {
+   "id": "f27c6014e9d5b703",
+   "time": "2026-12-01T14:31:19+00:00",
+   "source": "The Hindu",
+   "title": "Telangana Pollution Control Board recommends closure of five industries over eco violations",
+   "url": "https://www.thehindu.com/news/cities/Hyderabad/telangana-pollution-control-board-recommends-closure-of-five-industries-over-eco-violations/article71765358.ece",
+   "paper": "GS-III",
+   "topic": "Environment",
+   "exam": "Both"
+  },
+  {
+   "id": "795d2e331828eb56",
+   "time": "2026-12-01T13:49:50+00:00",
+   "source": "The Hindu",
+   "title": "Novartis' skin disease drug shows mixed data in late-stage studies",
+   "url": "https://www.thehindu.com/sci-tech/health/novartis-skin-disease-drug-shows-mixed-data-in-late-stage-studies/article71765141.ece",
+   "paper": "GS-II",
+   "topic": "Health",
    "exam": "Both"
   },
   {
@@ -181,6 +211,16 @@
    "exam": "Both"
   },
   {
+   "id": "98a4e8f8ad42defb",
+   "time": "2026-11-29T00:30:00+00:00",
+   "source": "Indian Express",
+   "title": "Where India’s AI servers will live: 34 of 80 new data centres are coming up in Mumbai",
+   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ee8d7ad424dfd81868efb97b3b882&url=https%3a%2f%2findianexpress.com%2farticle%2fcities%2fmumbai%2fmumbai-data-centres-pipeline-knight-frank-india-100-mw-aws-thane-10982972%2f&c=5725821423345645608&mkt=en-us",
+   "paper": "GS-III",
+   "topic": "Science & Tech",
+   "exam": "Both"
+  },
+  {
    "id": "73c83ca228fd1aeb",
    "time": "2026-11-28T09:17:07+00:00",
    "source": "Indian Express",
@@ -199,97 +239,7 @@
    "paper": "GS-II",
    "topic": "Polity",
    "exam": "Both"
-  },
-  {
-   "id": "496dce310ea5a40e",
-   "time": "2026-11-27T14:28:38.597084+00:00",
-   "source": "DD News",
-   "title": "निर्यात बढ़ाने के लिए वैश्विक बाजारों पर ध्यान दें: RBI गवर्नर",
-   "url": "https://ddnews.gov.in/focus-on-global-markets-to-boost-exports-rbi-governor/",
-   "paper": "GS-III",
-   "topic": "Economy",
-   "exam": "Both"
-  },
-  {
-   "id": "dd765f58d5f38a7e",
-   "time": "2026-11-27T14:28:38.597084+00:00",
-   "source": "DD News",
-   "title": "मॉस्को में 16 वर्षीय भारतीय AI इनोवेटर से मिले रूसी राष्ट्रपति, पीएम मोदी के ‘मेक इन इंडिया’ विजन की जमकर की सराहना",
-   "url": "https://ddnews.gov.in/russian-president-putin-meets-16-year-old-indian-ai-innovator-in-moscow-praises-pm-modis-make-in-india-vision/",
-   "paper": "GS-III",
-   "topic": "Science & Tech",
-   "exam": "Both"
-  },
-  {
-   "id": "6287397b03b6aae3",
-   "time": "2026-11-27T14:28:38.597084+00:00",
-   "source": "DD News",
-   "title": "छात्रों के लिए Google की AI समरी बंद, लॉस एंजिलिस के स्कूलों ने उठाया कदम",
-   "url": "https://ddnews.gov.in/googles-ai-summaries-disabled-for-students-los-angeles-schools-take-action/",
-   "paper": "GS-III",
-   "topic": "Science & Tech",
-   "exam": "Both"
-  },
-  {
-   "id": "43ed557c5b31b6a0",
-   "time": "2026-11-27T12:53:08+00:00",
-   "source": "Indian Express",
-   "title": "INDIA bloc meet tomorrow, Sharad Pawar’s NCP formally extends support to delimitation bill",
-   "url": "https://indianexpress.com/article/india/ncp-sp-support-delimitation-bill-congress-india-bloc-10981405/",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "eff09b0080f4d46a",
-   "time": "2026-11-27T09:02:06+00:00",
-   "source": "Indian Express",
-   "title": "Cabinet clears women’s quota Bill with ‘50%’ change that may tilt the balance",
-   "url": "https://indianexpress.com/article/india/women-reservation-delimitation-gets-cabinet-approval-10980995/",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "0f92b6b1c812e6dc",
-   "time": "2026-11-27T08:08:12+00:00",
-   "source": "Indian Express",
-   "title": "Japan space agency unveils Chandrayaan-5 rover prototype ahead of 2028 lunar mission",
-   "url": "https://indianexpress.com/article/india/handrayaan-5-jaxa-lunar-rover-prototype-lupex-mission-10980933/",
-   "paper": "GS-III",
-   "topic": "Science & Tech",
-   "exam": "Both"
-  },
-  {
-   "id": "9d2192b5271c7a3b",
-   "time": "2026-11-27T08:04:26+00:00",
-   "source": "Indian Express",
-   "title": "‘Canara Bank’ called retired CAG officer, 89, promising pension. Then he lost his savings",
-   "url": "https://indianexpress.com/article/india/retired-cag-officer-canara-bank-pension-apk-file-10980846/",
-   "paper": "GS-III",
-   "topic": "Economy",
-   "exam": "Both"
-  },
-  {
-   "id": "62276071fc0fbda1",
-   "time": "2026-11-27T07:09:38+00:00",
-   "source": "Indian Express",
-   "title": "Chennai couple donates Rs 208-crore gold, diamonds to Tirupati temple trust",
-   "url": "https://indianexpress.com/article/india/chennai-couple-gold-ornaments-diamonds-tirupati-temple-trust-10980763/",
-   "paper": "GS-I",
-   "topic": "Art & Culture",
-   "exam": "Both"
-  },
-  {
-   "id": "8fd28de20c0b653b",
-   "time": "2026-11-27T06:58:35+00:00",
-   "source": "Indian Express",
-   "title": "NCP (SP) issues whip to all 8 Lok Sabha MPs amid buzz Pawar may back delimitation bill",
-   "url": "https://indianexpress.com/article/india/special-parliament-session-ncp-sp-whip-lok-sabha-mps-delimitation-10980755/",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
   }
  ],
- "updated": "2026-12-01T03:23:15.614709+00:00"
+ "updated": "2026-12-01T15:32:33.851372+00:00"
 }
