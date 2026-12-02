@@ -1,123 +1,213 @@
 {
  "items": [
   {
-   "id": "f6d8f85a6d1deac4",
-   "time": "2026-12-02T03:25:15+00:00",
+   "id": "bc589acab86ecb4f",
+   "time": "2026-12-02T15:33:29+00:00",
    "source": "The Hindu",
-   "title": "Why is DeepSeek, the low-cost AI challenger that shunned outside investors, raising nearly $23 billion? | Explained",
-   "url": "https://www.thehindu.com/sci-tech/technology/why-is-deepseek-the-low-cost-ai-challenger-that-shunned-outside-investors-raising-nearly-23-billion-explained/article71766017.ece",
-   "paper": "GS-III",
-   "topic": "Science & Tech",
-   "exam": "Both"
-  },
-  {
-   "id": "7b7234fe87265cfb",
-   "time": "2026-12-02T02:58:31+00:00",
-   "source": "The Hindu",
-   "title": "Delimitation Bill Parliament session: Key developments on Day 2",
-   "url": "https://www.thehindu.com/news/national/delimitation-bill-parliament-session-key-developments-on-day2/article71765138.ece",
+   "title": "Ragging prohibition Bill presented in Keralam Assembly",
+   "url": "https://www.thehindu.com/news/national/kerala/ragging-prohibition-bill-presented-in-keralam-assembly/article71769648.ece",
    "paper": "GS-II",
    "topic": "Polity",
    "exam": "Both"
   },
   {
-   "id": "20e7153f0413adef",
-   "time": "2026-12-02T02:57:09+00:00",
+   "id": "bd18d6816b282d18",
+   "time": "2026-12-02T15:28:22+00:00",
    "source": "The Hindu",
-   "title": "All eyes on new chairman Jagannath Nayak as Centre splits DRDO leadership",
-   "url": "https://www.thehindu.com/sci-tech/science/all-eyes-on-new-chairman-jagannath-nayak-as-centre-splits-drdo-leadership/article71767712.ece",
-   "paper": "GS-III",
-   "topic": "Science & Tech",
-   "exam": "Both"
-  },
-  {
-   "id": "f59cbd1350dfcc3f",
-   "time": "2026-12-02T02:46:56+00:00",
-   "source": "The Hindu",
-   "title": "GOP Senate chair floats subpoena after Lutnick backs out of appearance on Nvidia, China chip exports",
-   "url": "https://www.thehindu.com/news/international/gop-senate-chair-floats-subpoena-after-lutnick-backs-out-of-appearance-on-nvidia-china-chip-exports/article71767704.ece",
-   "paper": "GS-III",
-   "topic": "Economy",
-   "exam": "Both"
-  },
-  {
-   "id": "e031982621b49569",
-   "time": "2026-12-02T02:08:12+00:00",
-   "source": "The Hindu",
-   "title": "Special Parliament session on delimitation LIVE: Bill clears Lok Sabha with 363 votes in favour; Rajya Sabha debate today",
-   "url": "https://www.thehindu.com/news/national/special-parliament-session-on-delimitation-bill-cleared-in-lok-sabha-rajya-sabha-debate-live-updates-december-2-2026/article71767649.ece",
+   "title": "Women’s Reservation Bill hailed as boost to political representation, leadership opportunities",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/womens-reservation-bill-hailed-as-boost-to-political-representation-leadership-opportunities/article71769349.ece",
    "paper": "GS-II",
    "topic": "Polity",
    "exam": "Both"
   },
   {
-   "id": "600476309800e4d1",
-   "time": "2026-12-02T01:49:00+00:00",
+   "id": "f1a273e3907f5758",
+   "time": "2026-12-02T15:19:07+00:00",
    "source": "The Hindu",
-   "title": "Delimitation Bill passes the Lok Sabha test with a 363-166 vote margin",
-   "url": "https://www.thehindu.com/news/national/delimitation-bill-passes-the-lok-sabha-test-with-a-363-166-vote-margin/article71766537.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "9c4699ab47b28c5b",
-   "time": "2026-12-02T01:35:32+00:00",
-   "source": "The Hindu",
-   "title": "Farmers demand use of Kotagiri Road during peak hours to transport vegetables to Mettupalayam",
-   "url": "https://www.thehindu.com/news/cities/Coimbatore/farmers-demand-use-of-kotagiri-road-during-peak-hours-to-transport-vegetables-to-mettupalayam/article71764574.ece",
+   "title": "Sanitation push for seven sports venues in Cyberabad ahead of Khelo India",
+   "url": "https://www.thehindu.com/news/cities/Hyderabad/sanitation-push-for-seven-sports-venues-in-cyberabad-ahead-of-khelo-india/article71769754.ece",
    "paper": "GS-III",
-   "topic": "Agriculture",
+   "topic": "Internal Security",
    "exam": "Both"
   },
   {
-   "id": "c810ab059a0b70f7",
-   "time": "2026-12-01T23:50:34+00:00",
+   "id": "3593c8060da16da8",
+   "time": "2026-12-02T15:14:55+00:00",
    "source": "The Hindu",
-   "title": "A Hindu may pray in a church, read the Bible, keep an image of Christ and still remain a Hindu: Madras High Court",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/a-hindu-may-pray-in-a-church-read-the-bible-keep-an-image-of-christ-and-still-remain-a-hindu-madras-high-court/article71766476.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "58905934f26f5251",
-   "time": "2026-12-01T23:16:28+00:00",
-   "source": "The Hindu",
-   "title": "U.S. House approves Bill to force release of more Epstein files",
-   "url": "https://www.thehindu.com/news/international/us-house-approves-bill-to-force-release-of-more-epstein-files/article71766965.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "ac2784a7a36d92ec",
-   "time": "2026-12-01T23:08:08+00:00",
-   "source": "The Hindu",
-   "title": "Paraguay arrests former first lady in probe of bank collapse that toppled her husband",
-   "url": "https://www.thehindu.com/news/international/paraguay-arrests-former-first-lady-in-probe-of-bank-collapse-that-toppled-her-husband/article71766954.ece",
-   "paper": "GS-III",
-   "topic": "Economy",
-   "exam": "Both"
-  },
-  {
-   "id": "c0c111332e916bc0",
-   "time": "2026-12-01T22:36:12+00:00",
-   "source": "The Hindu",
-   "title": "Bihar govt. recruits over 9,000 new healthcare personnel",
-   "url": "https://www.thehindu.com/news/national/bihar/bihar-govt-recruits-over-9000-new-healthcare-personnel/article71765385.ece",
+   "title": "Menstrual health should be discussed openly to dispel misconceptions, says DC",
+   "url": "https://www.thehindu.com/news/national/karnataka/menstrual-health-should-be-discussed-openly-to-dispel-misconceptions-says-dc/article71761576.ece",
    "paper": "GS-II",
    "topic": "Health",
    "exam": "Both"
   },
   {
-   "id": "bd6b9697694b22a1",
-   "time": "2026-12-01T20:50:25+00:00",
+   "id": "5d0b895c1bd694a5",
+   "time": "2026-12-02T15:03:28+00:00",
    "source": "The Hindu",
-   "title": "In Rajasthan, rising prices impact access to education, healthcare",
-   "url": "https://www.thehindu.com/news/national/rajasthan/in-rajasthan-rising-prices-impact-access-to-education-healthcare/article71765392.ece",
+   "title": "Salim Ali centre to assess forest carrying capacity: Keralam Minister",
+   "url": "https://www.thehindu.com/news/national/kerala/salim-ali-centre-to-assess-forest-carrying-capacity-keralam-minister/article71769438.ece",
+   "paper": "GS-III",
+   "topic": "Environment",
+   "exam": "Both"
+  },
+  {
+   "id": "5815a4e655ee7140",
+   "time": "2026-12-02T14:56:52+00:00",
+   "source": "The Hindu",
+   "title": "State authority cannot override foreign degree equivalence certificate issued by UGC for engineering course under VTU, says Karnataka High Court",
+   "url": "https://www.thehindu.com/news/national/karnataka/state-authority-cannot-override-foreign-degree-equivalence-certificate-issued-by-ugc-for-engineering-course-under-vtu-says-karnataka-high-court/article71769273.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "c4f171d618e803be",
+   "time": "2026-12-02T14:54:12+00:00",
+   "source": "The Hindu",
+   "title": "Spending on welfare and other schemes 17%, overall expenditure of budget approx 27%: RTI on minorities spending",
+   "url": "https://www.thehindu.com/news/national/telangana/spending-on-welfare-and-other-schemes-17-overall-expenditure-of-budget-approx-27-rti-on-minorities-spending/article71769846.ece",
+   "paper": "GS-III",
+   "topic": "Economy",
+   "exam": "Both"
+  },
+  {
+   "id": "aa5ca43e42c52a79",
+   "time": "2026-12-02T13:50:45+00:00",
+   "source": "Indian Express",
+   "title": "‘Many were happy to see Modi lose in April’: PM’s Rajya Sabha address on delimitation",
+   "url": "https://indianexpress.com/article/india/pm-modi-rajya-sabha-speech-delimitation-debate-womens-reservation-bill-congress-10988665/",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "d60d437e8da157ed",
+   "time": "2026-12-02T13:32:32+00:00",
+   "source": "Indian Express",
+   "title": "‘Didn’t call anyone traitor even after first setback’: PM Modi in Rajya Sabha",
+   "url": "https://indianexpress.com/article/india/we-didnt-succeed-in-april-that-was-our-first-setback-in-12-years-pm-modi-10988703/",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "59b0d2d4d5db8cc8",
+   "time": "2026-12-02T10:33:12+00:00",
+   "source": "The Hindu",
+   "title": "Pope slams ‘racist’ attacks on churches in West Bank",
+   "url": "https://www.thehindu.com/news/international/pope-slams-racist-attacks-on-churches-in-west-bank/article71768736.ece",
+   "paper": "GS-III",
+   "topic": "Economy",
+   "exam": "Both"
+  },
+  {
+   "id": "a86b87bcf01be559",
+   "time": "2026-12-02T09:05:24+00:00",
+   "source": "The Hindu",
+   "title": "Google sued by parents to bar Gemini AI tools from classrooms",
+   "url": "https://www.thehindu.com/sci-tech/technology/google-sued-by-parents-to-bar-gemini-ai-tools-from-classrooms/article71767708.ece",
+   "paper": "GS-III",
+   "topic": "Science & Tech",
+   "exam": "Both"
+  },
+  {
+   "id": "6de2da56f5918257",
+   "time": "2026-12-02T08:51:24+00:00",
+   "source": "The Hindu",
+   "title": "Warren Buffett omits annual donation to Bill Gates’ foundation after his Epstein ties were disclosed",
+   "url": "https://www.thehindu.com/news/international/warren-buffett-omits-annual-donation-to-bill-gates-foundation-after-his-epstein-ties-were-disclosed/article71222154.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "1509508ad9a13bd7",
+   "time": "2026-12-02T07:07:26+00:00",
+   "source": "The Hindu",
+   "title": "Google to assemble the hardware behind its AI in Visakhapatnam, train Andhra teachers on Gemini",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/google-to-assemble-the-hardware-behind-its-ai-in-visakhapatnam-train-andhra-teachers-on-gemini/article71768012.ece",
+   "paper": "GS-III",
+   "topic": "Science & Tech",
+   "exam": "Both"
+  },
+  {
+   "id": "b2c7757c55a3e8c7",
+   "time": "2026-12-02T06:44:28+00:00",
+   "source": "The Hindu",
+   "title": "Protecting health and healthcare workers",
+   "url": "https://www.thehindu.com/sci-tech/health/health-matters-newsletter-protecting-health-and-healthcare-workers/article71763965.ece",
    "paper": "GS-II",
    "topic": "Health",
+   "exam": "Both"
+  },
+  {
+   "id": "6f1260bf7bbd22be",
+   "time": "2026-12-02T06:39:02+00:00",
+   "source": "Indian Express",
+   "title": "Why Supriya Sule’s Savitribai Phule remark during Delimitation Bill defence sparked a row",
+   "url": "https://indianexpress.com/article/india/supriya-sule-savitribai-phule-shen-khane-delimitation-bill-controversy-10987892/",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "22e34b767f29aad9",
+   "time": "2026-12-02T05:59:56+00:00",
+   "source": "Indian Express",
+   "title": "Who is Amar Kale, the lone NCP (SP) MP who defied the party whip on the Delimitation Bill?",
+   "url": "https://indianexpress.com/article/india/amar-kale-lone-ncp-sp-mp-delimitation-bill-vote-10987831/",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "86fbbd510e84b226",
+   "time": "2026-12-01T23:21:07+00:00",
+   "source": "Indian Express",
+   "title": "Amid Opposition vs Opposition debate, new and old friendships on display in Lok Sabha",
+   "url": "https://indianexpress.com/article/india/delimitation-opposition-vs-opposition-debate-old-friendships-on-display-in-lok-sabha-10987441/",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "1b4b1d120157b7ef",
+   "time": "2026-12-01T23:09:18+00:00",
+   "source": "Indian Express",
+   "title": "Supreme Court Aravalli panel rejects 100-m rule, moots graded protection for landscape",
+   "url": "https://indianexpress.com/article/india/supreme-court-aravalli-panel-rejects-100-m-rule-10987393/",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "15b4d8bd182b7fef",
+   "time": "2026-12-01T16:38:30+00:00",
+   "source": "Indian Express",
+   "title": "NCP-SP MP Amar Kale defies party whip, votes against delimitation Bill",
+   "url": "https://indianexpress.com/article/india/amar-kale-ncp-sp-whip-votes-against-delimitation-bill-sharad-pawar-shinde-sena-10987224/",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "533943c15fc4609f",
+   "time": "2026-12-01T16:26:46+00:00",
+   "source": "Indian Express",
+   "title": "Delimitation Bill cleared, Prashant Kishor has a warning for Bihar",
+   "url": "https://indianexpress.com/article/india/prashant-kishor-bihar-warning-delimitation-bill-cleared-10987226/",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "05b2a114a07de9e0",
+   "time": "2026-12-01T15:48:01+00:00",
+   "source": "Indian Express",
+   "title": "Watch: Sharad Pawar watches daughter Supriya Sule’s Lok Sabha speech from hospital amid ‘house arrest’ row",
+   "url": "https://indianexpress.com/article/india/ncp-sp-shares-video-sharad-pawar-watching-supriya-sule-lok-sabha-speech-hospital-counters-sanjay-raut-solitary-confinement-claim-10987130/",
+   "paper": "GS-II",
+   "topic": "Polity",
    "exam": "Both"
   },
   {
@@ -151,6 +241,36 @@
    "exam": "Both"
   },
   {
+   "id": "bae47e11669b808f",
+   "time": "2026-12-01T13:54:24+00:00",
+   "source": "Indian Express",
+   "title": "Negotiations for bilateral trade pact with US at advanced stage: MEA",
+   "url": "https://indianexpress.com/article/india/india-us-bilateral-trade-pact-negotiations-advanced-stage-10987020/",
+   "paper": "GS-II",
+   "topic": "International Relations",
+   "exam": "Both"
+  },
+  {
+   "id": "a22ec29662e7ce0e",
+   "time": "2026-12-01T11:31:11+00:00",
+   "source": "Indian Express",
+   "title": "RBI Bank Holidays: Banks to remain closed for 13 days in December – Check dates & city-wise closure list",
+   "url": "https://indianexpress.com/article/india/rbi-bank-holidays-banks-to-remain-closed-for-13-days-in-december-check-dates-city-wise-closure-list-10986707/",
+   "paper": "GS-III",
+   "topic": "Economy",
+   "exam": "Both"
+  },
+  {
+   "id": "e08e66c84ed1ba33",
+   "time": "2026-12-01T10:42:48+00:00",
+   "source": "Indian Express",
+   "title": "German AI researcher found dead ‘in pool of blood’ at Bhopal home",
+   "url": "https://indianexpress.com/article/india/german-ai-researcher-philipp-emanuel-weidmann-heretic-founder-found-dead-github-post-10986683/",
+   "paper": "GS-III",
+   "topic": "Science & Tech",
+   "exam": "Both"
+  },
+  {
    "id": "213ae801a2fd7d25",
    "time": "2026-11-30T14:39:39.953746+00:00",
    "source": "DD News",
@@ -179,67 +299,7 @@
    "paper": "GS-II",
    "topic": "Polity",
    "exam": "Both"
-  },
-  {
-   "id": "3088c2c27f557aa7",
-   "time": "2026-11-29T13:40:54+00:00",
-   "source": "Indian Express",
-   "title": "‘Even if they hide in paataal…’ J&K L-G issues stern warning against terror",
-   "url": "https://indianexpress.com/article/india/no-place-for-terrorism-or-separatism-in-new-jammu-kashmir-l-g-manoj-sinha-10983678/",
-   "paper": "GS-III",
-   "topic": "Internal Security",
-   "exam": "Both"
-  },
-  {
-   "id": "6c28e5cd2093eb6b",
-   "time": "2026-11-29T01:30:26+00:00",
-   "source": "Indian Express",
-   "title": "NDA counter to Oppositon that South states hit hard: 60% of their MPs back Bill",
-   "url": "https://indianexpress.com/article/india/nda-counter-to-oppositon-that-south-states-hit-hard-60-of-their-mps-back-bill-10982838/",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "2af96e25aeda8d0d",
-   "time": "2026-11-29T00:49:00+00:00",
-   "source": "Indian Express",
-   "title": "Hasina eyes return to Bangladesh via land border crossing",
-   "url": "https://indianexpress.com/article/india/sheikh-hasina-bangladesh-return-land-border-crossing-10982862/",
-   "paper": "GS-III",
-   "topic": "Internal Security",
-   "exam": "Both"
-  },
-  {
-   "id": "98a4e8f8ad42defb",
-   "time": "2026-11-29T00:30:00+00:00",
-   "source": "Indian Express",
-   "title": "Where India’s AI servers will live: 34 of 80 new data centres are coming up in Mumbai",
-   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ee8d7ad424dfd81868efb97b3b882&url=https%3a%2f%2findianexpress.com%2farticle%2fcities%2fmumbai%2fmumbai-data-centres-pipeline-knight-frank-india-100-mw-aws-thane-10982972%2f&c=5725821423345645608&mkt=en-us",
-   "paper": "GS-III",
-   "topic": "Science & Tech",
-   "exam": "Both"
-  },
-  {
-   "id": "cb02a2f0130b7cd6",
-   "time": "2026-11-29T00:30:00+00:00",
-   "source": "Indian Express",
-   "title": "Where India’s AI servers will live: 34 of 80 new data centres are coming up in Mumbai",
-   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0f92fc557f495a8160a61c1a5cb774&url=https%3a%2f%2findianexpress.com%2farticle%2fcities%2fmumbai%2fmumbai-data-centres-pipeline-knight-frank-india-100-mw-aws-thane-10982972%2f&c=5725821423345645608&mkt=en-us",
-   "paper": "GS-III",
-   "topic": "Science & Tech",
-   "exam": "Both"
-  },
-  {
-   "id": "73c83ca228fd1aeb",
-   "time": "2026-11-28T09:17:07+00:00",
-   "source": "Indian Express",
-   "title": "No relief for IAS officer Shikhar Agrawal, Supreme Court asks Rajasthan HC to hear case early",
-   "url": "https://indianexpress.com/article/india/shikhar-agrawal-supreme-court-rajasthan-hc-early-hearing-10982373/",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
   }
  ],
- "updated": "2026-12-02T03:38:31.074999+00:00"
+ "updated": "2026-12-02T15:34:15.747472+00:00"
 }
