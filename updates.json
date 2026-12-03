@@ -1,121 +1,151 @@
 {
  "items": [
   {
-   "id": "091f3ac16b793d71",
-   "time": "2026-12-03T03:49:59+00:00",
+   "id": "09ff23a4ae2195ea",
+   "time": "2026-12-03T15:50:22.451774+00:00",
+   "source": "PIB",
+   "title": "संस्कृति मंत्रालय ने शास्त्रीय और लोक कलाकारों के समर्थन के लिए स्पॉटिफ़ाई के साथ समझौता ज्ञापन (MoU) पर हस्ताक्षर किए",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345361",
+   "paper": "GS-II",
+   "topic": "International Relations",
+   "exam": "Both"
+  },
+  {
+   "id": "3accfba668aaf343",
+   "time": "2026-12-03T15:50:22.451774+00:00",
+   "source": "DD News",
+   "title": "RBI की मौद्रिक नीति से पहले बैंकिंग शेयरों में बिकवाली, सेंसेक्स और निफ्टी गिरावट के साथ बंद",
+   "url": "https://ddnews.gov.in/sell-off-in-banking-stocks-ahead-of-rbis-monetary-policy-sensex-and-nifty-close-lower/",
+   "paper": "GS-III",
+   "topic": "Economy",
+   "exam": "Both"
+  },
+  {
+   "id": "72e4f4d1b30fd1f4",
+   "time": "2026-12-03T15:50:22.451774+00:00",
+   "source": "DD News",
+   "title": "भारत में अगले पांच वर्षों में 28% नौकरियां AI से प्रभावित होने की आशंका: WEF रिपोर्ट",
+   "url": "https://ddnews.gov.in/28-of-jobs-in-india-are-expected-to-be-impacted-by-ai-over-the-next-five-years-wef-report/",
+   "paper": "GS-III",
+   "topic": "Science & Tech",
+   "exam": "Both"
+  },
+  {
+   "id": "e4cd9dc85ee9f33c",
+   "time": "2026-12-03T15:47:17+00:00",
    "source": "The Hindu",
-   "title": "Delimitation Bill Parliament Session: Key developments on Day 3",
-   "url": "https://www.thehindu.com/news/national/delimitation-bill-rajya-sabha-parliament-session-key-developments-2026-day-3-december-2-2026/article71769343.ece",
+   "title": "Revanth reviews arrangements for Invest Telangana Global Summit",
+   "url": "https://www.thehindu.com/news/national/telangana/revanth-reviews-arrangements-for-invest-telangana-global-summit/article71773719.ece",
+   "paper": "GS-II",
+   "topic": "International Relations",
+   "exam": "Both"
+  },
+  {
+   "id": "9ba03829d18550dd",
+   "time": "2026-12-03T15:46:32+00:00",
+   "source": "The Hindu",
+   "title": "Ravibabu assumes charge as director general of ni-msme",
+   "url": "https://www.thehindu.com/news/national/telangana/ravibabu-assumes-charge-as-director-general-of-ni-msme/article71773665.ece",
+   "paper": "GS-III",
+   "topic": "Economy",
+   "exam": "Both"
+  },
+  {
+   "id": "0c070f964e2ce45e",
+   "time": "2026-12-03T15:45:03+00:00",
+   "source": "The Hindu",
+   "title": "Legislation to curb sale of spurious, unsafe cosmetics soon, says Keralam Health Minister",
+   "url": "https://www.thehindu.com/news/national/kerala/legislation-to-curb-sale-of-spurious-unsafe-cosmetics-soon-says-keralam-health-minister/article71773544.ece",
+   "paper": "GS-II",
+   "topic": "Health",
+   "exam": "Both"
+  },
+  {
+   "id": "ac9b8d18b208e7fa",
+   "time": "2026-12-03T15:44:48+00:00",
+   "source": "The Hindu",
+   "title": "Karnataka government withdraws controversial parks Bill",
+   "url": "https://www.thehindu.com/news/national/karnataka/karnataka-government-withdraws-controversial-parks-bill/article71773977.ece",
    "paper": "GS-II",
    "topic": "Polity",
    "exam": "Both"
   },
   {
-   "id": "96a9ea69f14ae1ff",
-   "time": "2026-12-03T03:42:40+00:00",
+   "id": "ac4027681ee78005",
+   "time": "2026-12-03T15:42:46+00:00",
    "source": "The Hindu",
-   "title": "Special Parliament session on delimitation LIVE: Rajya Sabha set to continue debate, vote on Bills",
-   "url": "https://www.thehindu.com/news/national/parliament-session-on-delimitation-bill-rajya-sabha-voting-debate-live-updates-december-3-2026/article71771703.ece",
+   "title": "Every citizen must uphold constitutional values at home and in their hearts: C.S. Dwarakanath",
+   "url": "https://www.thehindu.com/news/national/karnataka/every-citizen-must-uphold-constitutional-values-at-home-and-in-their-hearts-cs-dwarakanath/article71773987.ece",
    "paper": "GS-II",
    "topic": "Polity",
    "exam": "Both"
   },
   {
-   "id": "058067d19e7cb13a",
-   "time": "2026-12-03T02:55:19+00:00",
+   "id": "3db4d5ea28c0efa3",
+   "time": "2026-12-03T15:37:34+00:00",
    "source": "The Hindu",
-   "title": "Gauhati High Court asks why Assam Waqf Board not constituted since 2017",
-   "url": "https://www.thehindu.com/news/national/assam/gauhati-high-court-asks-why-assam-waqf-board-not-constituted-since-2017/article71771738.ece",
+   "title": "SRM-AP signs MoU with CSIR-CRRI to advance research for road infrastructure",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/srm-ap-signs-mou-with-csir-crri-to-advance-research-for-road-infrastructure/article71773720.ece",
+   "paper": "GS-II",
+   "topic": "International Relations",
+   "exam": "Both"
+  },
+  {
+   "id": "9828d8683bbe5e7c",
+   "time": "2026-12-03T15:36:04+00:00",
+   "source": "The Hindu",
+   "title": "Bengaluru: Woman duped of ₹72,270 in fake Ramzan charity and GST scam",
+   "url": "https://www.thehindu.com/news/national/karnataka/bengaluru-woman-duped-of-72270-in-fake-ramzan-charity-and-gst-scam/article71772896.ece",
+   "paper": "GS-III",
+   "topic": "Economy",
+   "exam": "Both"
+  },
+  {
+   "id": "a860fbedab5e3ee6",
+   "time": "2026-12-03T15:34:56+00:00",
+   "source": "The Hindu",
+   "title": "Division Bench of Kerala HC quashes Single Judge order that set aside suspension of Sree Sankaracharya University of Sanskrit students",
+   "url": "https://www.thehindu.com/news/national/kerala/division-bench-of-kerala-hc-quashes-single-judge-order-that-set-aside-suspension-of-sree-sankaracharya-university-of-sanskrit-students/article71773337.ece",
+   "paper": "GS-II",
+   "topic": "Education",
+   "exam": "Both"
+  },
+  {
+   "id": "f2ac9ca0b1047bba",
+   "time": "2026-12-03T15:33:30+00:00",
+   "source": "The Hindu",
+   "title": "No AIIMS for Keralam for now, Centre tells High Court",
+   "url": "https://www.thehindu.com/news/national/kerala/no-aiims-for-kerala-for-now-centre-tells-kerala-high-court/article71773952.ece",
    "paper": "GS-II",
    "topic": "Polity",
    "exam": "Both"
   },
   {
-   "id": "f1115f33cb053210",
-   "time": "2026-12-03T02:34:58+00:00",
+   "id": "fb889afd0679e011",
+   "time": "2026-12-03T15:31:44+00:00",
    "source": "The Hindu",
-   "title": "Friction between institutions not a crisis, it shows the Constitution at work: CJI Surya Kant",
-   "url": "https://www.thehindu.com/news/national/friction-between-institutions-not-a-crisis-it-shows-the-constitution-at-work-cji-surya-kant/article71770383.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "89df5a9f1230f68c",
-   "time": "2026-12-03T00:02:05+00:00",
-   "source": "The Hindu",
-   "title": "Four tigers, including two cubs, found dead in Maharashtra’s wildlife sanctuary",
-   "url": "https://www.thehindu.com/news/national/maharashtra/four-tigers-including-two-cubs-found-dead-in-maharashtras-wildlife-sanctuary/article71770980.ece",
+   "title": "Climate conferences must be outcome-oriented: UN climate chief Simon Steill",
+   "url": "https://www.thehindu.com/news/international/climate-conferences-must-be-outcome-oriented-un-climate-chief-simon-steill/article71773321.ece",
    "paper": "GS-III",
    "topic": "Environment",
    "exam": "Both"
   },
   {
-   "id": "abbd529cb9d20773",
-   "time": "2026-12-02T21:08:48+00:00",
+   "id": "97bf363db636c71a",
+   "time": "2026-12-03T15:31:27+00:00",
    "source": "The Hindu",
-   "title": "Farmers set up protest camp outside Haryana CM’s office, seek higher sugarcane price",
-   "url": "https://www.thehindu.com/news/national/haryana//article71770181.ece",
-   "paper": "GS-III",
-   "topic": "Agriculture",
-   "exam": "Both"
-  },
-  {
-   "id": "ae125ca72ecd6845",
-   "time": "2026-12-02T20:45:53+00:00",
-   "source": "The Hindu",
-   "title": "Special Parliament session on delimitation: Heated debate in Rajya Sabha as it takes up delimitation Bills",
-   "url": "https://www.thehindu.com/news/national/delimitation-bills-special-session-parliament-rajya-sabha-proceedings-december-2-2026/article71768079.ece",
+   "title": "Krishna University to host inter-university women’s kabaddi tournament from December 7",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/krishna-university-to-host-inter-university-womens-kabaddi-tournament-from-december-7/article71773660.ece",
    "paper": "GS-II",
-   "topic": "Polity",
+   "topic": "Education",
    "exam": "Both"
   },
   {
-   "id": "793a0072a7e5f839",
-   "time": "2026-12-02T19:53:27+00:00",
+   "id": "d9b8e3bd84c02b48",
+   "time": "2026-12-03T15:31:25+00:00",
    "source": "The Hindu",
-   "title": "Changes to improve road and pedestrian safety can begin in Kochi, says Kerala High Court",
-   "url": "https://www.thehindu.com/news/national/kerala/changes-to-improve-road-and-pedestrian-safety-can-begin-in-kochi-says-kerala-high-court/article71770570.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "493ae54386256618",
-   "time": "2026-12-02T19:47:05+00:00",
-   "source": "The Hindu",
-   "title": "Dutch Ambassador walks cotton fields with tribal women farmers in Parvathipuram Manyam",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/dutch-ambassador-walks-cotton-fields-with-tribal-women-farmers-in-parvathipuram-manyam/article71770171.ece",
-   "paper": "GS-III",
-   "topic": "Agriculture",
-   "exam": "Both"
-  },
-  {
-   "id": "e8d183ffae42b2ed",
-   "time": "2026-12-02T19:37:14+00:00",
-   "source": "The Hindu",
-   "title": "Forest guard dies of cardiac arrest in Vellore",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/forest-guard-dies-of-cardiac-arrest-in-vellore/article71769425.ece",
-   "paper": "GS-III",
-   "topic": "Environment",
-   "exam": "Both"
-  },
-  {
-   "id": "d7881a6b6cfb5806",
-   "time": "2026-12-02T19:30:45+00:00",
-   "source": "The Hindu",
-   "title": "Fisherfolk protest demanding jobs to families affected by pollution in Ennore",
-   "url": "https://www.thehindu.com/news/cities/chennai/fisherfolk-protest-demanding-jobs-to-families-affected-by-pollution-in-ennore/article71770223.ece",
-   "paper": "GS-III",
-   "topic": "Environment",
-   "exam": "Both"
-  },
-  {
-   "id": "1bfcf3907ee303ba",
-   "time": "2026-12-02T19:06:41+00:00",
-   "source": "The Hindu",
-   "title": "Epstein files Bill heads to Trump's desk after U.S. Senate passage",
-   "url": "https://www.thehindu.com/news/international/epstein-files-bill-heads-to-trumps-desk-after-us-senate-passage/article71770727.ece",
+   "title": "Months ahead of two Delimitation Bills in the same year, Centre told Supreme Court it would wait for post-2026 Census data",
+   "url": "https://www.thehindu.com/news/national/months-ahead-of-two-delimitation-bills-in-the-same-year-centre-told-supreme-court-it-would-wait-for-post-2026-census-data/article71772894.ece",
    "paper": "GS-II",
    "topic": "Polity",
    "exam": "Both"
@@ -301,5 +331,5 @@
    "exam": "Both"
   }
  ],
- "updated": "2026-12-03T03:52:20.429298+00:00"
+ "updated": "2026-12-03T15:50:22.451774+00:00"
 }
