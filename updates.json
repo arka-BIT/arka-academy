@@ -1,123 +1,203 @@
 {
  "items": [
   {
-   "id": "46c31a928a4d1b4e",
-   "time": "2026-12-04T01:28:09+00:00",
-   "source": "The Hindu",
-   "title": "Delimitation Bill Parliament session: Key developments on Day 4",
-   "url": "https://www.thehindu.com/news/national/delimitation-bill-parliament-session-day-4-key-developments-congress-bjp-ncp-dmk-sp-ysrcp-tdp-aiadmk-brs/article71773448.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "541fe3fc8783c4a9",
-   "time": "2026-12-04T01:17:22+00:00",
-   "source": "The Hindu",
-   "title": "New political era begins with passage of Delimitation Bills: PM Modi",
-   "url": "https://www.thehindu.com/news/national/pm-narendra-modi-on-womens-quota-implementation-delimitation-bills-on-december-3-2026/article71773527.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "f4e171a7e567c588",
-   "time": "2026-12-04T01:16:47+00:00",
-   "source": "The Hindu",
-   "title": "Delimitation Bills: Rahul Gandhi alleges ₹1,000-crore deal to secure the numbers",
-   "url": "https://www.thehindu.com/news/national/rahul-gandhi-press-meet-on-delimitation-bills-passing-in-delhi-on-december-3-2026/article71773391.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "397b4a35552dadc3",
-   "time": "2026-12-04T01:06:34+00:00",
-   "source": "The Hindu",
-   "title": "Assam panel recommends shoot-at-sight orders along Bangladesh border to check infiltration",
-   "url": "https://www.thehindu.com/news/national/assam/assam-panel-recommends-shoot-at-sight-orders-along-bangladesh-border-to-check-infiltration/article71773536.ece",
-   "paper": "GS-III",
-   "topic": "Internal Security",
-   "exam": "Both"
-  },
-  {
-   "id": "ab6b40a9967b2e30",
-   "time": "2026-12-03T23:19:11+00:00",
-   "source": "The Hindu",
-   "title": "UPPSC moves Allahabad High Court against orders quashing APO, PCS prelims results",
-   "url": "https://www.thehindu.com/news/national/uttar-pradesh/uppsc-moves-allahabad-high-court-against-orders-quashing-apo-pcs-prelims-results/article71774806.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "4ac882cc2d5d7122",
-   "time": "2026-12-03T21:52:15+00:00",
-   "source": "The Hindu",
-   "title": "Bangladesh urges India to begin talks on Ganga Water Treaty",
-   "url": "https://www.thehindu.com/news/international/bangladesh-urges-india-to-begin-talks-on-ganga-water-treaty/article71774783.ece",
-   "paper": "GS-II",
-   "topic": "International Relations",
-   "exam": "Both"
-  },
-  {
-   "id": "80a68f240aa27683",
-   "time": "2026-12-03T20:24:10+00:00",
-   "source": "The Hindu",
-   "title": "Trump signs energy and infrastructure permitting Bill into law",
-   "url": "https://www.thehindu.com/news/international/trump-signs-energy-and-infrastructure-permitting-bill-into-law/article71774640.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "530e1863f949ea6d",
-   "time": "2026-12-03T19:27:48+00:00",
-   "source": "The Hindu",
-   "title": "Living on the borderline of development in Arunachal",
-   "url": "https://www.thehindu.com/news/national/arunachal-pradesh/living-on-the-borderline-of-development/article71770823.ece",
-   "paper": "GS-III",
-   "topic": "Internal Security",
-   "exam": "Both"
-  },
-  {
-   "id": "d911421eeb2bc2a1",
-   "time": "2026-12-03T19:26:29+00:00",
-   "source": "The Hindu",
-   "title": "The curse of inflation is universal in Karnataka",
-   "url": "https://www.thehindu.com/news/national/karnataka/the-curse-of-inflation-is-universal-in-karnataka/article71773871.ece",
+   "id": "eeebc0d4a4d5b368",
+   "time": "2026-12-04T14:37:25.064676+00:00",
+   "source": "DD News",
+   "title": "वैश्विक अस्थिरता के बीच भारतीय अर्थव्यवस्था की दमदार रफ्तार, FY28 में 7.3% GDP ग्रोथ का अनुमान: क्रिसिल",
+   "url": "https://ddnews.gov.in/strong-pace-of-indian-economy-amid-global-instability-7-3-gdp-growth-forecast-in-fy28-crisil-principal-economist-deepti-deshpande/",
    "paper": "GS-III",
    "topic": "Economy",
    "exam": "Both"
   },
   {
-   "id": "f0471222d0f0cc02",
-   "time": "2026-12-03T19:21:47+00:00",
-   "source": "The Hindu",
-   "title": "Manickam Tagore alleges that delimitation is being done to undermine minority representation in Parliament",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/manickam-tagore-alleges-that-delimitation-is-being-done-to-undermine-minority-representation-in-parliament/article71773185.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
+   "id": "0ffa053bf948ff8e",
+   "time": "2026-12-04T14:37:25.064676+00:00",
+   "source": "DD News",
+   "title": "ISRO ने NVS-03 उपग्रह को किया सक्रिय, NavIC की नेविगेशन सेवाएं फिर हुईं बहाल",
+   "url": "https://ddnews.gov.in/isro-has-activated-the-nvs-03-satellite-navic-navigation-services-have-been-restored/",
+   "paper": "GS-III",
+   "topic": "Science & Tech",
    "exam": "Both"
   },
   {
-   "id": "24eb256feb4f7716",
-   "time": "2026-12-03T19:15:35+00:00",
+   "id": "221d589da38800f3",
+   "time": "2026-12-04T14:37:25.064676+00:00",
+   "source": "DD News",
+   "title": "दक्षिण कोरिया में AI एजेंट ऐप पर कंपनियों ने लगाई रोक, निजता और सुरक्षा को लेकर चिंता",
+   "url": "https://ddnews.gov.in/companies-in-south-korea-restrict-ai-agent-apps-citing-concerns-over-privacy-and-security/",
+   "paper": "GS-III",
+   "topic": "Science & Tech",
+   "exam": "Both"
+  },
+  {
+   "id": "31397284b113d880",
+   "time": "2026-12-04T14:37:25.064676+00:00",
+   "source": "DD News",
+   "title": "मजबूत घरेलू मांग और मैन्युफैक्चरिंग से अर्थव्यवस्था को सहारा, RBI का GDP अनुमान बढ़कर 7.5%",
+   "url": "https://ddnews.gov.in/strong-domestic-demand-and-manufacturing-provide-support-to-the-economy-rbi-raises-gdp-forecast-to-7-5/",
+   "paper": "GS-III",
+   "topic": "Economy",
+   "exam": "Both"
+  },
+  {
+   "id": "ad7559d70ad80e10",
+   "time": "2026-12-04T14:37:25.064676+00:00",
+   "source": "DD News",
+   "title": "अगले तीन तिमाहियों तक 6% के आसपास रह सकती है महंगाई, RBI ने बढ़ाया अनुमान",
+   "url": "https://ddnews.gov.in/inflation-may-hover-around-6-for-the-next-three-quarters-rbi-raises-its-projection/",
+   "paper": "GS-III",
+   "topic": "Economy",
+   "exam": "Both"
+  },
+  {
+   "id": "483a376aaa26e025",
+   "time": "2026-12-04T14:37:25.064676+00:00",
+   "source": "DD News",
+   "title": "महंगाई के दबाव के बीच RBI का बड़ा फैसला, रेपो रेट में 50 बेसिस पॉइंट की बढ़ोतरी",
+   "url": "https://ddnews.gov.in/amidst-inflationary-pressures-rbi-takes-a-major-decision-hikes-repo-rate-by-50-basis-points/",
+   "paper": "GS-III",
+   "topic": "Economy",
+   "exam": "Both"
+  },
+  {
+   "id": "2e338da2f59c7a29",
+   "time": "2026-12-04T14:37:25.064676+00:00",
+   "source": "DD News",
+   "title": "महंगाई के दबाव के बीच RBI की मौद्रिक नीति पर नजर, 0.50 प्रतिशत तक बढ़ सकता है रेपो रेट: HSBC",
+   "url": "https://ddnews.gov.in/amid-inflationary-pressures-all-eyes-are-on-the-rbis-monetary-policy-the-repo-rate-could-be-hiked-by-up-to-0-50-percent/",
+   "paper": "GS-III",
+   "topic": "Economy",
+   "exam": "Both"
+  },
+  {
+   "id": "6aaab1ccec07181d",
+   "time": "2026-12-04T14:37:25.064676+00:00",
+   "source": "DD News",
+   "title": "RBI के फैसले से पहले शेयर बाजार सपाट खुला, सेंसेक्स 83,340 और निफ्टी 25,586 पर",
+   "url": "https://ddnews.gov.in/stock-market-opens-flat-ahead-of-rbi-decision-sensex-at-83340-and-nifty-at-25586/",
+   "paper": "GS-III",
+   "topic": "Economy",
+   "exam": "Both"
+  },
+  {
+   "id": "ee09e01f06be1128",
+   "time": "2026-12-04T14:30:06+00:00",
    "source": "The Hindu",
-   "title": "Farmers set up protest camp outside Haryana CM’s office, seek higher sugarcane price",
-   "url": "https://www.thehindu.com/news/national/haryana/farmers-set-up-protest-camp-outside-haryana-cms-office-seek-higher-sugarcane-price/article71770181.ece",
+   "title": "Karnataka government has reimbursed ₹16,000 crore, owes ₹5,800 crore towards Shakti scheme: Minister",
+   "url": "https://www.thehindu.com/news/national/karnataka/karnataka-government-has-reimbursed-16000-crore-owes-5800-crore-towards-shakti-scheme-minister/article71777569.ece",
+   "paper": "GS-II",
+   "topic": "Schemes",
+   "exam": "Both"
+  },
+  {
+   "id": "d4ffc1f1b03cee8f",
+   "time": "2026-12-04T14:29:50+00:00",
+   "source": "The Hindu",
+   "title": "Tenant farmers’ association seeks immediate release of pending input subsidy",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/tenant-farmers-association-seeks-immediate-release-of-pending-input-subsidy/article71776689.ece",
    "paper": "GS-III",
    "topic": "Agriculture",
    "exam": "Both"
   },
   {
-   "id": "df357bd7783b4843",
-   "time": "2026-12-03T19:10:45+00:00",
+   "id": "af4a84deaa46d54d",
+   "time": "2026-12-04T14:27:24+00:00",
    "source": "The Hindu",
-   "title": "School students pay tributes to investment wizard Warren Buffett",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/school-students-pay-tributes-to-investment-wizard-warren-buffett/article71773816.ece",
+   "title": "Naidu claiming credit for passage of Women’s Reservation Bill, rues YSRCP leader",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-claiming-credit-for-passage-of-womens-reservation-bill-rues-ysrcp-leader/article71776682.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "35eea5eb8ab9d01f",
+   "time": "2026-12-04T14:20:12+00:00",
+   "source": "The Hindu",
+   "title": "Critical years ahead, all hands needed on deck to make India’s space missions a success: astronaut Shubhanshu Shukla",
+   "url": "https://www.thehindu.com/news/national/kerala/critical-years-ahead-all-hands-needed-on-deck-to-make-indias-space-missions-a-success-astronaut-shubhanshu-shukla/article71777271.ece",
    "paper": "GS-III",
-   "topic": "Economy",
+   "topic": "Science & Tech",
+   "exam": "Both"
+  },
+  {
+   "id": "8d899cc8f10284a1",
+   "time": "2026-12-04T14:18:43+00:00",
+   "source": "The Hindu",
+   "title": "Rythu Sangham demands relief for farmers hit by drought, cyclones",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/rythu-sangham-demands-relief-for-farmers-hit-by-drought-cyclones/article71776672.ece",
+   "paper": "GS-III",
+   "topic": "Agriculture",
+   "exam": "Both"
+  },
+  {
+   "id": "22f7dd5b53a234fc",
+   "time": "2026-12-04T14:17:42+00:00",
+   "source": "The Hindu",
+   "title": "10-day Winter Session of Parliament to begin on December 21",
+   "url": "https://www.thehindu.com/news/national/10-day-winter-session-of-parliament-to-begin-on-december-21/article71777752.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "f65fa6a4b1ac572a",
+   "time": "2026-12-04T14:15:16+00:00",
+   "source": "The Hindu",
+   "title": "Allahabad High Court refuses to stay UPPSC PCS 2026 preliminary exam",
+   "url": "https://www.thehindu.com/news/national/uttar-pradesh/allahabad-hc-refuses-to-stay-uppscs-pcs-2026-preliminary-exam/article71776051.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "8fc049bb16e0b7e2",
+   "time": "2026-12-04T14:15:13+00:00",
+   "source": "The Hindu",
+   "title": "Karnataka: Compensation for crop loss caused by wild elephants will be taken up with CM, says Ramalinga Reddy",
+   "url": "https://www.thehindu.com/news/national/karnataka/karnataka-compensation-for-crop-loss-caused-by-wild-elephants-will-be-taken-up-with-cm-says-ramalinga-reddy/article71777145.ece",
+   "paper": "GS-III",
+   "topic": "Agriculture",
+   "exam": "Both"
+  },
+  {
+   "id": "4d46747371bf4ed2",
+   "time": "2026-12-04T14:07:45+00:00",
+   "source": "The Hindu",
+   "title": "Karnataka asks Centre to increase person-days from 125 to 175 per family under VB-G-Ram G scheme in drought-hit areas",
+   "url": "https://www.thehindu.com/news/national/karnataka/karnataka-asks-centre-to-increase-person-days-from-125-to-175-per-family-under-vb-g-ram-g-scheme-in-drought-hit-areas/article71777200.ece",
+   "paper": "GS-II",
+   "topic": "Schemes",
+   "exam": "Both"
+  },
+  {
+   "id": "8065d53a40cc9ab3",
+   "time": "2026-12-04T14:06:53+00:00",
+   "source": "The Hindu",
+   "title": "Kanhaiya Kumar questions integrity of MPs who backed delimitation Bills, says they have betrayed Bihar",
+   "url": "https://www.thehindu.com/news/national/bihar/kanhaiya-kumar-questions-integrity-of-mps-who-backed-delimitation-bills-says-they-have-betrayed-bihar/article71777049.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "1aff3e7e8ce5a823",
+   "time": "2026-12-04T14:04:53+00:00",
+   "source": "The Hindu",
+   "title": "Yadgir ZP to prioritise drinking water crisis, agrarian distress and health infrastructure: CEO Jubin Mohaptra",
+   "url": "https://www.thehindu.com/news/national/karnataka/yadgir-zp-to-prioritise-drinking-water-crisis-agrarian-distress-and-health-infrastructure-ceo-jubin-mohaptra/article71776918.ece",
+   "paper": "GS-II",
+   "topic": "Health",
+   "exam": "Both"
+  },
+  {
+   "id": "01fe45e9b5eb4b4d",
+   "time": "2026-12-04T13:59:51+00:00",
+   "source": "The Hindu",
+   "title": "Central University of Kerala signs first international MoU with Japan’s Niigata University",
+   "url": "https://www.thehindu.com/news/national/kerala/central-university-of-kerala-signs-first-international-mou-with-japans-niigata-university/article71777308.ece",
+   "paper": "GS-II",
+   "topic": "International Relations",
    "exam": "Both"
   },
   {
@@ -148,6 +228,16 @@
    "url": "https://ddnews.gov.in/28-of-jobs-in-india-are-expected-to-be-impacted-by-ai-over-the-next-five-years-wef-report/",
    "paper": "GS-III",
    "topic": "Science & Tech",
+   "exam": "Both"
+  },
+  {
+   "id": "d388680da5e4cf5a",
+   "time": "2026-12-03T02:56:00+00:00",
+   "source": "Indian Express",
+   "title": "RESERVE BANK OF INDIA NEWS",
+   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12d06b50eb4078a85132839d54b5cb&url=https%3a%2f%2findianexpress.com%2fabout%2freserve-bank-of-india%2f&c=5879795876497599758&mkt=en-us",
+   "paper": "GS-III",
+   "topic": "Economy",
    "exam": "Both"
   },
   {
@@ -261,16 +351,6 @@
    "exam": "Both"
   },
   {
-   "id": "041273d6546131b7",
-   "time": "2026-12-01T15:32:33.851372+00:00",
-   "source": "DD News",
-   "title": "वैश्विक सुस्ती पर भारी भारत की रफ्तार: FY27 की पहली छमाही में 7.9% रही GDP ग्रोथ, औद्योगिक उत्पादन में 13.2% का उछाल",
-   "url": "https://ddnews.gov.in/indias-momentum-defies-global-slowdown-gdp-growth-stood-at-7-9-in-the-first-half-of-fy27/",
-   "paper": "GS-III",
-   "topic": "Economy",
-   "exam": "Both"
-  },
-  {
    "id": "bae47e11669b808f",
    "time": "2026-12-01T13:54:24+00:00",
    "source": "Indian Express",
@@ -289,47 +369,7 @@
    "paper": "GS-III",
    "topic": "Economy",
    "exam": "Both"
-  },
-  {
-   "id": "e08e66c84ed1ba33",
-   "time": "2026-12-01T10:42:48+00:00",
-   "source": "Indian Express",
-   "title": "German AI researcher found dead ‘in pool of blood’ at Bhopal home",
-   "url": "https://indianexpress.com/article/india/german-ai-researcher-philipp-emanuel-weidmann-heretic-founder-found-dead-github-post-10986683/",
-   "paper": "GS-III",
-   "topic": "Science & Tech",
-   "exam": "Both"
-  },
-  {
-   "id": "213ae801a2fd7d25",
-   "time": "2026-11-30T14:39:39.953746+00:00",
-   "source": "DD News",
-   "title": "Parliament: बीजेपी सांसद बोले-‘विरोध में वोट करने वालों का नाम इतिहास में काले अक्षरों में लिखा जाएगा’",
-   "url": "https://ddnews.gov.in/parliament-bjp-mp-says-the-names-of-those-who-vote-against-this-will-be-written-in-black-letters-in-history/",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "8c41f7d73e955e6f",
-   "time": "2026-11-30T14:39:39.953746+00:00",
-   "source": "DD News",
-   "title": "Parliament: परिसीमन पर विपक्ष गठबंधन में मतभेद, इंडिया गठबंधन में बढ़ी ‘दरार’",
-   "url": "https://ddnews.gov.in/parliament-differences-within-the-opposition-alliance-over-delimitation-rift-widens-in-the-india-bloc/",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "0b8148c8f6d8a9f4",
-   "time": "2026-11-30T14:39:39.953746+00:00",
-   "source": "DD News",
-   "title": "Parliament: लोकसभा में परिसीमन विधेयक पेश, विपक्ष की नारेबाजी के बीच कार्यवाही 12 बजे तक स्थगित",
-   "url": "https://ddnews.gov.in/parliament-delimitation-bill-introduced-in-lok-sabha-proceedings-adjourned-amidst-sloganeering-by-the-opposition/",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
   }
  ],
- "updated": "2026-12-04T03:09:36.619831+00:00"
+ "updated": "2026-12-04T14:37:25.064676+00:00"
 }
