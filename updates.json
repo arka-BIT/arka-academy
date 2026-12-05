@@ -1,6 +1,156 @@
 {
  "items": [
   {
+   "id": "73533faacceb91e5",
+   "time": "2026-12-05T14:09:20+00:00",
+   "source": "The Hindu",
+   "title": "Lioness kills woman in Gujarat's Gir Somnath; big cat tranquilised, caged by Forest Department",
+   "url": "https://www.thehindu.com/news/national/gujarat/lioness-kills-woman-in-gujarats-gir-somnath-big-cat-tranquilised-caged-by-forest-department/article71781186.ece",
+   "paper": "GS-III",
+   "topic": "Environment",
+   "exam": "Both"
+  },
+  {
+   "id": "3451212e854ebe98",
+   "time": "2026-12-05T14:07:22+00:00",
+   "source": "The Hindu",
+   "title": "Two Krishi Bhavans in each block to be upgraded into Smart Krishi Bhavans, says Agriculture Minister T. Siddique",
+   "url": "https://www.thehindu.com/news/national/kerala/two-krishi-bhavans-in-each-block-to-be-upgraded-into-smart-krishi-bhavans-says-agriculture-minister-t-siddique/article71781147.ece",
+   "paper": "GS-III",
+   "topic": "Agriculture",
+   "exam": "Both"
+  },
+  {
+   "id": "d5b29c30fd34e5a7",
+   "time": "2026-12-05T14:04:46+00:00",
+   "source": "The Hindu",
+   "title": "Wildlife rehabilitation centre will come up in Chamarajanagar: Minister",
+   "url": "https://www.thehindu.com/news/national/karnataka/wildlife-rehabilitation-centre-will-come-up-in-chamarajanagar-minister/article71780992.ece",
+   "paper": "GS-III",
+   "topic": "Environment",
+   "exam": "Both"
+  },
+  {
+   "id": "92ae431ece8fc8ab",
+   "time": "2026-12-05T13:40:26+00:00",
+   "source": "The Hindu",
+   "title": "Bihar set to be the first State to ratify Delimitation Bill: Samrat Choudhary",
+   "url": "https://www.thehindu.com/news/national/bihar/bihar-to-ratify-delimitation-womens-quota-bills-at-special-session-on-december-7-cm/article71780154.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "4f3e347a3d21e0ac",
+   "time": "2026-12-05T13:26:50+00:00",
+   "source": "The Hindu",
+   "title": "Experts call for inclusion of haematology as separate code in Ayushman Bharat scheme",
+   "url": "https://www.thehindu.com/news/national/experts-call-for-inclusion-of-haematology-as-separate-code-in-ayushman-bharat-scheme/article71780688.ece",
+   "paper": "GS-II",
+   "topic": "Health",
+   "exam": "Both"
+  },
+  {
+   "id": "94b8483af2b65a31",
+   "time": "2026-12-05T12:43:17+00:00",
+   "source": "The Hindu",
+   "title": "Central University of Karnataka to release two dictionaries on December 7",
+   "url": "https://www.thehindu.com/news/national/karnataka/central-university-of-karnataka-to-release-two-dictionaries-on-december-7/article71780783.ece",
+   "paper": "GS-II",
+   "topic": "Education",
+   "exam": "Both"
+  },
+  {
+   "id": "369ee66902274c50",
+   "time": "2026-12-05T12:31:19+00:00",
+   "source": "The Hindu",
+   "title": "Telangana tourism sector looking up with increase in investment proposals, budgetary allocations",
+   "url": "https://www.thehindu.com/news/national/telangana/telangana-tourism-sector-looking-up-with-increase-in-investment-proposals-budgetary-allocations/article71780694.ece",
+   "paper": "GS-III",
+   "topic": "Economy",
+   "exam": "Both"
+  },
+  {
+   "id": "ddabe2cacb128aa3",
+   "time": "2026-12-05T07:51:14+00:00",
+   "source": "Indian Express",
+   "title": "Rs 5-crore bribe, a trap operation: The case that led to a Rajasthan cop’s arrest",
+   "url": "https://indianexpress.com/article/india/bhilwara-sho-arrested-acb-bribe-trap-1-25-crore-5-crore-demand-rajasthan-10992705/",
+   "paper": "GS-III",
+   "topic": "Environment",
+   "exam": "Both"
+  },
+  {
+   "id": "62817cb18a4f420a",
+   "time": "2026-12-05T07:50:47+00:00",
+   "source": "Indian Express",
+   "title": "Helicopter as starring act, wedding in Jharkhand village draws onlookers in thousands",
+   "url": "https://indianexpress.com/article/india/wedding-video-jharkhand-pakur-bride-leaves-in-helicopter-over-10000-gather-10992763/",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "263938dbde9f2dab",
+   "time": "2026-12-05T07:28:26+00:00",
+   "source": "The Hindu",
+   "title": "Countries again delay decision on global fee for shipping emissions",
+   "url": "https://www.thehindu.com/sci-tech/energy-and-environment/countries-again-delay-decision-on-global-fee-for-shipping-emissions/article71780172.ece",
+   "paper": "GS-III",
+   "topic": "Environment",
+   "exam": "Both"
+  },
+  {
+   "id": "49ee4414bc91184d",
+   "time": "2026-12-05T07:27:19+00:00",
+   "source": "The Hindu",
+   "title": "RBI hikes repo rate by 50 bps to 6%: What it means for your loans, EMIs and savings | Explained",
+   "url": "https://www.thehindu.com/business/Economy/rbi-hikes-repo-rate-by-50-bps-to-6-what-it-means-for-your-loans-emis-and-savings-explained/article71780200.ece",
+   "paper": "GS-III",
+   "topic": "Economy",
+   "exam": "Both"
+  },
+  {
+   "id": "16f938e4b7f34dc6",
+   "time": "2026-12-05T06:16:48+00:00",
+   "source": "The Hindu",
+   "title": "Why has the U.S.’ National Security Agency advised adoption of ‘post quantum cryptography?’",
+   "url": "https://www.thehindu.com/sci-tech/why-has-the-us-national-security-agency-advised-adoption-of-post-quantum-cryptography/article71780061.ece",
+   "paper": "GS-III",
+   "topic": "Science & Tech",
+   "exam": "Both"
+  },
+  {
+   "id": "f13feff408142521",
+   "time": "2026-12-05T05:57:59+00:00",
+   "source": "The Hindu",
+   "title": "Trump signs orders renaming California forest, peak after John Wayne airport dispute",
+   "url": "https://www.thehindu.com/news/international/trump-signs-orders-renaming-california-forest-peak-after-john-wayne-airport-dispute/article71780073.ece",
+   "paper": "GS-III",
+   "topic": "Environment",
+   "exam": "Both"
+  },
+  {
+   "id": "88ad44cb81ddf0d2",
+   "time": "2026-12-05T04:00:40+00:00",
+   "source": "The Hindu",
+   "title": "A year after Cyclone Ditwah, no calm in Sri Lanka’s hill country",
+   "url": "https://www.thehindu.com/news/international/cyclone-ditwah-in-sri-lankas-hill-country-no-calm-after-the-storm/article71768822.ece",
+   "paper": "GS-III",
+   "topic": "Disaster Management",
+   "exam": "Both"
+  },
+  {
+   "id": "47396252fde8ec2c",
+   "time": "2026-12-04T16:12:38+00:00",
+   "source": "Indian Express",
+   "title": "‘Government wants my death’: Kashmiri separatist Yasin Malik alleges medical negligence, writes to Chief Justice of Delhi High Court",
+   "url": "https://indianexpress.com/article/india/yasin-malik-writes-delhi-high-court-acting-10992126/",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
    "id": "eeebc0d4a4d5b368",
    "time": "2026-12-04T14:37:25.064676+00:00",
    "source": "DD News",
@@ -81,123 +231,93 @@
    "exam": "Both"
   },
   {
-   "id": "ee09e01f06be1128",
-   "time": "2026-12-04T14:30:06+00:00",
-   "source": "The Hindu",
-   "title": "Karnataka government has reimbursed ₹16,000 crore, owes ₹5,800 crore towards Shakti scheme: Minister",
-   "url": "https://www.thehindu.com/news/national/karnataka/karnataka-government-has-reimbursed-16000-crore-owes-5800-crore-towards-shakti-scheme-minister/article71777569.ece",
-   "paper": "GS-II",
-   "topic": "Schemes",
-   "exam": "Both"
-  },
-  {
-   "id": "d4ffc1f1b03cee8f",
-   "time": "2026-12-04T14:29:50+00:00",
-   "source": "The Hindu",
-   "title": "Tenant farmers’ association seeks immediate release of pending input subsidy",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/tenant-farmers-association-seeks-immediate-release-of-pending-input-subsidy/article71776689.ece",
-   "paper": "GS-III",
-   "topic": "Agriculture",
-   "exam": "Both"
-  },
-  {
-   "id": "af4a84deaa46d54d",
-   "time": "2026-12-04T14:27:24+00:00",
-   "source": "The Hindu",
-   "title": "Naidu claiming credit for passage of Women’s Reservation Bill, rues YSRCP leader",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-claiming-credit-for-passage-of-womens-reservation-bill-rues-ysrcp-leader/article71776682.ece",
+   "id": "0a49ddc4319212f3",
+   "time": "2026-12-04T13:55:05+00:00",
+   "source": "Indian Express",
+   "title": "Winter Session of Parliament from December 21",
+   "url": "https://indianexpress.com/article/india/rajya-sabha-session-december-21-to-30-2026-parliamentary-affairs-10991960/",
    "paper": "GS-II",
    "topic": "Polity",
    "exam": "Both"
   },
   {
-   "id": "35eea5eb8ab9d01f",
-   "time": "2026-12-04T14:20:12+00:00",
-   "source": "The Hindu",
-   "title": "Critical years ahead, all hands needed on deck to make India’s space missions a success: astronaut Shubhanshu Shukla",
-   "url": "https://www.thehindu.com/news/national/kerala/critical-years-ahead-all-hands-needed-on-deck-to-make-indias-space-missions-a-success-astronaut-shubhanshu-shukla/article71777271.ece",
-   "paper": "GS-III",
-   "topic": "Science & Tech",
+   "id": "3931f1ca78fb809a",
+   "time": "2026-12-04T10:44:27+00:00",
+   "source": "Indian Express",
+   "title": "Blast at Kerala temple town of Guruvayur leaves two dead, several injured",
+   "url": "https://indianexpress.com/article/india/guruvayur-blast-kerala-dead-several-injured-10991590/",
+   "paper": "GS-I",
+   "topic": "Art & Culture",
    "exam": "Both"
   },
   {
-   "id": "8d899cc8f10284a1",
-   "time": "2026-12-04T14:18:43+00:00",
-   "source": "The Hindu",
-   "title": "Rythu Sangham demands relief for farmers hit by drought, cyclones",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/rythu-sangham-demands-relief-for-farmers-hit-by-drought-cyclones/article71776672.ece",
-   "paper": "GS-III",
-   "topic": "Agriculture",
-   "exam": "Both"
-  },
-  {
-   "id": "22f7dd5b53a234fc",
-   "time": "2026-12-04T14:17:42+00:00",
-   "source": "The Hindu",
-   "title": "10-day Winter Session of Parliament to begin on December 21",
-   "url": "https://www.thehindu.com/news/national/10-day-winter-session-of-parliament-to-begin-on-december-21/article71777752.ece",
+   "id": "fa747c1c0ab50830",
+   "time": "2026-12-04T05:01:37+00:00",
+   "source": "Indian Express",
+   "title": "‘Abused Muslims in Parliament’: Rahul Gandhi slams Amit Shah over ‘kathmullahs’ jibe",
+   "url": "https://indianexpress.com/article/india/rahul-gandhi-amit-shah-kathmullahs-remark-10991024/",
    "paper": "GS-II",
    "topic": "Polity",
    "exam": "Both"
   },
   {
-   "id": "f65fa6a4b1ac572a",
-   "time": "2026-12-04T14:15:16+00:00",
-   "source": "The Hindu",
-   "title": "Allahabad High Court refuses to stay UPPSC PCS 2026 preliminary exam",
-   "url": "https://www.thehindu.com/news/national/uttar-pradesh/allahabad-hc-refuses-to-stay-uppscs-pcs-2026-preliminary-exam/article71776051.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "8fc049bb16e0b7e2",
-   "time": "2026-12-04T14:15:13+00:00",
-   "source": "The Hindu",
-   "title": "Karnataka: Compensation for crop loss caused by wild elephants will be taken up with CM, says Ramalinga Reddy",
-   "url": "https://www.thehindu.com/news/national/karnataka/karnataka-compensation-for-crop-loss-caused-by-wild-elephants-will-be-taken-up-with-cm-says-ramalinga-reddy/article71777145.ece",
+   "id": "5d545a765adb9905",
+   "time": "2026-12-04T03:30:42+00:00",
+   "source": "Indian Express",
+   "title": "Everyday life without them: 100 days later, kin await word on missing family in Nepal floods",
+   "url": "https://indianexpress.com/article/india/nepal-floods-kin-await-word-on-missing-family-10990708/",
    "paper": "GS-III",
-   "topic": "Agriculture",
+   "topic": "Disaster Management",
    "exam": "Both"
   },
   {
-   "id": "4d46747371bf4ed2",
-   "time": "2026-12-04T14:07:45+00:00",
-   "source": "The Hindu",
-   "title": "Karnataka asks Centre to increase person-days from 125 to 175 per family under VB-G-Ram G scheme in drought-hit areas",
-   "url": "https://www.thehindu.com/news/national/karnataka/karnataka-asks-centre-to-increase-person-days-from-125-to-175-per-family-under-vb-g-ram-g-scheme-in-drought-hit-areas/article71777200.ece",
-   "paper": "GS-II",
-   "topic": "Schemes",
-   "exam": "Both"
-  },
-  {
-   "id": "8065d53a40cc9ab3",
-   "time": "2026-12-04T14:06:53+00:00",
-   "source": "The Hindu",
-   "title": "Kanhaiya Kumar questions integrity of MPs who backed delimitation Bills, says they have betrayed Bihar",
-   "url": "https://www.thehindu.com/news/national/bihar/kanhaiya-kumar-questions-integrity-of-mps-who-backed-delimitation-bills-says-they-have-betrayed-bihar/article71777049.ece",
+   "id": "7943b6355cf117cf",
+   "time": "2026-12-03T23:50:28+00:00",
+   "source": "Indian Express",
+   "title": "PM Narendra Modi hails quota bill: ‘Biggest thing done for women in Independent India’",
+   "url": "https://indianexpress.com/article/india/delimitation-womens-reservation-bill-clears-parliament-pm-narendra-modi-reaction-10990575/",
    "paper": "GS-II",
    "topic": "Polity",
    "exam": "Both"
   },
   {
-   "id": "1aff3e7e8ce5a823",
-   "time": "2026-12-04T14:04:53+00:00",
-   "source": "The Hindu",
-   "title": "Yadgir ZP to prioritise drinking water crisis, agrarian distress and health infrastructure: CEO Jubin Mohaptra",
-   "url": "https://www.thehindu.com/news/national/karnataka/yadgir-zp-to-prioritise-drinking-water-crisis-agrarian-distress-and-health-infrastructure-ceo-jubin-mohaptra/article71776918.ece",
+   "id": "c84ea0b2f588aeeb",
+   "time": "2026-12-03T23:30:40+00:00",
+   "source": "Indian Express",
+   "title": "Bill about political gains, not women’s quota: P Chidambaram",
+   "url": "https://indianexpress.com/article/india/chidambaram-women-reservation-delimitation-rajya-sabha-debate-10990768/",
    "paper": "GS-II",
-   "topic": "Health",
+   "topic": "Polity",
    "exam": "Both"
   },
   {
-   "id": "01fe45e9b5eb4b4d",
-   "time": "2026-12-04T13:59:51+00:00",
-   "source": "The Hindu",
-   "title": "Central University of Kerala signs first international MoU with Japan’s Niigata University",
-   "url": "https://www.thehindu.com/news/national/kerala/central-university-of-kerala-signs-first-international-mou-with-japans-niigata-university/article71777308.ece",
+   "id": "97eb070ba9678fd6",
+   "time": "2026-12-03T23:03:10+00:00",
+   "source": "Indian Express",
+   "title": "IUML MP opposes delimitation Bill, says it’s communal gerrymandering",
+   "url": "https://indianexpress.com/article/india/iuml-mp-opposes-delimitation-bill-says-its-communal-gerrymandering-10990777/",
    "paper": "GS-II",
-   "topic": "International Relations",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "09167e2287f12d29",
+   "time": "2026-12-03T18:30:10+00:00",
+   "source": "Indian Express",
+   "title": "Election Commission orders field verification of all new, shifted voter forms in run-up to elections",
+   "url": "https://indianexpress.com/article/india/election-commission-orders-field-verification-of-all-new-shifted-voter-forms-in-run-up-to-elections-10990591/",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "f05428c2723a2934",
+   "time": "2026-12-03T16:08:31+00:00",
+   "source": "Indian Express",
+   "title": "Nitish Kumar’s washroom break sparks Rajya Sabha row before delimitation vote",
+   "url": "https://indianexpress.com/article/india/chaos-rajya-sabha-opposition-objects-nitish-kumar-return-washroom-break-delimitation-vote-10990383/",
+   "paper": "GS-II",
+   "topic": "Polity",
    "exam": "Both"
   },
   {
@@ -231,106 +351,6 @@
    "exam": "Both"
   },
   {
-   "id": "d388680da5e4cf5a",
-   "time": "2026-12-03T02:56:00+00:00",
-   "source": "Indian Express",
-   "title": "RESERVE BANK OF INDIA NEWS",
-   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12d06b50eb4078a85132839d54b5cb&url=https%3a%2f%2findianexpress.com%2fabout%2freserve-bank-of-india%2f&c=5879795876497599758&mkt=en-us",
-   "paper": "GS-III",
-   "topic": "Economy",
-   "exam": "Both"
-  },
-  {
-   "id": "aa5ca43e42c52a79",
-   "time": "2026-12-02T13:50:45+00:00",
-   "source": "Indian Express",
-   "title": "‘Many were happy to see Modi lose in April’: PM’s Rajya Sabha address on delimitation",
-   "url": "https://indianexpress.com/article/india/pm-modi-rajya-sabha-speech-delimitation-debate-womens-reservation-bill-congress-10988665/",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "d60d437e8da157ed",
-   "time": "2026-12-02T13:32:32+00:00",
-   "source": "Indian Express",
-   "title": "‘Didn’t call anyone traitor even after first setback’: PM Modi in Rajya Sabha",
-   "url": "https://indianexpress.com/article/india/we-didnt-succeed-in-april-that-was-our-first-setback-in-12-years-pm-modi-10988703/",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "6f1260bf7bbd22be",
-   "time": "2026-12-02T06:39:02+00:00",
-   "source": "Indian Express",
-   "title": "Why Supriya Sule’s Savitribai Phule remark during Delimitation Bill defence sparked a row",
-   "url": "https://indianexpress.com/article/india/supriya-sule-savitribai-phule-shen-khane-delimitation-bill-controversy-10987892/",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "22e34b767f29aad9",
-   "time": "2026-12-02T05:59:56+00:00",
-   "source": "Indian Express",
-   "title": "Who is Amar Kale, the lone NCP (SP) MP who defied the party whip on the Delimitation Bill?",
-   "url": "https://indianexpress.com/article/india/amar-kale-lone-ncp-sp-mp-delimitation-bill-vote-10987831/",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "86fbbd510e84b226",
-   "time": "2026-12-01T23:21:07+00:00",
-   "source": "Indian Express",
-   "title": "Amid Opposition vs Opposition debate, new and old friendships on display in Lok Sabha",
-   "url": "https://indianexpress.com/article/india/delimitation-opposition-vs-opposition-debate-old-friendships-on-display-in-lok-sabha-10987441/",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "1b4b1d120157b7ef",
-   "time": "2026-12-01T23:09:18+00:00",
-   "source": "Indian Express",
-   "title": "Supreme Court Aravalli panel rejects 100-m rule, moots graded protection for landscape",
-   "url": "https://indianexpress.com/article/india/supreme-court-aravalli-panel-rejects-100-m-rule-10987393/",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "15b4d8bd182b7fef",
-   "time": "2026-12-01T16:38:30+00:00",
-   "source": "Indian Express",
-   "title": "NCP-SP MP Amar Kale defies party whip, votes against delimitation Bill",
-   "url": "https://indianexpress.com/article/india/amar-kale-ncp-sp-whip-votes-against-delimitation-bill-sharad-pawar-shinde-sena-10987224/",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "533943c15fc4609f",
-   "time": "2026-12-01T16:26:46+00:00",
-   "source": "Indian Express",
-   "title": "Delimitation Bill cleared, Prashant Kishor has a warning for Bihar",
-   "url": "https://indianexpress.com/article/india/prashant-kishor-bihar-warning-delimitation-bill-cleared-10987226/",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "05b2a114a07de9e0",
-   "time": "2026-12-01T15:48:01+00:00",
-   "source": "Indian Express",
-   "title": "Watch: Sharad Pawar watches daughter Supriya Sule’s Lok Sabha speech from hospital amid ‘house arrest’ row",
-   "url": "https://indianexpress.com/article/india/ncp-sp-shares-video-sharad-pawar-watching-supriya-sule-lok-sabha-speech-hospital-counters-sanjay-raut-solitary-confinement-claim-10987130/",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
    "id": "52819061acfc3bbe",
    "time": "2026-12-01T15:32:33.851372+00:00",
    "source": "DD News",
@@ -349,27 +369,7 @@
    "paper": "GS-III",
    "topic": "Economy",
    "exam": "Both"
-  },
-  {
-   "id": "bae47e11669b808f",
-   "time": "2026-12-01T13:54:24+00:00",
-   "source": "Indian Express",
-   "title": "Negotiations for bilateral trade pact with US at advanced stage: MEA",
-   "url": "https://indianexpress.com/article/india/india-us-bilateral-trade-pact-negotiations-advanced-stage-10987020/",
-   "paper": "GS-II",
-   "topic": "International Relations",
-   "exam": "Both"
-  },
-  {
-   "id": "a22ec29662e7ce0e",
-   "time": "2026-12-01T11:31:11+00:00",
-   "source": "Indian Express",
-   "title": "RBI Bank Holidays: Banks to remain closed for 13 days in December – Check dates & city-wise closure list",
-   "url": "https://indianexpress.com/article/india/rbi-bank-holidays-banks-to-remain-closed-for-13-days-in-december-check-dates-city-wise-closure-list-10986707/",
-   "paper": "GS-III",
-   "topic": "Economy",
-   "exam": "Both"
   }
  ],
- "updated": "2026-12-04T14:37:25.064676+00:00"
+ "updated": "2026-12-05T14:22:29.904088+00:00"
 }
