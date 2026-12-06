@@ -1,73 +1,123 @@
 {
  "items": [
   {
-   "id": "73533faacceb91e5",
-   "time": "2026-12-05T14:09:20+00:00",
+   "id": "7a6c844a49386b28",
+   "time": "2026-12-06T01:54:36+00:00",
    "source": "The Hindu",
-   "title": "Lioness kills woman in Gujarat's Gir Somnath; big cat tranquilised, caged by Forest Department",
-   "url": "https://www.thehindu.com/news/national/gujarat/lioness-kills-woman-in-gujarats-gir-somnath-big-cat-tranquilised-caged-by-forest-department/article71781186.ece",
-   "paper": "GS-III",
-   "topic": "Environment",
-   "exam": "Both"
-  },
-  {
-   "id": "3451212e854ebe98",
-   "time": "2026-12-05T14:07:22+00:00",
-   "source": "The Hindu",
-   "title": "Two Krishi Bhavans in each block to be upgraded into Smart Krishi Bhavans, says Agriculture Minister T. Siddique",
-   "url": "https://www.thehindu.com/news/national/kerala/two-krishi-bhavans-in-each-block-to-be-upgraded-into-smart-krishi-bhavans-says-agriculture-minister-t-siddique/article71781147.ece",
-   "paper": "GS-III",
-   "topic": "Agriculture",
-   "exam": "Both"
-  },
-  {
-   "id": "d5b29c30fd34e5a7",
-   "time": "2026-12-05T14:04:46+00:00",
-   "source": "The Hindu",
-   "title": "Wildlife rehabilitation centre will come up in Chamarajanagar: Minister",
-   "url": "https://www.thehindu.com/news/national/karnataka/wildlife-rehabilitation-centre-will-come-up-in-chamarajanagar-minister/article71780992.ece",
-   "paper": "GS-III",
-   "topic": "Environment",
-   "exam": "Both"
-  },
-  {
-   "id": "92ae431ece8fc8ab",
-   "time": "2026-12-05T13:40:26+00:00",
-   "source": "The Hindu",
-   "title": "Bihar set to be the first State to ratify Delimitation Bill: Samrat Choudhary",
-   "url": "https://www.thehindu.com/news/national/bihar/bihar-to-ratify-delimitation-womens-quota-bills-at-special-session-on-december-7-cm/article71780154.ece",
+   "title": "Don’t consider FCRA Amendment Bill during Winter Session, allow JPC to finish its work: Venugopal",
+   "url": "https://www.thehindu.com/news/national/dont-consider-fcra-amendment-bill-during-winter-session-allow-jpc-to-finish-its-work-venugopal/article71781346.ece",
    "paper": "GS-II",
    "topic": "Polity",
    "exam": "Both"
   },
   {
-   "id": "4f3e347a3d21e0ac",
-   "time": "2026-12-05T13:26:50+00:00",
+   "id": "5230542e039aea27",
+   "time": "2026-12-05T23:29:55+00:00",
    "source": "The Hindu",
-   "title": "Experts call for inclusion of haematology as separate code in Ayushman Bharat scheme",
-   "url": "https://www.thehindu.com/news/national/experts-call-for-inclusion-of-haematology-as-separate-code-in-ayushman-bharat-scheme/article71780688.ece",
+   "title": "Experts call for standalone AI law, caution against over-regulation",
+   "url": "https://www.thehindu.com/news/cities/chennai/experts-call-for-standalone-ai-law-caution-against-over-regulation/article71781287.ece",
+   "paper": "GS-III",
+   "topic": "Science & Tech",
+   "exam": "Both"
+  },
+  {
+   "id": "90d2d9b09344d86a",
+   "time": "2026-12-05T22:15:11+00:00",
+   "source": "The Hindu",
+   "title": "The dirt track to Parliament: Grassroots women leaders of Maharashtra",
+   "url": "https://www.thehindu.com/news/national/maharashtra/the-dirt-track-to-parliament-grassroots-women-leaders-of-maharashtra/article71776696.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "ac68179ee5a06616",
+   "time": "2026-12-05T19:25:11+00:00",
+   "source": "The Hindu",
+   "title": "Digitised land records for 10 Kochi Corporation divisions by fiscal-end",
+   "url": "https://www.thehindu.com/news/national/kerala/digitised-land-records-for-10-kochi-corporation-divisions-by-fiscal-end/article71779936.ece",
+   "paper": "GS-III",
+   "topic": "Economy",
+   "exam": "Both"
+  },
+  {
+   "id": "7f6c516d02f298de",
+   "time": "2026-12-05T19:22:40+00:00",
+   "source": "The Hindu",
+   "title": "Activists urge CM to opt for mechanical elephants in temples",
+   "url": "https://www.thehindu.com/news/cities/chennai/activists-urge-cm-to-opt-for-mechanical-elephants-in-temples/article71781650.ece",
+   "paper": "GS-I",
+   "topic": "Art & Culture",
+   "exam": "Both"
+  },
+  {
+   "id": "db3e04fa3cd27f61",
+   "time": "2026-12-05T19:19:18+00:00",
+   "source": "The Hindu",
+   "title": "Two IAS officers move Madras High Court seeking documents in ₹98.25-crore Corporation tender irregularities case",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/two-ias-officers-move-madras-high-court-seeking-documents-in-9825-crore-corporation-tender-irregularities-case/article71780852.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "24e43ea1fd36f477",
+   "time": "2026-12-05T18:43:26+00:00",
+   "source": "The Hindu",
+   "title": "Price rise disrupts family budgets in Andhra Pradesh",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/price-rise-disrupts-family-budgets-in-andhra-pradesh/article71781242.ece",
+   "paper": "GS-III",
+   "topic": "Economy",
+   "exam": "Both"
+  },
+  {
+   "id": "d01627433fb0c183",
+   "time": "2026-12-05T17:36:32+00:00",
+   "source": "The Hindu",
+   "title": "Parliament Winter Session from December 21 to 30, includes three-day Christmas break",
+   "url": "https://www.thehindu.com/news/national/parliament-winter-session-from-december-21-to-30-christmas-holiday-to-be-taken-care-of-rijiju/article71780084.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "910c2e9419914703",
+   "time": "2026-12-05T17:18:21+00:00",
+   "source": "The Hindu",
+   "title": "Supreme Court asks Centre to consider plea to keep children safe in schools",
+   "url": "https://www.thehindu.com/news/national/supreme-court-asks-centre-to-consider-plea-to-keep-children-safe-in-schools/article71781770.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "bd4355647d9b7260",
+   "time": "2026-12-05T17:15:33+00:00",
+   "source": "The Hindu",
+   "title": "Bangladesh emerging as new epicentre of terrorism, says West Bengal CM",
+   "url": "https://www.thehindu.com/news/national/west-bengal/bangladesh-emerging-as-new-epicentre-of-terrorism-says-west-bengal-cm/article71781715.ece",
+   "paper": "GS-III",
+   "topic": "Internal Security",
+   "exam": "Both"
+  },
+  {
+   "id": "1fe55ad4765e3445",
+   "time": "2026-12-05T17:09:43+00:00",
+   "source": "The Hindu",
+   "title": "Manotsava opens with discussions on diverse mental health themes",
+   "url": "https://www.thehindu.com/news/national/karnataka/manotsava-opens-with-discussions-on-diverse-mental-health-themes/article71781726.ece",
    "paper": "GS-II",
    "topic": "Health",
    "exam": "Both"
   },
   {
-   "id": "94b8483af2b65a31",
-   "time": "2026-12-05T12:43:17+00:00",
+   "id": "f5a7910ae18ab9c2",
+   "time": "2026-12-05T16:53:47+00:00",
    "source": "The Hindu",
-   "title": "Central University of Karnataka to release two dictionaries on December 7",
-   "url": "https://www.thehindu.com/news/national/karnataka/central-university-of-karnataka-to-release-two-dictionaries-on-december-7/article71780783.ece",
-   "paper": "GS-II",
-   "topic": "Education",
-   "exam": "Both"
-  },
-  {
-   "id": "369ee66902274c50",
-   "time": "2026-12-05T12:31:19+00:00",
-   "source": "The Hindu",
-   "title": "Telangana tourism sector looking up with increase in investment proposals, budgetary allocations",
-   "url": "https://www.thehindu.com/news/national/telangana/telangana-tourism-sector-looking-up-with-increase-in-investment-proposals-budgetary-allocations/article71780694.ece",
-   "paper": "GS-III",
-   "topic": "Economy",
+   "title": "Karnataka’s coffee heritage gets a showcase at KIA",
+   "url": "https://www.thehindu.com/news/national/karnataka/karnatakas-coffee-heritage-gets-a-showcase-at-kia/article71781795.ece",
+   "paper": "GS-I",
+   "topic": "Art & Culture",
    "exam": "Both"
   },
   {
@@ -88,56 +138,6 @@
    "url": "https://indianexpress.com/article/india/wedding-video-jharkhand-pakur-bride-leaves-in-helicopter-over-10000-gather-10992763/",
    "paper": "GS-II",
    "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "263938dbde9f2dab",
-   "time": "2026-12-05T07:28:26+00:00",
-   "source": "The Hindu",
-   "title": "Countries again delay decision on global fee for shipping emissions",
-   "url": "https://www.thehindu.com/sci-tech/energy-and-environment/countries-again-delay-decision-on-global-fee-for-shipping-emissions/article71780172.ece",
-   "paper": "GS-III",
-   "topic": "Environment",
-   "exam": "Both"
-  },
-  {
-   "id": "49ee4414bc91184d",
-   "time": "2026-12-05T07:27:19+00:00",
-   "source": "The Hindu",
-   "title": "RBI hikes repo rate by 50 bps to 6%: What it means for your loans, EMIs and savings | Explained",
-   "url": "https://www.thehindu.com/business/Economy/rbi-hikes-repo-rate-by-50-bps-to-6-what-it-means-for-your-loans-emis-and-savings-explained/article71780200.ece",
-   "paper": "GS-III",
-   "topic": "Economy",
-   "exam": "Both"
-  },
-  {
-   "id": "16f938e4b7f34dc6",
-   "time": "2026-12-05T06:16:48+00:00",
-   "source": "The Hindu",
-   "title": "Why has the U.S.’ National Security Agency advised adoption of ‘post quantum cryptography?’",
-   "url": "https://www.thehindu.com/sci-tech/why-has-the-us-national-security-agency-advised-adoption-of-post-quantum-cryptography/article71780061.ece",
-   "paper": "GS-III",
-   "topic": "Science & Tech",
-   "exam": "Both"
-  },
-  {
-   "id": "f13feff408142521",
-   "time": "2026-12-05T05:57:59+00:00",
-   "source": "The Hindu",
-   "title": "Trump signs orders renaming California forest, peak after John Wayne airport dispute",
-   "url": "https://www.thehindu.com/news/international/trump-signs-orders-renaming-california-forest-peak-after-john-wayne-airport-dispute/article71780073.ece",
-   "paper": "GS-III",
-   "topic": "Environment",
-   "exam": "Both"
-  },
-  {
-   "id": "88ad44cb81ddf0d2",
-   "time": "2026-12-05T04:00:40+00:00",
-   "source": "The Hindu",
-   "title": "A year after Cyclone Ditwah, no calm in Sri Lanka’s hill country",
-   "url": "https://www.thehindu.com/news/international/cyclone-ditwah-in-sri-lankas-hill-country-no-calm-after-the-storm/article71768822.ece",
-   "paper": "GS-III",
-   "topic": "Disaster Management",
    "exam": "Both"
   },
   {
@@ -271,6 +271,16 @@
    "exam": "Both"
   },
   {
+   "id": "f98339b9506f9c67",
+   "time": "2026-12-04T03:05:00+00:00",
+   "source": "Indian Express",
+   "title": "RESERVE BANK OF INDIA NEWS",
+   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14c7c62f98404897b9bc49ffe09c75&url=https%3a%2f%2findianexpress.com%2fabout%2freserve-bank-of-india%2f&c=5879795876497599758&mkt=en-us",
+   "paper": "GS-III",
+   "topic": "Economy",
+   "exam": "Both"
+  },
+  {
    "id": "7943b6355cf117cf",
    "time": "2026-12-03T23:50:28+00:00",
    "source": "Indian Express",
@@ -311,16 +321,6 @@
    "exam": "Both"
   },
   {
-   "id": "f05428c2723a2934",
-   "time": "2026-12-03T16:08:31+00:00",
-   "source": "Indian Express",
-   "title": "Nitish Kumar’s washroom break sparks Rajya Sabha row before delimitation vote",
-   "url": "https://indianexpress.com/article/india/chaos-rajya-sabha-opposition-objects-nitish-kumar-return-washroom-break-delimitation-vote-10990383/",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
    "id": "09ff23a4ae2195ea",
    "time": "2026-12-03T15:50:22.451774+00:00",
    "source": "PIB",
@@ -349,27 +349,7 @@
    "paper": "GS-III",
    "topic": "Science & Tech",
    "exam": "Both"
-  },
-  {
-   "id": "52819061acfc3bbe",
-   "time": "2026-12-01T15:32:33.851372+00:00",
-   "source": "DD News",
-   "title": "अंतरिक्ष तकनीक के इस्तेमाल को बढ़ावा देने के लिए IN-SPACe और BISAG-N में समझौता",
-   "url": "https://ddnews.gov.in/the-global-technology-summit-will-begin-in-delhi-on-december-2-representatives-from-over-20-countries-will-participate/",
-   "paper": "GS-III",
-   "topic": "Science & Tech",
-   "exam": "Both"
-  },
-  {
-   "id": "66cf9a759051e45d",
-   "time": "2026-12-01T15:32:33.851372+00:00",
-   "source": "DD News",
-   "title": "नवंबर में GST कलेक्शन 27.2% बढ़कर 2.16 लाख करोड़ रुपये पर पहुंचा",
-   "url": "https://ddnews.gov.in/gst-collection-rose-by-27-2-in-november-to-reach-rs-2-16-lakh-crore/",
-   "paper": "GS-III",
-   "topic": "Economy",
-   "exam": "Both"
   }
  ],
- "updated": "2026-12-05T14:22:29.904088+00:00"
+ "updated": "2026-12-06T02:25:05.748618+00:00"
 }
