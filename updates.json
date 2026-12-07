@@ -1,6 +1,106 @@
 {
  "items": [
   {
+   "id": "a836cc87d9939434",
+   "time": "2026-12-06T19:20:27+00:00",
+   "source": "The Hindu",
+   "title": "Beyond Naxalism: winning the peace",
+   "url": "https://www.thehindu.com/opinion/op-ed/beyond-naxalism-winning-the-peace/article71784696.ece",
+   "paper": "GS-III",
+   "topic": "Internal Security",
+   "exam": "Both"
+  },
+  {
+   "id": "6dd246ad8b9274f5",
+   "time": "2026-12-06T19:09:13+00:00",
+   "source": "The Hindu",
+   "title": "Tiger that escaped from enclosure in Vandalur still on the run",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/anna-university-scientists-help-zero-in-on-missing-tiger/article71783358.ece",
+   "paper": "GS-III",
+   "topic": "Environment",
+   "exam": "Both"
+  },
+  {
+   "id": "add1b2e2a212b312",
+   "time": "2026-12-06T18:52:52+00:00",
+   "source": "The Hindu",
+   "title": "PM offers prayers at Thirupparankundram temple, vows to protect Tamil Nadu’s traditions",
+   "url": "https://www.thehindu.com/news/cities/Madurai/pm-offers-prayers-at-thirupparankundram-temple-vows-to-protect-tamil-nadus-traditions/article71784384.ece",
+   "paper": "GS-I",
+   "topic": "Art & Culture",
+   "exam": "Both"
+  },
+  {
+   "id": "e356419bb05862a8",
+   "time": "2026-12-06T18:37:00+00:00",
+   "source": "The Hindu",
+   "title": "Mamata Banerjee moves Supreme Court to join challenge against CEC appointment law",
+   "url": "https://www.thehindu.com/news/national/mamata-banerjee-moves-supreme-court-to-join-challenge-against-cec-appointment-law/article71784700.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "703e5ffae092e9bd",
+   "time": "2026-12-06T17:54:28+00:00",
+   "source": "The Hindu",
+   "title": "Larger Lok Sabha will only make it irrelevant, says Karti",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/larger-lok-sabha-will-only-make-it-irrelevant-says-karti/article71784263.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "fc7ccb1603827887",
+   "time": "2026-12-06T17:41:58+00:00",
+   "source": "The Hindu",
+   "title": "Rising prices squeeze family budgets in Delhi, impact education, healthcare",
+   "url": "https://www.thehindu.com/news/cities/Delhi/rising-prices-squeeze-family-budgets-in-delhi-impact-education-healthcare/article71783818.ece",
+   "paper": "GS-III",
+   "topic": "Economy",
+   "exam": "Both"
+  },
+  {
+   "id": "f126fcd8d96d387c",
+   "time": "2026-12-06T17:38:01+00:00",
+   "source": "The Hindu",
+   "title": "Governor attends Armed Forces Flag Day",
+   "url": "https://www.thehindu.com/news/national/karnataka/governor-attends-armed-forces-flag-day/article71784523.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "dfe581bd92afe10a",
+   "time": "2026-12-06T17:10:52+00:00",
+   "source": "The Hindu",
+   "title": "Thief steals priest’s phone after offering prayers at temple in Bengaluru",
+   "url": "https://www.thehindu.com/news/national/karnataka/thief-steals-priests-phone-after-offering-prayers-at-temple-in-bengaluru/article71783391.ece",
+   "paper": "GS-I",
+   "topic": "Art & Culture",
+   "exam": "Both"
+  },
+  {
+   "id": "32dd1c174811e5d6",
+   "time": "2026-12-06T16:30:39+00:00",
+   "source": "The Hindu",
+   "title": "Five students hospitalised after consuming syrup in Kollegal",
+   "url": "https://www.thehindu.com/news/national/karnataka/five-students-hospitalised-after-consuming-syrup-in-kollegal/article71783872.ece",
+   "paper": "GS-II",
+   "topic": "Health",
+   "exam": "Both"
+  },
+  {
+   "id": "0f76c22ea4752e41",
+   "time": "2026-12-06T16:16:22+00:00",
+   "source": "The Hindu",
+   "title": "Andhra Pradesh extends hub-and-spoke stroke care to six more government hospitals",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-extends-hub-and-spoke-stroke-care-to-six-more-government-hospitals/article71784359.ece",
+   "paper": "GS-II",
+   "topic": "Health",
+   "exam": "Both"
+  },
+  {
    "id": "ee6f1d8120140579",
    "time": "2026-12-06T14:03:38+00:00",
    "source": "The Hindu",
@@ -18,106 +118,6 @@
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-a-national-leader-in-agriculture-allied-sectors-says-atchannaidu/article71783567.ece",
    "paper": "GS-III",
    "topic": "Agriculture",
-   "exam": "Both"
-  },
-  {
-   "id": "28de7d64d187b11d",
-   "time": "2026-12-06T13:56:48+00:00",
-   "source": "The Hindu",
-   "title": "Govt. set to release water into SRBC for one week to aid Banaganapalle farmers, residents",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/water-release-into-srbc-for-a-week-minister-janardhan-reddy/article71783415.ece",
-   "paper": "GS-III",
-   "topic": "Agriculture",
-   "exam": "Both"
-  },
-  {
-   "id": "e1f938423c67064c",
-   "time": "2026-12-06T13:54:27+00:00",
-   "source": "The Hindu",
-   "title": "Over 20 companies participate in placement drive at Sharnbasva University",
-   "url": "https://www.thehindu.com/news/national/karnataka/over-20-companies-participate-in-placement-drive-at-sharnbasva-university/article71783700.ece",
-   "paper": "GS-II",
-   "topic": "Education",
-   "exam": "Both"
-  },
-  {
-   "id": "fae421293ec6c3e4",
-   "time": "2026-12-06T13:42:09+00:00",
-   "source": "The Hindu",
-   "title": "Despite 2023-24 waiver, Bengaluru govt. schools continue to receive power, water bills",
-   "url": "https://www.thehindu.com/news/national/karnataka/despite-2023-24-waiver-bengaluru-govt-schools-continue-to-receive-power-water-bills/article71769960.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "7cb124bf596ae760",
-   "time": "2026-12-06T13:42:04+00:00",
-   "source": "The Hindu",
-   "title": "Idol stolen from Ranebennur temple",
-   "url": "https://www.thehindu.com/news/national/karnataka/idol-stolen-from-ranebennur-temple/article71783737.ece",
-   "paper": "GS-I",
-   "topic": "Art & Culture",
-   "exam": "Both"
-  },
-  {
-   "id": "2148ca391e84d63e",
-   "time": "2026-12-06T13:28:59+00:00",
-   "source": "The Hindu",
-   "title": "South States’ concerns addressed through Delimitation, Women’s Quota Bills: Laxman",
-   "url": "https://www.thehindu.com/news/national/telangana/south-states-concerns-addressed-through-delimitation-womens-quota-bills-laxman/article71783669.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "339794fef83a736d",
-   "time": "2026-12-06T13:26:42+00:00",
-   "source": "The Hindu",
-   "title": "Child Rights Panel orders mental health support system in SAI hostels across State",
-   "url": "https://www.thehindu.com/news/national/kerala/child-rights-panel-orders-mental-health-support-system-in-sai-hostels-across-state/article71783724.ece",
-   "paper": "GS-II",
-   "topic": "Health",
-   "exam": "Both"
-  },
-  {
-   "id": "9ec16aa61e294c21",
-   "time": "2026-12-06T13:08:21+00:00",
-   "source": "The Hindu",
-   "title": "EESL to showcase atmospheric water generation technology at Invest Telangana Global Summit",
-   "url": "https://www.thehindu.com/news/national/telangana/eesl-to-showcase-atmospheric-water-generation-technology-at-invest-telangana-global-summit/article71783716.ece",
-   "paper": "GS-II",
-   "topic": "International Relations",
-   "exam": "Both"
-  },
-  {
-   "id": "e8958b1916d2dfa8",
-   "time": "2026-12-06T07:44:51+00:00",
-   "source": "The Hindu",
-   "title": "U.K. MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'",
-   "url": "https://www.thehindu.com/news/international/uk-mi6-spy-chief-warns-of-ai-peril-says-conflict-with-russia-not-inexorable/article71783299.ece",
-   "paper": "GS-III",
-   "topic": "Science & Tech",
-   "exam": "Both"
-  },
-  {
-   "id": "4cfaf1a0336bd811",
-   "time": "2026-12-06T06:58:06+00:00",
-   "source": "The Hindu",
-   "title": "COP31 and the unmet promises of climate action",
-   "url": "https://www.thehindu.com/sci-tech/science/cop31-fossil-fuels-unmet-promises-climate-finance-action/article71741894.ece",
-   "paper": "GS-III",
-   "topic": "Environment",
-   "exam": "Both"
-  },
-  {
-   "id": "1bd75faaec1d87d7",
-   "time": "2026-12-06T05:15:53+00:00",
-   "source": "The Hindu",
-   "title": "T.N. to implement nutrition support programme for patients undergoing treatment for cancer in government hospitals",
-   "url": "https://www.thehindu.com/news/cities/chennai/tn-to-implement-nutrition-support-programme-for-patients-undergoing-treatment-for-cancer-in-government-hospitals/article71761493.ece",
-   "paper": "GS-II",
-   "topic": "Health",
    "exam": "Both"
   },
   {
@@ -351,5 +351,5 @@
    "exam": "Both"
   }
  ],
- "updated": "2026-12-06T14:17:24.599794+00:00"
+ "updated": "2026-12-07T02:30:15.137310+00:00"
 }
