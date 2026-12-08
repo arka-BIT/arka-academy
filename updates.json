@@ -1,123 +1,163 @@
 {
  "items": [
   {
-   "id": "a836cc87d9939434",
-   "time": "2026-12-06T19:20:27+00:00",
-   "source": "The Hindu",
-   "title": "Beyond Naxalism: winning the peace",
-   "url": "https://www.thehindu.com/opinion/op-ed/beyond-naxalism-winning-the-peace/article71784696.ece",
+   "id": "1184faad76349e50",
+   "time": "2026-12-08T03:01:52.166858+00:00",
+   "source": "DD News",
+   "title": "विदेशी देशों से तकनीक नहीं मिलने के बावजूद भारत ने क्रायोजेनिक तकनीक में हासिल की बड़ी कामयाबी: ISRO प्रमुख",
+   "url": "https://ddnews.gov.in/despite-not-receiving-technology-from-foreign-nations-india-has-achieved-a-major-breakthrough-in-cryogenic-technology-isro-chief/",
    "paper": "GS-III",
-   "topic": "Internal Security",
+   "topic": "Science & Tech",
    "exam": "Both"
   },
   {
-   "id": "6dd246ad8b9274f5",
-   "time": "2026-12-06T19:09:13+00:00",
-   "source": "The Hindu",
-   "title": "Tiger that escaped from enclosure in Vandalur still on the run",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/anna-university-scientists-help-zero-in-on-missing-tiger/article71783358.ece",
+   "id": "3dc3612c35497977",
+   "time": "2026-12-08T03:01:52.166858+00:00",
+   "source": "DD News",
+   "title": "रक्षा मंत्री राजनाथ सिंह ने DRDO के मिसाइल टेक्नोलॉजी स्टार्टअप हब ‘सृजन’ का किया उद्घाटन",
+   "url": "https://ddnews.gov.in/defence-minister-rajnath-singh-inaugurated-drdos-missile-technology-startup-hub-srijan/",
    "paper": "GS-III",
-   "topic": "Environment",
+   "topic": "Science & Tech",
    "exam": "Both"
   },
   {
-   "id": "add1b2e2a212b312",
-   "time": "2026-12-06T18:52:52+00:00",
-   "source": "The Hindu",
-   "title": "PM offers prayers at Thirupparankundram temple, vows to protect Tamil Nadu’s traditions",
-   "url": "https://www.thehindu.com/news/cities/Madurai/pm-offers-prayers-at-thirupparankundram-temple-vows-to-protect-tamil-nadus-traditions/article71784384.ece",
-   "paper": "GS-I",
-   "topic": "Art & Culture",
-   "exam": "Both"
-  },
-  {
-   "id": "e356419bb05862a8",
-   "time": "2026-12-06T18:37:00+00:00",
-   "source": "The Hindu",
-   "title": "Mamata Banerjee moves Supreme Court to join challenge against CEC appointment law",
-   "url": "https://www.thehindu.com/news/national/mamata-banerjee-moves-supreme-court-to-join-challenge-against-cec-appointment-law/article71784700.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "703e5ffae092e9bd",
-   "time": "2026-12-06T17:54:28+00:00",
-   "source": "The Hindu",
-   "title": "Larger Lok Sabha will only make it irrelevant, says Karti",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/larger-lok-sabha-will-only-make-it-irrelevant-says-karti/article71784263.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "fc7ccb1603827887",
-   "time": "2026-12-06T17:41:58+00:00",
-   "source": "The Hindu",
-   "title": "Rising prices squeeze family budgets in Delhi, impact education, healthcare",
-   "url": "https://www.thehindu.com/news/cities/Delhi/rising-prices-squeeze-family-budgets-in-delhi-impact-education-healthcare/article71783818.ece",
+   "id": "9a8b91a4f381f0fd",
+   "time": "2026-12-08T03:01:52.166858+00:00",
+   "source": "DD News",
+   "title": "S&P ग्लोबल ने FY28 के लिए भारत की GDP ग्रोथ का अनुमान बढ़ाकर 7.2% किया",
+   "url": "https://ddnews.gov.in/sp-global-has-raised-its-projection-for-indias-gdp-growth-for-fy28-to-7-2/",
    "paper": "GS-III",
    "topic": "Economy",
    "exam": "Both"
   },
   {
-   "id": "f126fcd8d96d387c",
-   "time": "2026-12-06T17:38:01+00:00",
+   "id": "4ad00d88f19eee17",
+   "time": "2026-12-08T03:01:52.166858+00:00",
+   "source": "DD News",
+   "title": "वैश्विक कंपनियों में बढ़ रहा AI का इस्तेमाल, एजेंटिक AI पर बढ़ा जोर",
+   "url": "https://ddnews.gov.in/increasing-use-of-ai-in-global-companies-growing-focus-on-agentic-ai/",
+   "paper": "GS-III",
+   "topic": "Science & Tech",
+   "exam": "Both"
+  },
+  {
+   "id": "3e9cd3e2bdf4bd1b",
+   "time": "2026-12-08T02:12:04+00:00",
    "source": "The Hindu",
-   "title": "Governor attends Armed Forces Flag Day",
-   "url": "https://www.thehindu.com/news/national/karnataka/governor-attends-armed-forces-flag-day/article71784523.ece",
+   "title": "Anish Gawande quits NCP(SP), says ‘Delimitation Bill was the last straw’",
+   "url": "https://www.thehindu.com/news/national/maharashtra/anish-gawande-quits-ncp-sp-resigns-as-national-spokesperson/article71787424.ece",
    "paper": "GS-II",
    "topic": "Polity",
    "exam": "Both"
   },
   {
-   "id": "dfe581bd92afe10a",
-   "time": "2026-12-06T17:10:52+00:00",
+   "id": "29356f19389054af",
+   "time": "2026-12-08T01:43:03+00:00",
    "source": "The Hindu",
-   "title": "Thief steals priest’s phone after offering prayers at temple in Bengaluru",
-   "url": "https://www.thehindu.com/news/national/karnataka/thief-steals-priests-phone-after-offering-prayers-at-temple-in-bengaluru/article71783391.ece",
-   "paper": "GS-I",
-   "topic": "Art & Culture",
-   "exam": "Both"
-  },
-  {
-   "id": "32dd1c174811e5d6",
-   "time": "2026-12-06T16:30:39+00:00",
-   "source": "The Hindu",
-   "title": "Five students hospitalised after consuming syrup in Kollegal",
-   "url": "https://www.thehindu.com/news/national/karnataka/five-students-hospitalised-after-consuming-syrup-in-kollegal/article71783872.ece",
+   "title": "Union government’s share in health expenditure has dropped",
+   "url": "https://www.thehindu.com/data/union-governments-share-in-health-expenditure-has-dropped/article71787756.ece",
    "paper": "GS-II",
    "topic": "Health",
    "exam": "Both"
   },
   {
-   "id": "0f76c22ea4752e41",
-   "time": "2026-12-06T16:16:22+00:00",
+   "id": "a04f09801cb93109",
+   "time": "2026-12-08T01:30:57+00:00",
    "source": "The Hindu",
-   "title": "Andhra Pradesh extends hub-and-spoke stroke care to six more government hospitals",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-extends-hub-and-spoke-stroke-care-to-six-more-government-hospitals/article71784359.ece",
+   "title": "Three injured in compressor blast at private hospital in Kadapa",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/three-injured-in-compressor-blast-at-private-hospital-in-kadapa/article71787600.ece",
    "paper": "GS-II",
    "topic": "Health",
    "exam": "Both"
   },
   {
-   "id": "ee6f1d8120140579",
-   "time": "2026-12-06T14:03:38+00:00",
+   "id": "b64a32b4e8de7f17",
+   "time": "2026-12-08T00:08:07+00:00",
    "source": "The Hindu",
-   "title": "Steps being taken to find solution to Ooty lake pollution: Tamil Nadu Minister",
-   "url": "https://www.thehindu.com/news/cities/Coimbatore/steps-being-taken-to-find-solution-to-ooty-lake-pollution-tamil-nadu-minister/article71783428.ece",
-   "paper": "GS-III",
-   "topic": "Environment",
+   "title": "Delimitation Bill stand may adversely impact AIMIM, ASP prospects in U.P. polls: observers",
+   "url": "https://www.thehindu.com/news/national/uttar-pradesh/delimitation-bill-stand-may-adversely-impact-aimim-asp-prospects-in-up-polls-observers/article71786725.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
    "exam": "Both"
   },
   {
-   "id": "7a4b05cb3adbb451",
-   "time": "2026-12-06T13:59:16+00:00",
+   "id": "35b2b9d0321d5766",
+   "time": "2026-12-07T22:50:14+00:00",
    "source": "The Hindu",
-   "title": "Andhra Pradesh a national leader in agriculture, allied sectors, says Atchannaidu",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-a-national-leader-in-agriculture-allied-sectors-says-atchannaidu/article71783567.ece",
+   "title": "Bihar Assembly ratifies 132nd Constitution Amendment Bill on delimitation and women’s quota",
+   "url": "https://www.thehindu.com/news/national/bihar/bihar-assembly-set-to-ratify-132nd-constitution-amendment-bill-on-delimitation-and-womens-quota-on-december-7/article71785742.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "be265a0e22c1cdd1",
+   "time": "2026-12-07T22:17:40+00:00",
+   "source": "The Hindu",
+   "title": "First pictures from NASA’s Roman Space Telescope reveal the vast beauty of the universe",
+   "url": "https://www.thehindu.com/sci-tech/science/first-pictures-from-nasas-roman-space-telescope-reveal-the-vast-beauty-of-the-universe/article71789048.ece",
    "paper": "GS-III",
-   "topic": "Agriculture",
+   "topic": "Science & Tech",
+   "exam": "Both"
+  },
+  {
+   "id": "84992cda1d8272bf",
+   "time": "2026-12-07T21:09:17+00:00",
+   "source": "The Hindu",
+   "title": "Madhya Pradesh Assembly ratifies Constitution (132nd Amendment) Bill, 2026",
+   "url": "https://www.thehindu.com/news/national/madhya-pradesh/madhya-pradesh-assembly-ratifies-constitution-132nd-amendment-bill-2026/article71786334.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "88393dba294f7bc2",
+   "time": "2026-12-07T20:57:01+00:00",
+   "source": "The Hindu",
+   "title": "Assam, Manipur Assemblies ratify Constitution (132nd Amendment) Bill",
+   "url": "https://www.thehindu.com/news/national/manipur/manipur-assembly-passes-resolution-to-ratify-132nd-constitutional-amendment/article71786645.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "ad83801c61310d42",
+   "time": "2026-12-07T20:16:56+00:00",
+   "source": "The Hindu",
+   "title": "Tejashwi should have apologised in Assembly: Rohini Acharya on RJD MPs supporting delimitation bill",
+   "url": "https://www.thehindu.com/news/national/bihar/tejashwi-should-have-apologised-in-assembly-rohini-acharya-on-rjd-mps-supporting-delimitation-bill/article71788869.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "a038c75d9dbb3308",
+   "time": "2026-12-07T19:49:54+00:00",
+   "source": "The Hindu",
+   "title": "South Korea joins the big league with exports crossing $1 trillion",
+   "url": "https://www.thehindu.com/data/south-korea-joins-the-big-league-with-exports-crossing-1-trillion/article71788843.ece",
+   "paper": "GS-III",
+   "topic": "Economy",
+   "exam": "Both"
+  },
+  {
+   "id": "1e89076265589fb5",
+   "time": "2026-12-07T19:25:31+00:00",
+   "source": "The Hindu",
+   "title": "Supreme Court addresses a parental anxiety: How to keep the Internet safe for children | Explained",
+   "url": "https://www.thehindu.com/news/national/supreme-court-address-a-parental-anxiety-how-to-keep-the-internet-safe-for-children-explained/article71599410.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "4076806cb05c46a1",
+   "time": "2026-12-07T19:15:08+00:00",
+   "source": "The Hindu",
+   "title": "Why bureaucrats are not included in corruption cases against former Ministers? asks Madras High Court judge",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/why-bureaucrats-are-not-included-in-corruption-cases-against-former-ministers-asks-madras-high-court-judge/article71787041.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
    "exam": "Both"
   },
   {
@@ -279,77 +319,7 @@
    "paper": "GS-III",
    "topic": "Economy",
    "exam": "Both"
-  },
-  {
-   "id": "7943b6355cf117cf",
-   "time": "2026-12-03T23:50:28+00:00",
-   "source": "Indian Express",
-   "title": "PM Narendra Modi hails quota bill: ‘Biggest thing done for women in Independent India’",
-   "url": "https://indianexpress.com/article/india/delimitation-womens-reservation-bill-clears-parliament-pm-narendra-modi-reaction-10990575/",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "c84ea0b2f588aeeb",
-   "time": "2026-12-03T23:30:40+00:00",
-   "source": "Indian Express",
-   "title": "Bill about political gains, not women’s quota: P Chidambaram",
-   "url": "https://indianexpress.com/article/india/chidambaram-women-reservation-delimitation-rajya-sabha-debate-10990768/",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "97eb070ba9678fd6",
-   "time": "2026-12-03T23:03:10+00:00",
-   "source": "Indian Express",
-   "title": "IUML MP opposes delimitation Bill, says it’s communal gerrymandering",
-   "url": "https://indianexpress.com/article/india/iuml-mp-opposes-delimitation-bill-says-its-communal-gerrymandering-10990777/",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "09167e2287f12d29",
-   "time": "2026-12-03T18:30:10+00:00",
-   "source": "Indian Express",
-   "title": "Election Commission orders field verification of all new, shifted voter forms in run-up to elections",
-   "url": "https://indianexpress.com/article/india/election-commission-orders-field-verification-of-all-new-shifted-voter-forms-in-run-up-to-elections-10990591/",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "09ff23a4ae2195ea",
-   "time": "2026-12-03T15:50:22.451774+00:00",
-   "source": "PIB",
-   "title": "संस्कृति मंत्रालय ने शास्त्रीय और लोक कलाकारों के समर्थन के लिए स्पॉटिफ़ाई के साथ समझौता ज्ञापन (MoU) पर हस्ताक्षर किए",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345361",
-   "paper": "GS-II",
-   "topic": "International Relations",
-   "exam": "Both"
-  },
-  {
-   "id": "3accfba668aaf343",
-   "time": "2026-12-03T15:50:22.451774+00:00",
-   "source": "DD News",
-   "title": "RBI की मौद्रिक नीति से पहले बैंकिंग शेयरों में बिकवाली, सेंसेक्स और निफ्टी गिरावट के साथ बंद",
-   "url": "https://ddnews.gov.in/sell-off-in-banking-stocks-ahead-of-rbis-monetary-policy-sensex-and-nifty-close-lower/",
-   "paper": "GS-III",
-   "topic": "Economy",
-   "exam": "Both"
-  },
-  {
-   "id": "72e4f4d1b30fd1f4",
-   "time": "2026-12-03T15:50:22.451774+00:00",
-   "source": "DD News",
-   "title": "भारत में अगले पांच वर्षों में 28% नौकरियां AI से प्रभावित होने की आशंका: WEF रिपोर्ट",
-   "url": "https://ddnews.gov.in/28-of-jobs-in-india-are-expected-to-be-impacted-by-ai-over-the-next-five-years-wef-report/",
-   "paper": "GS-III",
-   "topic": "Science & Tech",
-   "exam": "Both"
   }
  ],
- "updated": "2026-12-07T02:30:15.137310+00:00"
+ "updated": "2026-12-08T03:01:52.166858+00:00"
 }
