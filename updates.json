@@ -1,6 +1,136 @@
 {
  "items": [
   {
+   "id": "fd260a717fd25cdc",
+   "time": "2026-12-09T00:10:09.477430+00:00",
+   "source": "DD News",
+   "title": "G20: व्यापार, ऊर्जा और एआई पर फोकस, भारत निभाएगा अहम भूमिका: विदेश सचिव",
+   "url": "https://ddnews.gov.in/g20-vyapar-urja-aur-ai-par-focus-bharat-nibhaaega-aham-bhumika-videsh-sachiv-bharat-ke-vaidesh-sachiv-vaikram-misri-ne-mangalwar-ko-vaidesh-mantralay/",
+   "paper": "GS-II",
+   "topic": "International Relations",
+   "exam": "Both"
+  },
+  {
+   "id": "802238a3b49060ff",
+   "time": "2026-12-08T20:33:58+00:00",
+   "source": "The Hindu",
+   "title": "Two Bills pertaining to innovation authority and AI university passed in Karnataka Legislative Council",
+   "url": "https://www.thehindu.com/news/national/karnataka/two-bills-pertaining-to-innovation-authority-and-ai-university-passed-in-karnataka-legislative-council/article71792310.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "b817b0ba742df902",
+   "time": "2026-12-08T19:15:20+00:00",
+   "source": "The Hindu",
+   "title": "Elusive tiger spotted on road in Vandalur, moves back into forest",
+   "url": "https://www.thehindu.com/news/cities/chennai/missing-tiger-spotted-in-vandalur-moves-back-into-forest-says-minister/article71789863.ece",
+   "paper": "GS-III",
+   "topic": "Environment",
+   "exam": "Both"
+  },
+  {
+   "id": "f1e5a2f411787915",
+   "time": "2026-12-08T18:45:15+00:00",
+   "source": "The Hindu",
+   "title": "VCK to launch legal battle, protests against passing of delimitation Bill",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/vck-to-launch-legal-battle-protests-against-passing-of-delimitation-bill/article71793063.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "9cc363c76f8920b4",
+   "time": "2026-12-08T18:27:57+00:00",
+   "source": "The Hindu",
+   "title": "State government employees call Parliament march to restore old pension scheme",
+   "url": "https://www.thehindu.com/news/national/state-govt-employees-call-parliament-march-to-restore-old-pension-scheme/article71792812.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "9bfc20ab1c36036b",
+   "time": "2026-12-08T18:03:44+00:00",
+   "source": "The Hindu",
+   "title": "Strengthen grassroots sports to win global medals, say sporting icons at Invest Telangana summit",
+   "url": "https://www.thehindu.com/news/national/telangana/strengthen-grassroots-sports-to-win-global-medals-say-sporting-icons-at-invest-telangana-summit/article71792954.ece",
+   "paper": "GS-II",
+   "topic": "International Relations",
+   "exam": "Both"
+  },
+  {
+   "id": "834618d3feb5bbe5",
+   "time": "2026-12-08T18:02:23+00:00",
+   "source": "The Hindu",
+   "title": "Kerala private universities Bill will destroy higher education sector’s gains, says CPI(M) State secretariat",
+   "url": "https://www.thehindu.com/news/national/kerala/kerala-private-universities-bill-will-destroy-higher-education-sectors-gains-says-cpim-state-secretariat/article71792869.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "b9908072672385a0",
+   "time": "2026-12-08T17:54:50+00:00",
+   "source": "The Hindu",
+   "title": "Bidadi township project: Karnataka High Court expresses apprehension about ‘Bench hunting’ by State government; rejects consenting landowners’ intervention plea",
+   "url": "https://www.thehindu.com/news/national/karnataka/bidadi-township-project-karnataka-high-court-expresses-apprehension-about-bench-hunting-by-state-government-rejects-consenting-landowners-intervention-plea/article71792109.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "adb304ed99971cb1",
+   "time": "2026-12-08T17:52:58+00:00",
+   "source": "The Hindu",
+   "title": "Amendment to Bengaluru Governance Bill empowers Commissioner to ask owners to remove unsafe buildings",
+   "url": "https://www.thehindu.com/news/national/karnataka/amendment-to-bengaluru-governance-bill-empowers-commissioner-to-ask-owners-to-remove-unsafe-buildings/article71791457.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "efff6caba874f701",
+   "time": "2026-12-08T17:48:45+00:00",
+   "source": "The Hindu",
+   "title": "India signals Ganga Water Treaty will have to be renegotiated",
+   "url": "https://www.thehindu.com/news/national/india-signals-ganga-water-treaty-will-have-to-be-renegotiated/article71792736.ece",
+   "paper": "GS-II",
+   "topic": "International Relations",
+   "exam": "Both"
+  },
+  {
+   "id": "a5a98803a958b566",
+   "time": "2026-12-08T17:42:30+00:00",
+   "source": "The Hindu",
+   "title": "PETA India and CUPA donate mechanical elephant to temple in Ramanagara",
+   "url": "https://www.thehindu.com/news/national/karnataka/peta-india-and-cupa-donate-mechanical-elephant-to-temple-in-ramanagara/article71792823.ece",
+   "paper": "GS-I",
+   "topic": "Art & Culture",
+   "exam": "Both"
+  },
+  {
+   "id": "6648947249f9225b",
+   "time": "2026-12-08T17:42:09+00:00",
+   "source": "The Hindu",
+   "title": "Digital payment facilities to be made available in all Govt. hospitals: Murali",
+   "url": "https://www.thehindu.com/news/national/kerala/digital-payment-facilities-to-be-made-available-in-all-govt-hospitals-murali/article71792603.ece",
+   "paper": "GS-II",
+   "topic": "Health",
+   "exam": "Both"
+  },
+  {
+   "id": "78108760b2c94c5d",
+   "time": "2026-12-08T17:42:06+00:00",
+   "source": "The Hindu",
+   "title": "Do not sign bilateral treaty with U.S. during G20 meet in Miami, farm unions urge PM",
+   "url": "https://www.thehindu.com/news/national/do-not-sign-bilateral-treaty-with-us-during-g20-meet-in-miami-farm-unions-urge-pm/article71792699.ece",
+   "paper": "GS-II",
+   "topic": "International Relations",
+   "exam": "Both"
+  },
+  {
    "id": "1184faad76349e50",
    "time": "2026-12-08T03:01:52.166858+00:00",
    "source": "DD News",
@@ -41,126 +171,6 @@
    "exam": "Both"
   },
   {
-   "id": "3e9cd3e2bdf4bd1b",
-   "time": "2026-12-08T02:12:04+00:00",
-   "source": "The Hindu",
-   "title": "Anish Gawande quits NCP(SP), says ‘Delimitation Bill was the last straw’",
-   "url": "https://www.thehindu.com/news/national/maharashtra/anish-gawande-quits-ncp-sp-resigns-as-national-spokesperson/article71787424.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "29356f19389054af",
-   "time": "2026-12-08T01:43:03+00:00",
-   "source": "The Hindu",
-   "title": "Union government’s share in health expenditure has dropped",
-   "url": "https://www.thehindu.com/data/union-governments-share-in-health-expenditure-has-dropped/article71787756.ece",
-   "paper": "GS-II",
-   "topic": "Health",
-   "exam": "Both"
-  },
-  {
-   "id": "a04f09801cb93109",
-   "time": "2026-12-08T01:30:57+00:00",
-   "source": "The Hindu",
-   "title": "Three injured in compressor blast at private hospital in Kadapa",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/three-injured-in-compressor-blast-at-private-hospital-in-kadapa/article71787600.ece",
-   "paper": "GS-II",
-   "topic": "Health",
-   "exam": "Both"
-  },
-  {
-   "id": "b64a32b4e8de7f17",
-   "time": "2026-12-08T00:08:07+00:00",
-   "source": "The Hindu",
-   "title": "Delimitation Bill stand may adversely impact AIMIM, ASP prospects in U.P. polls: observers",
-   "url": "https://www.thehindu.com/news/national/uttar-pradesh/delimitation-bill-stand-may-adversely-impact-aimim-asp-prospects-in-up-polls-observers/article71786725.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "35b2b9d0321d5766",
-   "time": "2026-12-07T22:50:14+00:00",
-   "source": "The Hindu",
-   "title": "Bihar Assembly ratifies 132nd Constitution Amendment Bill on delimitation and women’s quota",
-   "url": "https://www.thehindu.com/news/national/bihar/bihar-assembly-set-to-ratify-132nd-constitution-amendment-bill-on-delimitation-and-womens-quota-on-december-7/article71785742.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "be265a0e22c1cdd1",
-   "time": "2026-12-07T22:17:40+00:00",
-   "source": "The Hindu",
-   "title": "First pictures from NASA’s Roman Space Telescope reveal the vast beauty of the universe",
-   "url": "https://www.thehindu.com/sci-tech/science/first-pictures-from-nasas-roman-space-telescope-reveal-the-vast-beauty-of-the-universe/article71789048.ece",
-   "paper": "GS-III",
-   "topic": "Science & Tech",
-   "exam": "Both"
-  },
-  {
-   "id": "84992cda1d8272bf",
-   "time": "2026-12-07T21:09:17+00:00",
-   "source": "The Hindu",
-   "title": "Madhya Pradesh Assembly ratifies Constitution (132nd Amendment) Bill, 2026",
-   "url": "https://www.thehindu.com/news/national/madhya-pradesh/madhya-pradesh-assembly-ratifies-constitution-132nd-amendment-bill-2026/article71786334.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "88393dba294f7bc2",
-   "time": "2026-12-07T20:57:01+00:00",
-   "source": "The Hindu",
-   "title": "Assam, Manipur Assemblies ratify Constitution (132nd Amendment) Bill",
-   "url": "https://www.thehindu.com/news/national/manipur/manipur-assembly-passes-resolution-to-ratify-132nd-constitutional-amendment/article71786645.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "ad83801c61310d42",
-   "time": "2026-12-07T20:16:56+00:00",
-   "source": "The Hindu",
-   "title": "Tejashwi should have apologised in Assembly: Rohini Acharya on RJD MPs supporting delimitation bill",
-   "url": "https://www.thehindu.com/news/national/bihar/tejashwi-should-have-apologised-in-assembly-rohini-acharya-on-rjd-mps-supporting-delimitation-bill/article71788869.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "a038c75d9dbb3308",
-   "time": "2026-12-07T19:49:54+00:00",
-   "source": "The Hindu",
-   "title": "South Korea joins the big league with exports crossing $1 trillion",
-   "url": "https://www.thehindu.com/data/south-korea-joins-the-big-league-with-exports-crossing-1-trillion/article71788843.ece",
-   "paper": "GS-III",
-   "topic": "Economy",
-   "exam": "Both"
-  },
-  {
-   "id": "1e89076265589fb5",
-   "time": "2026-12-07T19:25:31+00:00",
-   "source": "The Hindu",
-   "title": "Supreme Court addresses a parental anxiety: How to keep the Internet safe for children | Explained",
-   "url": "https://www.thehindu.com/news/national/supreme-court-address-a-parental-anxiety-how-to-keep-the-internet-safe-for-children-explained/article71599410.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "4076806cb05c46a1",
-   "time": "2026-12-07T19:15:08+00:00",
-   "source": "The Hindu",
-   "title": "Why bureaucrats are not included in corruption cases against former Ministers? asks Madras High Court judge",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/why-bureaucrats-are-not-included-in-corruption-cases-against-former-ministers-asks-madras-high-court-judge/article71787041.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
    "id": "ddabe2cacb128aa3",
    "time": "2026-12-05T07:51:14+00:00",
    "source": "Indian Express",
@@ -179,147 +189,7 @@
    "paper": "GS-II",
    "topic": "Polity",
    "exam": "Both"
-  },
-  {
-   "id": "47396252fde8ec2c",
-   "time": "2026-12-04T16:12:38+00:00",
-   "source": "Indian Express",
-   "title": "‘Government wants my death’: Kashmiri separatist Yasin Malik alleges medical negligence, writes to Chief Justice of Delhi High Court",
-   "url": "https://indianexpress.com/article/india/yasin-malik-writes-delhi-high-court-acting-10992126/",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "eeebc0d4a4d5b368",
-   "time": "2026-12-04T14:37:25.064676+00:00",
-   "source": "DD News",
-   "title": "वैश्विक अस्थिरता के बीच भारतीय अर्थव्यवस्था की दमदार रफ्तार, FY28 में 7.3% GDP ग्रोथ का अनुमान: क्रिसिल",
-   "url": "https://ddnews.gov.in/strong-pace-of-indian-economy-amid-global-instability-7-3-gdp-growth-forecast-in-fy28-crisil-principal-economist-deepti-deshpande/",
-   "paper": "GS-III",
-   "topic": "Economy",
-   "exam": "Both"
-  },
-  {
-   "id": "0ffa053bf948ff8e",
-   "time": "2026-12-04T14:37:25.064676+00:00",
-   "source": "DD News",
-   "title": "ISRO ने NVS-03 उपग्रह को किया सक्रिय, NavIC की नेविगेशन सेवाएं फिर हुईं बहाल",
-   "url": "https://ddnews.gov.in/isro-has-activated-the-nvs-03-satellite-navic-navigation-services-have-been-restored/",
-   "paper": "GS-III",
-   "topic": "Science & Tech",
-   "exam": "Both"
-  },
-  {
-   "id": "221d589da38800f3",
-   "time": "2026-12-04T14:37:25.064676+00:00",
-   "source": "DD News",
-   "title": "दक्षिण कोरिया में AI एजेंट ऐप पर कंपनियों ने लगाई रोक, निजता और सुरक्षा को लेकर चिंता",
-   "url": "https://ddnews.gov.in/companies-in-south-korea-restrict-ai-agent-apps-citing-concerns-over-privacy-and-security/",
-   "paper": "GS-III",
-   "topic": "Science & Tech",
-   "exam": "Both"
-  },
-  {
-   "id": "31397284b113d880",
-   "time": "2026-12-04T14:37:25.064676+00:00",
-   "source": "DD News",
-   "title": "मजबूत घरेलू मांग और मैन्युफैक्चरिंग से अर्थव्यवस्था को सहारा, RBI का GDP अनुमान बढ़कर 7.5%",
-   "url": "https://ddnews.gov.in/strong-domestic-demand-and-manufacturing-provide-support-to-the-economy-rbi-raises-gdp-forecast-to-7-5/",
-   "paper": "GS-III",
-   "topic": "Economy",
-   "exam": "Both"
-  },
-  {
-   "id": "ad7559d70ad80e10",
-   "time": "2026-12-04T14:37:25.064676+00:00",
-   "source": "DD News",
-   "title": "अगले तीन तिमाहियों तक 6% के आसपास रह सकती है महंगाई, RBI ने बढ़ाया अनुमान",
-   "url": "https://ddnews.gov.in/inflation-may-hover-around-6-for-the-next-three-quarters-rbi-raises-its-projection/",
-   "paper": "GS-III",
-   "topic": "Economy",
-   "exam": "Both"
-  },
-  {
-   "id": "483a376aaa26e025",
-   "time": "2026-12-04T14:37:25.064676+00:00",
-   "source": "DD News",
-   "title": "महंगाई के दबाव के बीच RBI का बड़ा फैसला, रेपो रेट में 50 बेसिस पॉइंट की बढ़ोतरी",
-   "url": "https://ddnews.gov.in/amidst-inflationary-pressures-rbi-takes-a-major-decision-hikes-repo-rate-by-50-basis-points/",
-   "paper": "GS-III",
-   "topic": "Economy",
-   "exam": "Both"
-  },
-  {
-   "id": "2e338da2f59c7a29",
-   "time": "2026-12-04T14:37:25.064676+00:00",
-   "source": "DD News",
-   "title": "महंगाई के दबाव के बीच RBI की मौद्रिक नीति पर नजर, 0.50 प्रतिशत तक बढ़ सकता है रेपो रेट: HSBC",
-   "url": "https://ddnews.gov.in/amid-inflationary-pressures-all-eyes-are-on-the-rbis-monetary-policy-the-repo-rate-could-be-hiked-by-up-to-0-50-percent/",
-   "paper": "GS-III",
-   "topic": "Economy",
-   "exam": "Both"
-  },
-  {
-   "id": "6aaab1ccec07181d",
-   "time": "2026-12-04T14:37:25.064676+00:00",
-   "source": "DD News",
-   "title": "RBI के फैसले से पहले शेयर बाजार सपाट खुला, सेंसेक्स 83,340 और निफ्टी 25,586 पर",
-   "url": "https://ddnews.gov.in/stock-market-opens-flat-ahead-of-rbi-decision-sensex-at-83340-and-nifty-at-25586/",
-   "paper": "GS-III",
-   "topic": "Economy",
-   "exam": "Both"
-  },
-  {
-   "id": "0a49ddc4319212f3",
-   "time": "2026-12-04T13:55:05+00:00",
-   "source": "Indian Express",
-   "title": "Winter Session of Parliament from December 21",
-   "url": "https://indianexpress.com/article/india/rajya-sabha-session-december-21-to-30-2026-parliamentary-affairs-10991960/",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "3931f1ca78fb809a",
-   "time": "2026-12-04T10:44:27+00:00",
-   "source": "Indian Express",
-   "title": "Blast at Kerala temple town of Guruvayur leaves two dead, several injured",
-   "url": "https://indianexpress.com/article/india/guruvayur-blast-kerala-dead-several-injured-10991590/",
-   "paper": "GS-I",
-   "topic": "Art & Culture",
-   "exam": "Both"
-  },
-  {
-   "id": "fa747c1c0ab50830",
-   "time": "2026-12-04T05:01:37+00:00",
-   "source": "Indian Express",
-   "title": "‘Abused Muslims in Parliament’: Rahul Gandhi slams Amit Shah over ‘kathmullahs’ jibe",
-   "url": "https://indianexpress.com/article/india/rahul-gandhi-amit-shah-kathmullahs-remark-10991024/",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "5d545a765adb9905",
-   "time": "2026-12-04T03:30:42+00:00",
-   "source": "Indian Express",
-   "title": "Everyday life without them: 100 days later, kin await word on missing family in Nepal floods",
-   "url": "https://indianexpress.com/article/india/nepal-floods-kin-await-word-on-missing-family-10990708/",
-   "paper": "GS-III",
-   "topic": "Disaster Management",
-   "exam": "Both"
-  },
-  {
-   "id": "f98339b9506f9c67",
-   "time": "2026-12-04T03:05:00+00:00",
-   "source": "Indian Express",
-   "title": "RESERVE BANK OF INDIA NEWS",
-   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14c7c62f98404897b9bc49ffe09c75&url=https%3a%2f%2findianexpress.com%2fabout%2freserve-bank-of-india%2f&c=5879795876497599758&mkt=en-us",
-   "paper": "GS-III",
-   "topic": "Economy",
-   "exam": "Both"
   }
  ],
- "updated": "2026-12-08T03:01:52.166858+00:00"
+ "updated": "2026-12-09T00:10:09.477430+00:00"
 }
