@@ -1,123 +1,223 @@
 {
  "items": [
   {
-   "id": "9a1f5a4a5fb152fa",
-   "time": "2026-12-11T06:30:33+00:00",
+   "id": "719e6faf5f37cac7",
+   "time": "2026-12-12T06:30:06+00:00",
    "source": "The Hindu",
-   "title": "Escaped Vandalur tiger darted; search temporarily halted as kumki elephants brought back to zoo",
-   "url": "https://www.thehindu.com/news/cities/chennai/escaped-vandalur-tiger-darted-kumki-elephants-deployed-to-track-it/article71802644.ece",
-   "paper": "GS-III",
-   "topic": "Environment",
-   "exam": "Both"
-  },
-  {
-   "id": "e9120ac72bd17513",
-   "time": "2026-12-11T06:25:29+00:00",
-   "source": "The Hindu",
-   "title": "Tranquilised Vandalur tiger remains elusive; search operations temporarily halted | LIVE",
-   "url": "https://www.thehindu.com/news/cities/chennai/vandalur-tiger-escape-live-updates-arignar-anna-zoological-park-vandalur-chennai-december-11-2026/article71802670.ece",
-   "paper": "GS-III",
-   "topic": "Environment",
-   "exam": "Both"
-  },
-  {
-   "id": "d34473599bebc269",
-   "time": "2026-12-11T06:13:02+00:00",
-   "source": "The Hindu",
-   "title": "Lakshmi Venu is shedding ‘crocodile tears,’ says father Venu Srinivasan before Madras High Court",
-   "url": "https://www.thehindu.com/business/lakshmi-venu-is-shedding-crocodile-tears-says-her-father-venu-srinivasan-before-madras-high-court/article71799849.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "a7c86077af2df8af",
-   "time": "2026-12-11T05:57:06+00:00",
-   "source": "The Hindu",
-   "title": "Second Pravasi Rajasthani Divas: Governor, CM invite diaspora to invest in Rajasthan; projects worth over ₹2 lakh crore launched",
-   "url": "https://www.thehindu.com/news/national/rajasthan/second-pravasi-rajasthani-divas-governor-cm-invite-diaspora-to-invest-in-rajasthan-projects-worth-over-2-lakh-crore-launched/article71800407.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "a48b2735d6e2cb50",
-   "time": "2026-12-11T05:50:25+00:00",
-   "source": "The Hindu",
-   "title": "Bill to bring about transparency in functioning of universities in next session",
-   "url": "https://www.thehindu.com/news/national/karnataka/bill-to-bring-about-transparency-in-functioning-of-universities-in-next-session/article71801070.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "dd6d96460d721443",
-   "time": "2026-12-11T05:12:46+00:00",
-   "source": "The Hindu",
-   "title": "Uttar Pradesh, Uttarakhand border districts hold joint meeting regarding security, coordination in view of elections",
-   "url": "https://www.thehindu.com/news/national/uttar-pradesh-uttarakhand-border-districts-hold-joint-meeting-regarding-security-coordination-in-view-of-elections/article71800883.ece",
+   "title": "Terror module busted in Punjab, one held with hand grenades and drone",
+   "url": "https://www.thehindu.com/news/national/punjab/terror-module-busted-in-punjab-one-held-with-hand-grenades-and-drone/article71807049.ece",
    "paper": "GS-III",
    "topic": "Internal Security",
    "exam": "Both"
   },
   {
-   "id": "e7798cd11e073981",
-   "time": "2026-12-11T03:51:03+00:00",
+   "id": "4fa80e55ca6ec606",
+   "time": "2026-12-12T06:17:27+00:00",
    "source": "The Hindu",
-   "title": "Nvidia boss pledges overhaul of AI chip sales to stop China diversion",
-   "url": "https://www.thehindu.com/news/international/nvidia-boss-pledges-overhaul-of-ai-chip-sales-to-stop-china-diversion/article71802540.ece",
+   "title": "Colombia's 'Tiger' president faces deadly backlash from armed groups",
+   "url": "https://www.thehindu.com/news/international/colombias-tiger-president-faces-deadly-backlash-from-armed-groups/article71806972.ece",
    "paper": "GS-III",
-   "topic": "Science & Tech",
+   "topic": "Environment",
    "exam": "Both"
   },
   {
-   "id": "7edd6a2f380523e2",
-   "time": "2026-12-11T03:49:55+00:00",
+   "id": "6c86a3c32cd5e3b3",
+   "time": "2026-12-12T06:15:22+00:00",
    "source": "The Hindu",
-   "title": "Saudi crown prince will skip G20 summit in Florida as Houthi attacks escalate",
-   "url": "https://www.thehindu.com/news/international/saudi-crown-prince-will-skip-g20-summit-in-florida-as-houthi-attacks-escalate/article71802600.ece",
+   "title": "What is the 30-year-old Ganga Water Treaty about?",
+   "url": "https://www.thehindu.com/news/national/what-is-the-ganga-water-treaty-and-where-do-india-and-bangladesh-stand/article71794735.ece",
    "paper": "GS-II",
    "topic": "International Relations",
    "exam": "Both"
   },
   {
-   "id": "82aa377b475f6e8e",
-   "time": "2026-12-11T03:40:22+00:00",
+   "id": "8f47cefa3d13d661",
+   "time": "2026-12-12T05:55:05+00:00",
    "source": "The Hindu",
-   "title": "Anthropic says catastrophic risk from automated AI research now 'uncertain'",
-   "url": "https://www.thehindu.com/sci-tech/technology/anthropic-says-catastrophic-risk-from-automated-ai-research-now-uncertain/article71802598.ece",
+   "title": "Escaped Vandalur tiger spotted on camera traps on eighth day of search; capture efforts continue",
+   "url": "https://www.thehindu.com/news/cities/chennai/escaped-vandalur-tiger-spotted-on-camera-traps-on-eighth-day-of-search-capture-efforts-continue/article71806859.ece",
    "paper": "GS-III",
-   "topic": "Science & Tech",
+   "topic": "Environment",
    "exam": "Both"
   },
   {
-   "id": "77957745439295d6",
-   "time": "2026-12-11T03:10:46+00:00",
+   "id": "294d2381770ed224",
+   "time": "2026-12-12T05:54:59+00:00",
    "source": "The Hindu",
-   "title": "Israel Parliament approves Eisenkot as Prime Minister, ousting Netanyahu",
-   "url": "https://www.thehindu.com/news/international/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu/article71801511.ece",
+   "title": "Magnitude of renal failure burden in Keralam could overwhelm the State’s health system, reports study",
+   "url": "https://www.thehindu.com/news/national/kerala/magnitude-of-renal-failure-burden-in-keralam-could-overwhelm-the-states-health-system-reports-study/article71806927.ece",
+   "paper": "GS-II",
+   "topic": "Health",
+   "exam": "Both"
+  },
+  {
+   "id": "1135c815ecbe9ce1",
+   "time": "2026-12-12T05:35:48+00:00",
+   "source": "The Hindu",
+   "title": "Supreme Court to examine whether priest can be punished for saying 'Christianity is best religion' in church",
+   "url": "https://www.thehindu.com/news/national/uttar-pradesh/supreme-court-to-examine-whether-priest-can-be-punished-for-saying-christianity-is-best-religion-in-church/article71806939.ece",
    "paper": "GS-II",
    "topic": "Polity",
    "exam": "Both"
   },
   {
-   "id": "96910062907d8969",
-   "time": "2026-12-11T01:58:04+00:00",
+   "id": "af0e247749bf0914",
+   "time": "2026-12-12T05:11:38+00:00",
    "source": "The Hindu",
-   "title": "Maharashtra Assembly passes Bill against organised exam paper leaks",
-   "url": "https://www.thehindu.com/news/national/maharashtra/maharashtra-assembly-passes-bill-against-organised-exam-paper-leaks/article71801321.ece",
+   "title": "Ahead of polls, U.P. CM Yogi announces scheme for 3 crore women to receive financial grant",
+   "url": "https://www.thehindu.com/news/national/uttar-pradesh/20000-interest-free-loans-yogis-gift-to-three-crore-women-voters-ahead-of-uttar-pradesh-polls/article71803865.ece",
+   "paper": "GS-II",
+   "topic": "Schemes",
+   "exam": "Both"
+  },
+  {
+   "id": "84f243bb606fbfba",
+   "time": "2026-12-12T05:11:05+00:00",
+   "source": "The Hindu",
+   "title": "What is Uttar Pradesh’s new CM-Kamal Yojana? Eligibility, benefits and all you need to know",
+   "url": "https://www.thehindu.com/news/national/uttar-pradesh/what-is-cm-kamal-yojana-eligibility-benefits-and-all-you-need-to-know/article71806841.ece",
+   "paper": "GS-II",
+   "topic": "Schemes",
+   "exam": "Both"
+  },
+  {
+   "id": "de2e2dee88feb1dc",
+   "time": "2026-12-12T05:06:10+00:00",
+   "source": "The Hindu",
+   "title": "Delhi, Sikkim, Tripura, Haryana and Rajasthan Assemblies ratify Constitution Amendment Bill",
+   "url": "https://www.thehindu.com/news/national/delhi-sikkim-tripura-haryana-and-rajasthan-assemblies-ratify-constitution-amendment-bill/article71805170.ece",
    "paper": "GS-II",
    "topic": "Polity",
    "exam": "Both"
   },
   {
-   "id": "c099b21f99af0aae",
-   "time": "2026-12-11T01:51:51+00:00",
+   "id": "21b79dd13fc46435",
+   "time": "2026-12-12T04:23:31+00:00",
    "source": "The Hindu",
-   "title": "India, Czech Republic elevate ties to strategic partnership, set five-year goal to triple bilateral trade",
-   "url": "https://www.thehindu.com/news/national/india-czech-republic-elevate-ties-to-strategic-partnership-set-five-year-goal-to-triple-bilateral-trade/article71802506.ece",
+   "title": "El Niño pushes Telangana farm workers toward rural jobs scheme",
+   "url": "https://www.thehindu.com/news/national/telangana/el-nino-drives-farm-workers-to-rural-employment-scheme-in-telangana/article71806825.ece",
+   "paper": "GS-II",
+   "topic": "Schemes",
+   "exam": "Both"
+  },
+  {
+   "id": "9a7ea8319676f6b3",
+   "time": "2026-12-12T03:58:07+00:00",
+   "source": "The Hindu",
+   "title": "What next after lapse of Ganga Water Treaty? | Explained",
+   "url": "https://www.thehindu.com/news/national/what-next-after-lapse-of-ganga-water-treaty-explained/article71805238.ece",
    "paper": "GS-II",
    "topic": "International Relations",
+   "exam": "Both"
+  },
+  {
+   "id": "b0ff432ed26ec377",
+   "time": "2026-12-12T03:44:17+00:00",
+   "source": "The Hindu",
+   "title": "U.S. Senate passes stopgap Bill to avert govt. shutdown, sends to Trump's desk for signature",
+   "url": "https://www.thehindu.com/news/international/us-senate-passes-stopgap-bill-to-avert-govt-shutdown-sends-to-trumps-desk-for-signature/article71806826.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "da73dfb23f1c62ba",
+   "time": "2026-12-12T02:42:55+00:00",
+   "source": "Indian Express",
+   "title": "India News live updates 12 Dec, 2026: Yogi Adityanath moves resolution to ratify delimitation-linked women’s quota amendment",
+   "url": "https://indianexpress.com/article/india/india-breaking-news-live-updates-december-12-2026-punjab-up-election-weather-today-pm-modi-canada-visit-11002320/",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "8d3f5c7f6b00bb7b",
+   "time": "2026-12-11T23:50:25+00:00",
+   "source": "Indian Express",
+   "title": "India, Czech Republic elevate ties to strategic partnership, aim to step up bilateral trade",
+   "url": "https://indianexpress.com/article/india/india-czech-republic-strategic-partnership-trade-narendra-modi-visit-11002138/",
+   "paper": "GS-II",
+   "topic": "International Relations",
+   "exam": "Both"
+  },
+  {
+   "id": "c2c4cdce72cf8d57",
+   "time": "2026-12-11T10:58:30+00:00",
+   "source": "Indian Express",
+   "title": "Uttarakhand ratifies delimitation Bill, but Assembly debate exposes hills vs plains fault lines",
+   "url": "https://indianexpress.com/article/india/uttarakhand-ratifies-constitution-132nd-amendment-bill-2026-hills-vs-plains-fault-lines-11001576/",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "6c773238c8b08c36",
+   "time": "2026-12-11T08:39:12+00:00",
+   "source": "Indian Express",
+   "title": "In Madhya Pradesh, 32 of 37 Balaghat children died before they could reach a hospital",
+   "url": "https://indianexpress.com/article/india/balaghat-children-deaths-hospital-outbreak-madhya-pradesh-11001295/",
+   "paper": "GS-II",
+   "topic": "Health",
+   "exam": "Both"
+  },
+  {
+   "id": "ece265f0f6208c06",
+   "time": "2026-12-11T03:05:08+00:00",
+   "source": "Indian Express",
+   "title": "Why your hospital bill can be 30 times the cost, and no law stops it",
+   "url": "https://indianexpress.com/article/india/medical-supplies-sold-up-to-2841-percent-markup-maharashtra-hospitals-narhari-zirwal-11000771/",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "1a9eda7ba0cd0255",
+   "time": "2026-12-10T17:06:41+00:00",
+   "source": "Indian Express",
+   "title": "India ratifies UN High Seas Treaty month before first New York COP1 meet",
+   "url": "https://indianexpress.com/article/india/india-ratifies-un-high-seas-treaty-month-before-first-new-york-cop1-meet-11000498/",
+   "paper": "GS-II",
+   "topic": "International Relations",
+   "exam": "Both"
+  },
+  {
+   "id": "4cffe8d8a4c2f87b",
+   "time": "2026-12-10T16:44:34+00:00",
+   "source": "Indian Express",
+   "title": "IITM scientists find a way to track low pressures before they intensify into cyclones in Arabian Sea",
+   "url": "https://indianexpress.com/article/india/iitm-scientists-track-low-pressure-cyclones-arabian-sea-intensify-11000443/",
+   "paper": "GS-III",
+   "topic": "Disaster Management",
+   "exam": "Both"
+  },
+  {
+   "id": "f3f77fe9eced27cb",
+   "time": "2026-12-10T15:22:45+00:00",
+   "source": "Indian Express",
+   "title": "Very close to a trade deal between India and US, but no signing in Miami G20 summit, says Rubio",
+   "url": "https://indianexpress.com/article/india/india-us-eu-canada-trade-deals-narendra-modi-tour-marco-rubio-11000383/",
+   "paper": "GS-II",
+   "topic": "International Relations",
+   "exam": "Both"
+  },
+  {
+   "id": "f01f4e5e9d04c573",
+   "time": "2026-12-10T13:37:41+00:00",
+   "source": "Indian Express",
+   "title": "26,268 complaints, Rs 133 crore lost: How fake government apps emptied bank accounts",
+   "url": "https://indianexpress.com/article/india/apk-apps-cyber-scams-mha-alert-133-crore-losses-2026-11000252/",
+   "paper": "GS-III",
+   "topic": "Economy",
+   "exam": "Both"
+  },
+  {
+   "id": "26a705f911ad81ec",
+   "time": "2026-12-10T10:55:34+00:00",
+   "source": "Indian Express",
+   "title": "Election Commission visits Manipur to review poll preparations",
+   "url": "https://indianexpress.com/article/india/manipur-assembly-polls-2027-election-commission-visit-parties-seek-timely-single-phase-voting-idp-arrangements-10999940/",
+   "paper": "GS-II",
+   "topic": "Polity",
    "exam": "Both"
   },
   {
@@ -128,6 +228,26 @@
    "url": "https://ddnews.gov.in/melania-trumps-initiative-at-the-g20-focus-to-be-on-childrens-online-safety-and-education-through-ai/",
    "paper": "GS-II",
    "topic": "International Relations",
+   "exam": "Both"
+  },
+  {
+   "id": "735108b8bb70c12e",
+   "time": "2026-12-09T23:50:52+00:00",
+   "source": "Indian Express",
+   "title": "Can a Christian convert agitate on behalf of tribals? Chhattisgarh High Court asks 82-year-old man",
+   "url": "https://indianexpress.com/article/india/chhattisgarh-high-court-christian-converts-tribal-status-10999072/",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "2cd255834fc69754",
+   "time": "2026-12-09T23:50:48+00:00",
+   "source": "Indian Express",
+   "title": "Tarali hydropower project : Centre asks Jharkhand forest officer to probe, Maharashtra seeks Rs 227 crore from Adani",
+   "url": "https://indianexpress.com/article/india/adani-tarali-hydropower-project-227-crore-wildlife-conservation-10999098/",
+   "paper": "GS-III",
+   "topic": "Environment",
    "exam": "Both"
   },
   {
@@ -149,47 +269,7 @@
    "paper": "GS-II",
    "topic": "International Relations",
    "exam": "Both"
-  },
-  {
-   "id": "1184faad76349e50",
-   "time": "2026-12-08T03:01:52.166858+00:00",
-   "source": "DD News",
-   "title": "विदेशी देशों से तकनीक नहीं मिलने के बावजूद भारत ने क्रायोजेनिक तकनीक में हासिल की बड़ी कामयाबी: ISRO प्रमुख",
-   "url": "https://ddnews.gov.in/despite-not-receiving-technology-from-foreign-nations-india-has-achieved-a-major-breakthrough-in-cryogenic-technology-isro-chief/",
-   "paper": "GS-III",
-   "topic": "Science & Tech",
-   "exam": "Both"
-  },
-  {
-   "id": "3dc3612c35497977",
-   "time": "2026-12-08T03:01:52.166858+00:00",
-   "source": "DD News",
-   "title": "रक्षा मंत्री राजनाथ सिंह ने DRDO के मिसाइल टेक्नोलॉजी स्टार्टअप हब ‘सृजन’ का किया उद्घाटन",
-   "url": "https://ddnews.gov.in/defence-minister-rajnath-singh-inaugurated-drdos-missile-technology-startup-hub-srijan/",
-   "paper": "GS-III",
-   "topic": "Science & Tech",
-   "exam": "Both"
-  },
-  {
-   "id": "9a8b91a4f381f0fd",
-   "time": "2026-12-08T03:01:52.166858+00:00",
-   "source": "DD News",
-   "title": "S&P ग्लोबल ने FY28 के लिए भारत की GDP ग्रोथ का अनुमान बढ़ाकर 7.2% किया",
-   "url": "https://ddnews.gov.in/sp-global-has-raised-its-projection-for-indias-gdp-growth-for-fy28-to-7-2/",
-   "paper": "GS-III",
-   "topic": "Economy",
-   "exam": "Both"
-  },
-  {
-   "id": "4ad00d88f19eee17",
-   "time": "2026-12-08T03:01:52.166858+00:00",
-   "source": "DD News",
-   "title": "वैश्विक कंपनियों में बढ़ रहा AI का इस्तेमाल, एजेंटिक AI पर बढ़ा जोर",
-   "url": "https://ddnews.gov.in/increasing-use-of-ai-in-global-companies-growing-focus-on-agentic-ai/",
-   "paper": "GS-III",
-   "topic": "Science & Tech",
-   "exam": "Both"
   }
  ],
- "updated": "2026-12-11T06:40:21.461355+00:00"
+ "updated": "2026-12-12T06:37:09.443223+00:00"
 }
