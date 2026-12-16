@@ -1,6 +1,146 @@
 {
  "items": [
   {
+   "id": "d623a81c53fe4ffc",
+   "time": "2026-12-16T21:49:39.978332+00:00",
+   "source": "DD News",
+   "title": "मियामी में G20 शिखर सम्मेलन में भाग लेने के बाद ब्रेसल्स पहुंचे प्रधानमंत्री मोदी, बोले- भारत-ईयू संबंधों को मिलेगी गति",
+   "url": "https://ddnews.gov.in/speaking-in-miami-following-the-g20-summit-in-brussels-prime-minister-modi-called-for-accelerating-the-india-eu-launch/",
+   "paper": "GS-II",
+   "topic": "International Relations",
+   "exam": "Both"
+  },
+  {
+   "id": "cb6e683431302f18",
+   "time": "2026-12-16T21:49:39.978332+00:00",
+   "source": "DD News",
+   "title": "भारत-अमेरिका व्यापार समझौते से MSME और उद्योगों को होगा फायदा, CTI ने पीएम मोदी को भेजा धन्यवाद पत्र",
+   "url": "https://ddnews.gov.in/india-us-trade-agreement-to-benefit-msmes-and-industries-cti-sends-a-letter-of-thanks-to-pm-modi/",
+   "paper": "GS-III",
+   "topic": "Economy",
+   "exam": "Both"
+  },
+  {
+   "id": "f717b53602e9d4b0",
+   "time": "2026-12-16T19:32:20+00:00",
+   "source": "The Hindu",
+   "title": "‘State govt. is clear that mental health initiatives need society’s support’",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/state-govt-is-clear-that-mental-health-initiatives-need-societys-support/article71823744.ece",
+   "paper": "GS-II",
+   "topic": "Health",
+   "exam": "Both"
+  },
+  {
+   "id": "b1fe5f7b93921067",
+   "time": "2026-12-16T19:15:31+00:00",
+   "source": "The Hindu",
+   "title": "Vijay’s shopping mall application ‘appears to have been expedited’ after he became Chief Minister: Madras High Court",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/vijays-shopping-mall-application-appears-to-have-been-expedited-after-he-became-chief-minister-madras-high-court/article71821920.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "3fa232e88fc680de",
+   "time": "2026-12-16T19:10:01+00:00",
+   "source": "The Hindu",
+   "title": "Supreme Court asks ECI to examine if new ID cards endanger welfare benefits of re-enrolled voters in Delhi",
+   "url": "https://www.thehindu.com/news/national/supreme-court-asks-eci-to-examine-if-new-id-cards-endanger-welfare-benefits-of-re-enrolled-voters-in-delhi/article71823898.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "972219a066151c95",
+   "time": "2026-12-16T18:53:37+00:00",
+   "source": "The Hindu",
+   "title": "Lab testing services to be outsourced for master health checks across Tamil Nadu",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/lab-testing-services-to-be-outsourced-for-master-health-checks-across-tamil-nadu/article71823350.ece",
+   "paper": "GS-II",
+   "topic": "Health",
+   "exam": "Both"
+  },
+  {
+   "id": "e7f23bc005e8d4ca",
+   "time": "2026-12-16T18:49:40+00:00",
+   "source": "The Hindu",
+   "title": "Inquiry launched into unauthorised kidney transplant at city hospital in Visakhapatnam",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/inquiry-launched-into-unauthorised-kidney-transplant-at-city-hospital-in-visakhapatnam/article71824007.ece",
+   "paper": "GS-II",
+   "topic": "Health",
+   "exam": "Both"
+  },
+  {
+   "id": "427e298aa8549c61",
+   "time": "2026-12-16T18:48:04+00:00",
+   "source": "The Hindu",
+   "title": "T-Hub, Launch Texas collaborate for Telangana-Texas startup corridor",
+   "url": "https://www.thehindu.com/news/cities/Hyderabad/t-hub-launch-texas-collaborate-for-telangana-texas-startup-corridor/article71823893.ece",
+   "paper": "GS-III",
+   "topic": "Economy",
+   "exam": "Both"
+  },
+  {
+   "id": "11e767cc1175e2e2",
+   "time": "2026-12-16T18:20:57+00:00",
+   "source": "The Hindu",
+   "title": "Andhra Pradesh govt. explores ways to increase Floor Space Index in Amaravati",
+   "url": "https://www.thehindu.com/news/cities/Vijayawada/andhra-pradesh-govt-explores-ways-to-increase-floor-space-index-in-amaravati/article71823594.ece",
+   "paper": "GS-III",
+   "topic": "Science & Tech",
+   "exam": "Both"
+  },
+  {
+   "id": "3b338092efbac350",
+   "time": "2026-12-16T18:15:28+00:00",
+   "source": "The Hindu",
+   "title": "Karnataka government signs ₹2,500-crore MoU with Asian Development Bank for higher education sector",
+   "url": "https://www.thehindu.com/news/national/karnataka/karnataka-government-signs-2500-crore-mou-with-asian-development-bank-for-higher-education-sector/article71823736.ece",
+   "paper": "GS-II",
+   "topic": "International Relations",
+   "exam": "Both"
+  },
+  {
+   "id": "f24e122304380dd9",
+   "time": "2026-12-16T17:46:41+00:00",
+   "source": "The Hindu",
+   "title": "CLICK conclave focuses on building a cyber-resilient Keralam",
+   "url": "https://www.thehindu.com/news/national/kerala/click-conclave-focuses-on-building-a-cyber-resilient-keralam/article71822297.ece",
+   "paper": "GS-III",
+   "topic": "Internal Security",
+   "exam": "Both"
+  },
+  {
+   "id": "ad86c0f3e1837aa1",
+   "time": "2026-12-16T17:23:02+00:00",
+   "source": "The Hindu",
+   "title": "Supreme Court tells judges to avoid sweeping comments on religion, communities",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/sc-tells-judges-to-avoid-sweeping-comments-on-religion-communities/article71816838.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "d86fd5c065130f6e",
+   "time": "2026-12-16T17:05:12+00:00",
+   "source": "The Hindu",
+   "title": "Collegium recommends Chief Justice of Punjab and Haryana High Court Ashwani Mishra’s elevation as Supreme Court judge",
+   "url": "https://www.thehindu.com/news/national/collegium-recommends-chief-justice-of-punjab-and-haryana-high-court-ashwani-mishras-elevation-as-supreme-court-judge/article71824202.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "0030e312f77418d7",
+   "time": "2026-12-16T16:58:47+00:00",
+   "source": "The Hindu",
+   "title": "President Droupadi Murmu offers prayers at temples in Rameswaram, Madurai",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/president-droupadi-murmu-offers-prayers-at-temples-in-rameswaram-madurai/article71823416.ece",
+   "paper": "GS-I",
+   "topic": "Art & Culture",
+   "exam": "Both"
+  },
+  {
    "id": "3fbc9484993fad0e",
    "time": "2026-12-16T06:38:59.276450+00:00",
    "source": "PIB",
@@ -16,126 +156,6 @@
    "source": "DD News",
    "title": "‘AI से संघर्ष और सुरक्षा चुनौतियां पैदा हो सकती हैं’, इससे निपटने के लिए वैश्विक नियामक ढांचा बनाने की जरूरत: अलेक्जेंडर स्टब",
    "url": "https://ddnews.gov.in/ai-could-lead-to-conflict-and-security-challenges-a-global-regulatory-framework-is-needed-to-address-this-alexander-stubb/",
-   "paper": "GS-III",
-   "topic": "Science & Tech",
-   "exam": "Both"
-  },
-  {
-   "id": "006edd4eb3bbdb59",
-   "time": "2026-12-16T06:31:32+00:00",
-   "source": "The Hindu",
-   "title": "Telangana announces online registration for tenant farmers to get farmers ID",
-   "url": "https://www.thehindu.com/news/national/telangana/telangana-announces-online-registration-for-tenant-farmers-to-get-farmers-id/article71817969.ece",
-   "paper": "GS-III",
-   "topic": "Agriculture",
-   "exam": "Both"
-  },
-  {
-   "id": "d44fe6ea5d921618",
-   "time": "2026-12-16T06:17:15+00:00",
-   "source": "The Hindu",
-   "title": "Andhra Pradesh data centres designed for clean air: Lokesh on MIT study of pollution seen from space",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-data-centres-designed-for-clean-air-lokesh-on-mit-study-of-pollution-seen-from-space/article71820859.ece",
-   "paper": "GS-III",
-   "topic": "Environment",
-   "exam": "Both"
-  },
-  {
-   "id": "d1ce6972433af0de",
-   "time": "2026-12-16T06:14:55+00:00",
-   "source": "The Hindu",
-   "title": "‘Dimagi Naxals’ won't succeed: CM Sai after protestors vandalise Chhattisgarh Assembly",
-   "url": "https://www.thehindu.com/news/national/dimagi-naxals-wont-succeed-cm-sai-after-protestors-vandalise-chhattisgarh-assembly/article71821163.ece",
-   "paper": "GS-III",
-   "topic": "Internal Security",
-   "exam": "Both"
-  },
-  {
-   "id": "465f6b14b5f1c4ca",
-   "time": "2026-12-16T05:44:15+00:00",
-   "source": "The Hindu",
-   "title": "Responsible pharmacy practices, ethical healthcare key to a healthy India: Karnataka Governor",
-   "url": "https://www.thehindu.com/news/national/karnataka/responsible-pharmacy-practices-ethical-healthcare-key-to-a-healthy-india-karnataka-governor/article71818910.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "84175c117605887a",
-   "time": "2026-12-16T05:43:03+00:00",
-   "source": "The Hindu",
-   "title": "Professionals providing consensual healthcare to transgenders must not face coercive action: SC",
-   "url": "https://www.thehindu.com/news/national/professionals-providing-consensual-healthcare-to-transgenders-must-not-face-coercive-action-sc/article71817055.ece",
-   "paper": "GS-II",
-   "topic": "Health",
-   "exam": "Both"
-  },
-  {
-   "id": "6ae2a802d540d988",
-   "time": "2026-12-16T05:37:06+00:00",
-   "source": "The Hindu",
-   "title": "Naidu and Pralhad Joshi to open Green Hydrogen Summit on December 17",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-and-pralhad-joshi-to-open-green-hydrogen-summit-on-december-17/article71818752.ece",
-   "paper": "GS-II",
-   "topic": "International Relations",
-   "exam": "Both"
-  },
-  {
-   "id": "921a82752c8312c9",
-   "time": "2026-12-16T05:31:36+00:00",
-   "source": "The Hindu",
-   "title": "Meta’s Muse AI comes to India via app and WhatsApp",
-   "url": "https://www.thehindu.com/sci-tech/technology/metas-muse-ai-comes-to-india-via-app-and-whatsapp/article71821121.ece",
-   "paper": "GS-III",
-   "topic": "Science & Tech",
-   "exam": "Both"
-  },
-  {
-   "id": "28e02d70c23271e5",
-   "time": "2026-12-16T05:01:30+00:00",
-   "source": "The Hindu",
-   "title": "Australia probes criminal links to cyberattacks, PM Albanese urges AI safeguards",
-   "url": "https://www.thehindu.com/sci-tech/technology/australia-probes-criminal-links-to-cyberattacks-pm-albanese-urges-ai-safeguards/article71820828.ece",
-   "paper": "GS-III",
-   "topic": "Science & Tech",
-   "exam": "Both"
-  },
-  {
-   "id": "dee987289bcaf841",
-   "time": "2026-12-16T04:44:15+00:00",
-   "source": "The Hindu",
-   "title": "As India and Canada ambitiously target doubling of bilateral trade by 2030, what are the prospects and hurdles",
-   "url": "https://www.thehindu.com/data/as-india-and-canada-ambitiously-target-doubling-of-bilateral-trade-by-2030-what-are-the-prospects-and-hurdles/article71821001.ece",
-   "paper": "GS-II",
-   "topic": "International Relations",
-   "exam": "Both"
-  },
-  {
-   "id": "ae3b6e1188f92393",
-   "time": "2026-12-16T04:42:21+00:00",
-   "source": "The Hindu",
-   "title": "Nvidia halts China shipments of several AI chips that meet U.S. export rules, sources say",
-   "url": "https://www.thehindu.com/sci-tech/technology/nvidia-halts-china-shipments-of-several-ai-chips-that-meet-us-export-rules-sources-say/article71820813.ece",
-   "paper": "GS-III",
-   "topic": "Economy",
-   "exam": "Both"
-  },
-  {
-   "id": "a4fe7f4c441fbf62",
-   "time": "2026-12-16T04:23:17+00:00",
-   "source": "The Hindu",
-   "title": "Kidney transplant at CentraCare hospital in Belagavi",
-   "url": "https://www.thehindu.com/news/national/karnataka/kidney-transplant-at-centracare-hospital-in-belagavi/article71820920.ece",
-   "paper": "GS-II",
-   "topic": "Health",
-   "exam": "Both"
-  },
-  {
-   "id": "4d118ac1f799922d",
-   "time": "2026-12-16T04:23:01+00:00",
-   "source": "The Hindu",
-   "title": "Anthropic, OpenAI, and Meta say Russian firm used AI to lure foreign men to fight in Ukraine",
-   "url": "https://www.thehindu.com/sci-tech/technology/anthropic-openai-and-meta-say-russian-firm-used-ai-to-lure-foreign-men-to-fight-in-ukraine/article71820806.ece",
    "paper": "GS-III",
    "topic": "Science & Tech",
    "exam": "Both"
@@ -239,17 +259,7 @@
    "paper": "GS-III",
    "topic": "Environment",
    "exam": "Both"
-  },
-  {
-   "id": "de1b121b32f70e2a",
-   "time": "2026-12-12T07:25:12+00:00",
-   "source": "Indian Express",
-   "title": "Chennai tiger still free 24 hours after dart hit, zoo loses 35 lakh revenue",
-   "url": "https://indianexpress.com/article/india/vandalur-zoo-escaped-tiger-evades-capture-rs-35-lakh-loss-11002591/",
-   "paper": "GS-III",
-   "topic": "Environment",
-   "exam": "Both"
   }
  ],
- "updated": "2026-12-16T06:38:59.276450+00:00"
+ "updated": "2026-12-16T21:49:39.978332+00:00"
 }
