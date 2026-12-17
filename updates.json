@@ -1,6 +1,126 @@
 {
  "items": [
   {
+   "id": "6922d151ea0e46fc",
+   "time": "2026-12-17T07:18:23+00:00",
+   "source": "The Hindu",
+   "title": "India concludes three major trade agreements in 6 days, says Goyal",
+   "url": "https://www.thehindu.com/news/national/india-concludes-three-major-trade-agreements-in-6-days-says-goyal/article71826045.ece",
+   "paper": "GS-II",
+   "topic": "International Relations",
+   "exam": "Both"
+  },
+  {
+   "id": "88adcb0348372083",
+   "time": "2026-12-17T07:16:52+00:00",
+   "source": "The Hindu",
+   "title": "What is Doral Declaration announced at G-20 Miami summit? | Explained",
+   "url": "https://www.thehindu.com/news/international/doral-declaration-g20-leaders-summit-in-miami/article71826113.ece",
+   "paper": "GS-II",
+   "topic": "International Relations",
+   "exam": "Both"
+  },
+  {
+   "id": "5cdd328efc70772a",
+   "time": "2026-12-17T06:11:41+00:00",
+   "source": "The Hindu",
+   "title": "Stillborn baby dies at Attappady hospital in Keralam",
+   "url": "https://www.thehindu.com/news/national/kerala/unborn-baby-dies-at-attappady-hospital-in-keralam/article71825865.ece",
+   "paper": "GS-II",
+   "topic": "Health",
+   "exam": "Both"
+  },
+  {
+   "id": "91dd77d93b05d208",
+   "time": "2026-12-17T06:10:33+00:00",
+   "source": "The Hindu",
+   "title": "Health Secretary asks Collectors to bring down 52.2% caesarean rate in Andhra Pradesh",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/health-secretary-asks-collectors-to-bring-down-522-caesarean-rate-in-andhra-pradesh/article71823478.ece",
+   "paper": "GS-II",
+   "topic": "Health",
+   "exam": "Both"
+  },
+  {
+   "id": "af31b49ecd24b71f",
+   "time": "2026-12-17T05:48:53+00:00",
+   "source": "The Hindu",
+   "title": "China hails U.S. ties after G20 talks, despite tensions",
+   "url": "https://www.thehindu.com/news/international/china-hails-us-ties-after-g20-talks-despite-tensions/article71825749.ece",
+   "paper": "GS-II",
+   "topic": "International Relations",
+   "exam": "Both"
+  },
+  {
+   "id": "a4682927abb0c542",
+   "time": "2026-12-17T04:33:49+00:00",
+   "source": "The Hindu",
+   "title": "Google says it will let schools turn off its AI features following a $1 billion settlement",
+   "url": "https://www.thehindu.com/sci-tech/technology/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1-billion-settlement/article71825559.ece",
+   "paper": "GS-III",
+   "topic": "Science & Tech",
+   "exam": "Both"
+  },
+  {
+   "id": "fb2dde7fb3c2a87d",
+   "time": "2026-12-17T04:11:47+00:00",
+   "source": "The Hindu",
+   "title": "‘I am very proud to be a Dimagi Naxal’: Rahul Gandhi slams Chhattisgarh CM",
+   "url": "https://www.thehindu.com/news/national/i-am-very-proud-to-be-a-dimagi-naxal-rahul-gandhi-slams-chhattisgarh-cm/article71822971.ece",
+   "paper": "GS-III",
+   "topic": "Internal Security",
+   "exam": "Both"
+  },
+  {
+   "id": "8db0b0cc2188b8a7",
+   "time": "2026-12-17T03:48:39+00:00",
+   "source": "The Hindu",
+   "title": "How J&K Lieutenant Governor’s nomination of five members impacts balance of seats in Assembly? | Explained",
+   "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/how-jk-lieutenant-governors-nomination-of-five-members-impacts-balance-of-seats-in-assembly-explained/article71825539.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "6af493e0cc2effd9",
+   "time": "2026-12-17T03:31:20+00:00",
+   "source": "The Hindu",
+   "title": "Hyderabad accounts for 30% of India’s office space absorption, 47% of GCC leasing",
+   "url": "https://www.thehindu.com/news/cities/Hyderabad/hyderabad-accounts-for-30-of-indias-office-space-absorption-47-of-gcc-leasing/article71823590.ece",
+   "paper": "GS-III",
+   "topic": "Science & Tech",
+   "exam": "Both"
+  },
+  {
+   "id": "0d38092ea2ce7457",
+   "time": "2026-12-17T03:29:01+00:00",
+   "source": "The Hindu",
+   "title": "Colombia announces U.S. trade agreement, ending some tariffs",
+   "url": "https://www.thehindu.com/news/international/colombia-announces-us-trade-agreement-ending-some-tariffs/article71825512.ece",
+   "paper": "GS-II",
+   "topic": "International Relations",
+   "exam": "Both"
+  },
+  {
+   "id": "e1fe5bf8fe782587",
+   "time": "2026-12-17T02:47:42+00:00",
+   "source": "The Hindu",
+   "title": "Supreme Court extends deadline for Maharashtra local body elections to April 30, 2027",
+   "url": "https://www.thehindu.com/news/national/supreme-court-asks-maharashtra-to-complete-local-body-polls-by-april-30-next-year/article71823384.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "86c209514a401dfd",
+   "time": "2026-12-16T22:38:35+00:00",
+   "source": "Indian Express",
+   "title": "Modi Global South’s clearest voice at G20, says Misri; Kant flags missing consensus",
+   "url": "https://indianexpress.com/article/india/modi-global-souths-clearest-voice-at-g20-says-misri-kant-flags-missing-consensus-11009181/",
+   "paper": "GS-II",
+   "topic": "International Relations",
+   "exam": "Both"
+  },
+  {
    "id": "d623a81c53fe4ffc",
    "time": "2026-12-16T21:49:39.978332+00:00",
    "source": "DD News",
@@ -31,113 +151,33 @@
    "exam": "Both"
   },
   {
-   "id": "b1fe5f7b93921067",
-   "time": "2026-12-16T19:15:31+00:00",
-   "source": "The Hindu",
-   "title": "Vijay’s shopping mall application ‘appears to have been expedited’ after he became Chief Minister: Madras High Court",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/vijays-shopping-mall-application-appears-to-have-been-expedited-after-he-became-chief-minister-madras-high-court/article71821920.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "3fa232e88fc680de",
-   "time": "2026-12-16T19:10:01+00:00",
-   "source": "The Hindu",
-   "title": "Supreme Court asks ECI to examine if new ID cards endanger welfare benefits of re-enrolled voters in Delhi",
-   "url": "https://www.thehindu.com/news/national/supreme-court-asks-eci-to-examine-if-new-id-cards-endanger-welfare-benefits-of-re-enrolled-voters-in-delhi/article71823898.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "972219a066151c95",
-   "time": "2026-12-16T18:53:37+00:00",
-   "source": "The Hindu",
-   "title": "Lab testing services to be outsourced for master health checks across Tamil Nadu",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/lab-testing-services-to-be-outsourced-for-master-health-checks-across-tamil-nadu/article71823350.ece",
-   "paper": "GS-II",
-   "topic": "Health",
-   "exam": "Both"
-  },
-  {
-   "id": "e7f23bc005e8d4ca",
-   "time": "2026-12-16T18:49:40+00:00",
-   "source": "The Hindu",
-   "title": "Inquiry launched into unauthorised kidney transplant at city hospital in Visakhapatnam",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/inquiry-launched-into-unauthorised-kidney-transplant-at-city-hospital-in-visakhapatnam/article71824007.ece",
-   "paper": "GS-II",
-   "topic": "Health",
-   "exam": "Both"
-  },
-  {
-   "id": "427e298aa8549c61",
-   "time": "2026-12-16T18:48:04+00:00",
-   "source": "The Hindu",
-   "title": "T-Hub, Launch Texas collaborate for Telangana-Texas startup corridor",
-   "url": "https://www.thehindu.com/news/cities/Hyderabad/t-hub-launch-texas-collaborate-for-telangana-texas-startup-corridor/article71823893.ece",
+   "id": "87258bcb450f555b",
+   "time": "2026-12-16T11:41:07+00:00",
+   "source": "Indian Express",
+   "title": "Five tribal women made to do sit-ups for collecting wood in Madhya Pradesh’s Balaghat forest; probe ordered",
+   "url": "https://indianexpress.com/article/india/tribal-women-forced-to-do-sit-ups-for-collecting-wood-in-mp-balaghat-forest-probe-ordered-11008596/",
    "paper": "GS-III",
-   "topic": "Economy",
+   "topic": "Environment",
    "exam": "Both"
   },
   {
-   "id": "11e767cc1175e2e2",
-   "time": "2026-12-16T18:20:57+00:00",
-   "source": "The Hindu",
-   "title": "Andhra Pradesh govt. explores ways to increase Floor Space Index in Amaravati",
-   "url": "https://www.thehindu.com/news/cities/Vijayawada/andhra-pradesh-govt-explores-ways-to-increase-floor-space-index-in-amaravati/article71823594.ece",
+   "id": "a1d043848916cee3",
+   "time": "2026-12-16T11:14:19+00:00",
+   "source": "Indian Express",
+   "title": "Over a million forest rights claims pending, Centre seeks faster disposal",
+   "url": "https://indianexpress.com/article/india/centre-mission-mode-clear-pending-forest-rights-act-claims-telangana-mp-11008593/",
    "paper": "GS-III",
-   "topic": "Science & Tech",
+   "topic": "Environment",
    "exam": "Both"
   },
   {
-   "id": "3b338092efbac350",
-   "time": "2026-12-16T18:15:28+00:00",
-   "source": "The Hindu",
-   "title": "Karnataka government signs ₹2,500-crore MoU with Asian Development Bank for higher education sector",
-   "url": "https://www.thehindu.com/news/national/karnataka/karnataka-government-signs-2500-crore-mou-with-asian-development-bank-for-higher-education-sector/article71823736.ece",
-   "paper": "GS-II",
-   "topic": "International Relations",
-   "exam": "Both"
-  },
-  {
-   "id": "f24e122304380dd9",
-   "time": "2026-12-16T17:46:41+00:00",
-   "source": "The Hindu",
-   "title": "CLICK conclave focuses on building a cyber-resilient Keralam",
-   "url": "https://www.thehindu.com/news/national/kerala/click-conclave-focuses-on-building-a-cyber-resilient-keralam/article71822297.ece",
-   "paper": "GS-III",
-   "topic": "Internal Security",
-   "exam": "Both"
-  },
-  {
-   "id": "ad86c0f3e1837aa1",
-   "time": "2026-12-16T17:23:02+00:00",
-   "source": "The Hindu",
-   "title": "Supreme Court tells judges to avoid sweeping comments on religion, communities",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/sc-tells-judges-to-avoid-sweeping-comments-on-religion-communities/article71816838.ece",
+   "id": "4e4f25ee8deb2483",
+   "time": "2026-12-16T07:17:23+00:00",
+   "source": "Indian Express",
+   "title": "In Madhya Pradesh, an elephant’s cremation has triggered a legal battle. Now, the Supreme Court has stepped in",
+   "url": "https://indianexpress.com/article/india/madhya-pradesh-elephants-cremation-legal-battle-supreme-court-11008001/",
    "paper": "GS-II",
    "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "d86fd5c065130f6e",
-   "time": "2026-12-16T17:05:12+00:00",
-   "source": "The Hindu",
-   "title": "Collegium recommends Chief Justice of Punjab and Haryana High Court Ashwani Mishra’s elevation as Supreme Court judge",
-   "url": "https://www.thehindu.com/news/national/collegium-recommends-chief-justice-of-punjab-and-haryana-high-court-ashwani-mishras-elevation-as-supreme-court-judge/article71824202.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "0030e312f77418d7",
-   "time": "2026-12-16T16:58:47+00:00",
-   "source": "The Hindu",
-   "title": "President Droupadi Murmu offers prayers at temples in Rameswaram, Madurai",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/president-droupadi-murmu-offers-prayers-at-temples-in-rameswaram-madurai/article71823416.ece",
-   "paper": "GS-I",
-   "topic": "Art & Culture",
    "exam": "Both"
   },
   {
@@ -156,6 +196,36 @@
    "source": "DD News",
    "title": "‘AI से संघर्ष और सुरक्षा चुनौतियां पैदा हो सकती हैं’, इससे निपटने के लिए वैश्विक नियामक ढांचा बनाने की जरूरत: अलेक्जेंडर स्टब",
    "url": "https://ddnews.gov.in/ai-could-lead-to-conflict-and-security-challenges-a-global-regulatory-framework-is-needed-to-address-this-alexander-stubb/",
+   "paper": "GS-III",
+   "topic": "Science & Tech",
+   "exam": "Both"
+  },
+  {
+   "id": "4aa08a4bad63b3ef",
+   "time": "2026-12-16T00:43:35+00:00",
+   "source": "Indian Express",
+   "title": "Ensuring energy security for a country as vast as India is important for all humanity: PM Modi at G20 leaders’ summit",
+   "url": "https://indianexpress.com/article/india/pm-narendra-modi-g20-summit-energy-security-ai-proposals-11007435/",
+   "paper": "GS-II",
+   "topic": "International Relations",
+   "exam": "Both"
+  },
+  {
+   "id": "2c009c0098617bed",
+   "time": "2026-12-16T00:00:39+00:00",
+   "source": "Indian Express",
+   "title": "Modi put farmers at risk with US trade pact, silent on tax: Rahul Gandhi",
+   "url": "https://indianexpress.com/article/india/rahul-gandhi-punjab-rally-tragets-narendra-modi-us-trade-deal-11007463/",
+   "paper": "GS-III",
+   "topic": "Agriculture",
+   "exam": "Both"
+  },
+  {
+   "id": "859531727bc5b544",
+   "time": "2026-12-15T23:50:18+00:00",
+   "source": "Indian Express",
+   "title": "India, Canada, Australia to deepen cooperation in AI, chip design",
+   "url": "https://indianexpress.com/article/india/india-canada-australia-to-deepen-cooperation-in-ai-chip-design-11007442/",
    "paper": "GS-III",
    "topic": "Science & Tech",
    "exam": "Both"
@@ -191,6 +261,56 @@
    "exam": "Both"
   },
   {
+   "id": "aed7d5851b5f700f",
+   "time": "2026-12-15T08:08:40+00:00",
+   "source": "Indian Express",
+   "title": "India, US have only agreed to a trade agreement. When will the actual trade deal be signed?",
+   "url": "https://indianexpress.com/article/india/india-us-trade-deal-signing-on-hold-section-301-probe-what-next-11006364/",
+   "paper": "GS-II",
+   "topic": "International Relations",
+   "exam": "Both"
+  },
+  {
+   "id": "7381529249b754b5",
+   "time": "2026-12-15T07:46:33+00:00",
+   "source": "Indian Express",
+   "title": "‘Price India paying for a compromised PM’: Opp slams US-India trade agreement",
+   "url": "https://indianexpress.com/article/india/pm-narendra-modi-donald-trump-india-us-trade-deal-congress-rahul-gandhi-11006453/",
+   "paper": "GS-II",
+   "topic": "International Relations",
+   "exam": "Both"
+  },
+  {
+   "id": "7c91e90338eb4369",
+   "time": "2026-12-15T07:12:51+00:00",
+   "source": "Indian Express",
+   "title": "‘If health is good’: Siddaramaiah hints he may contest 2028 Karnataka elections",
+   "url": "https://indianexpress.com/article/india/siddaramaiah-hints-contesting-2028-karnataka-election-varuna-after-retirement-health-congress-11006378/",
+   "paper": "GS-II",
+   "topic": "Health",
+   "exam": "Both"
+  },
+  {
+   "id": "0a0925c1c26edc5e",
+   "time": "2026-12-15T05:52:12+00:00",
+   "source": "Indian Express",
+   "title": "India, EU set to sign landmark free trade agreement today",
+   "url": "https://indianexpress.com/article/india/india-eu-european-union-free-trade-agreement-signing-brussels-narendra-modi-2-billion-market-11006264/",
+   "paper": "GS-II",
+   "topic": "International Relations",
+   "exam": "Both"
+  },
+  {
+   "id": "f2868e9d91111e22",
+   "time": "2026-12-15T00:00:59+00:00",
+   "source": "Indian Express",
+   "title": "G20 Deep, G20 Fair, G20 Fast: PM Modi’s 3 proposals and a new GDP definition",
+   "url": "https://indianexpress.com/article/india/g20-deep-g20-fair-g20-fast-pm-modi-proposes-three-initiatives-to-boost-global-growth-11005856/",
+   "paper": "GS-II",
+   "topic": "International Relations",
+   "exam": "Both"
+  },
+  {
    "id": "f2373d042ee60d5a",
    "time": "2026-12-14T04:27:26.317552+00:00",
    "source": "DD News",
@@ -219,47 +339,7 @@
    "paper": "GS-II",
    "topic": "International Relations",
    "exam": "Both"
-  },
-  {
-   "id": "259d9c0223463e22",
-   "time": "2026-12-13T04:17:03+00:00",
-   "source": "Indian Express",
-   "title": "India, Canada wrap up trade deal talks, targets Rs 4.6 lakh crore bilateral trade by 2030",
-   "url": "https://indianexpress.com/article/india/india-canada-trade-deal-rs-4-66-lakh-crore-bilateral-2030-modi-carney-11003536/",
-   "paper": "GS-II",
-   "topic": "International Relations",
-   "exam": "Both"
-  },
-  {
-   "id": "a03d1285108bec4e",
-   "time": "2026-12-13T03:50:18+00:00",
-   "source": "Indian Express",
-   "title": "$48-billion trade, terrorism task force: Modi and Carney reset India–Canada ties",
-   "url": "https://indianexpress.com/article/india/modi-mark-carney-finalise-cepa-ottawa-india-canada-trade-target-48-billion-usd-11003501/",
-   "paper": "GS-III",
-   "topic": "Internal Security",
-   "exam": "Both"
-  },
-  {
-   "id": "ee6198033234ba0b",
-   "time": "2026-12-13T01:40:26+00:00",
-   "source": "Indian Express",
-   "title": "Norway envoy sees stronger maritime, energy investment under $100 billion TEPA pact",
-   "url": "https://indianexpress.com/article/india/india-norway-green-strategic-partnership-investment-ambassador-may-elin-stener-11003325/",
-   "paper": "GS-III",
-   "topic": "Economy",
-   "exam": "Both"
-  },
-  {
-   "id": "05c529439663811f",
-   "time": "2026-12-13T00:44:23+00:00",
-   "source": "Indian Express",
-   "title": "Escaped Vandalur Zoo tiger safely recaptured, Tamil Nadu minister announces",
-   "url": "https://indianexpress.com/article/india/vandalur-zoo-escaped-tiger-recaptured-11003336/",
-   "paper": "GS-III",
-   "topic": "Environment",
-   "exam": "Both"
   }
  ],
- "updated": "2026-12-16T21:49:39.978332+00:00"
+ "updated": "2026-12-17T07:22:52.209269+00:00"
 }
