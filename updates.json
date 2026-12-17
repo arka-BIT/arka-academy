@@ -1,6 +1,126 @@
 {
  "items": [
   {
+   "id": "4bc83573147b165a",
+   "time": "2026-12-17T18:29:42.978436+00:00",
+   "source": "DD News",
+   "title": "G20 शिखर सम्मेलन में बच्चों की ऑनलाइन सुरक्षा पर जोर, स्पाउस प्रोग्राम में उठा अहम मुद्दा",
+   "url": "https://ddnews.gov.in/emphasis-on-childrens-online-safety-at-the-g20-summit-key-issue-raised-during-the-spouse-program/",
+   "paper": "GS-II",
+   "topic": "International Relations",
+   "exam": "Both"
+  },
+  {
+   "id": "505fcf94d0fc86ff",
+   "time": "2026-12-17T17:59:55+00:00",
+   "source": "The Hindu",
+   "title": "GST taxpayer outreach programme in Thrissur",
+   "url": "https://www.thehindu.com/news/national/kerala/gst-taxpayer-outreach-programme-in-thrissur/article71827402.ece",
+   "paper": "GS-III",
+   "topic": "Economy",
+   "exam": "Both"
+  },
+  {
+   "id": "5742686e9230c0b1",
+   "time": "2026-12-17T17:52:05+00:00",
+   "source": "The Hindu",
+   "title": "India-EU Investment Protection Agreement Negotiations in ‘Final Stages’: Goyal",
+   "url": "https://www.thehindu.com/news/national/india-eu-investment-protection-agreement-negotiations-in-final-stages-goyal/article71827694.ece",
+   "paper": "GS-II",
+   "topic": "International Relations",
+   "exam": "Both"
+  },
+  {
+   "id": "2bdded7c947aa5ce",
+   "time": "2026-12-17T17:50:07+00:00",
+   "source": "The Hindu",
+   "title": "Tribal welfare, inclusive development key to making Polavaram Naxal-free, says Collector",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/tribal-welfare-inclusive-development-key-to-making-polavaram-naxal-free-says-collector/article71828016.ece",
+   "paper": "GS-III",
+   "topic": "Internal Security",
+   "exam": "Both"
+  },
+  {
+   "id": "4889e1c49297bfdd",
+   "time": "2026-12-17T17:37:29+00:00",
+   "source": "The Hindu",
+   "title": "WOFA 2026: experts role of technology and ethical AI in the conference",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/wofa-2026-experts-role-of-technology-and-ethical-ai-in-the-conference/article71827977.ece",
+   "paper": "GS-III",
+   "topic": "Science & Tech",
+   "exam": "Both"
+  },
+  {
+   "id": "05c563d4cc049822",
+   "time": "2026-12-17T17:28:58+00:00",
+   "source": "The Hindu",
+   "title": "Not possible to complete GBA polls by February 15, Karnataka SEC tells Supreme Court",
+   "url": "https://www.thehindu.com/news/national/not-possible-to-complete-gba-polls-by-february-15-karnataka-sec-tells-supreme-court/article71827627.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "5cc3d0b1b6561a80",
+   "time": "2026-12-17T17:24:49+00:00",
+   "source": "The Hindu",
+   "title": "Forest personnel undergo training in prevention and control of forest fire",
+   "url": "https://www.thehindu.com/news/national/karnataka/forest-personnel-undergo-training-in-prevention-and-control-of-forest-fire/article71828419.ece",
+   "paper": "GS-III",
+   "topic": "Environment",
+   "exam": "Both"
+  },
+  {
+   "id": "4eb8bbd76a8b5fe5",
+   "time": "2026-12-17T17:24:01+00:00",
+   "source": "The Hindu",
+   "title": "Dhaka-Delhi in talks for Tarique Rahman’s India visit says Acting Foreign Minister Kobir",
+   "url": "https://www.thehindu.com/news/international/dhaka-delhi-in-talks-for-tarique-rahmans-india-visit-says-acting-foreign-minister-kobir/article71828445.ece",
+   "paper": "GS-II",
+   "topic": "International Relations",
+   "exam": "Both"
+  },
+  {
+   "id": "dd737527e4737310",
+   "time": "2026-12-17T17:21:13+00:00",
+   "source": "The Hindu",
+   "title": "Supreme Court asks Bar Council of India to consider menstrual leave policy for law students",
+   "url": "https://www.thehindu.com/news/national/supreme-court-asks-bar-council-of-india-to-consider-menstrual-leave-policy-for-law-students/article71828079.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "65a313bb1f8de1c8",
+   "time": "2026-12-17T16:27:09+00:00",
+   "source": "The Hindu",
+   "title": "Supreme Court bars construction on Ganga floodplains, orders satellite surveillance to detect encroachments",
+   "url": "https://www.thehindu.com/sci-tech/energy-and-environment/supreme-court-bans-construction-in-entire-100-year-floodplain-zone-of-ganga-directs-satellite-surveillance/article71826951.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "55292d29b2f15c44",
+   "time": "2026-12-17T15:58:16+00:00",
+   "source": "The Hindu",
+   "title": "Former NITI Aayog member Vinod Kumar Paul to lead UGC panel reviewing 2026 equity regulations",
+   "url": "https://www.thehindu.com/news/national/former-niti-aayog-member-vinod-kumar-paul-to-lead-ugc-panel-reviewing-2026-equity-regulations/article71826876.ece",
+   "paper": "GS-II",
+   "topic": "Education",
+   "exam": "Both"
+  },
+  {
+   "id": "bc8bbe4c195bf625",
+   "time": "2026-12-17T13:34:03+00:00",
+   "source": "The Hindu",
+   "title": "Andy Burnham says U.K. will abolish Parliament's unelected House of Lords",
+   "url": "https://www.thehindu.com/news/international/andy-burnham-says-uk-will-abolish-parliaments-unelected-house-of-lords/article71827156.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
    "id": "6922d151ea0e46fc",
    "time": "2026-12-17T07:18:23+00:00",
    "source": "The Hindu",
@@ -8,106 +128,6 @@
    "url": "https://www.thehindu.com/news/national/india-concludes-three-major-trade-agreements-in-6-days-says-goyal/article71826045.ece",
    "paper": "GS-II",
    "topic": "International Relations",
-   "exam": "Both"
-  },
-  {
-   "id": "88adcb0348372083",
-   "time": "2026-12-17T07:16:52+00:00",
-   "source": "The Hindu",
-   "title": "What is Doral Declaration announced at G-20 Miami summit? | Explained",
-   "url": "https://www.thehindu.com/news/international/doral-declaration-g20-leaders-summit-in-miami/article71826113.ece",
-   "paper": "GS-II",
-   "topic": "International Relations",
-   "exam": "Both"
-  },
-  {
-   "id": "5cdd328efc70772a",
-   "time": "2026-12-17T06:11:41+00:00",
-   "source": "The Hindu",
-   "title": "Stillborn baby dies at Attappady hospital in Keralam",
-   "url": "https://www.thehindu.com/news/national/kerala/unborn-baby-dies-at-attappady-hospital-in-keralam/article71825865.ece",
-   "paper": "GS-II",
-   "topic": "Health",
-   "exam": "Both"
-  },
-  {
-   "id": "91dd77d93b05d208",
-   "time": "2026-12-17T06:10:33+00:00",
-   "source": "The Hindu",
-   "title": "Health Secretary asks Collectors to bring down 52.2% caesarean rate in Andhra Pradesh",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/health-secretary-asks-collectors-to-bring-down-522-caesarean-rate-in-andhra-pradesh/article71823478.ece",
-   "paper": "GS-II",
-   "topic": "Health",
-   "exam": "Both"
-  },
-  {
-   "id": "af31b49ecd24b71f",
-   "time": "2026-12-17T05:48:53+00:00",
-   "source": "The Hindu",
-   "title": "China hails U.S. ties after G20 talks, despite tensions",
-   "url": "https://www.thehindu.com/news/international/china-hails-us-ties-after-g20-talks-despite-tensions/article71825749.ece",
-   "paper": "GS-II",
-   "topic": "International Relations",
-   "exam": "Both"
-  },
-  {
-   "id": "a4682927abb0c542",
-   "time": "2026-12-17T04:33:49+00:00",
-   "source": "The Hindu",
-   "title": "Google says it will let schools turn off its AI features following a $1 billion settlement",
-   "url": "https://www.thehindu.com/sci-tech/technology/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1-billion-settlement/article71825559.ece",
-   "paper": "GS-III",
-   "topic": "Science & Tech",
-   "exam": "Both"
-  },
-  {
-   "id": "fb2dde7fb3c2a87d",
-   "time": "2026-12-17T04:11:47+00:00",
-   "source": "The Hindu",
-   "title": "‘I am very proud to be a Dimagi Naxal’: Rahul Gandhi slams Chhattisgarh CM",
-   "url": "https://www.thehindu.com/news/national/i-am-very-proud-to-be-a-dimagi-naxal-rahul-gandhi-slams-chhattisgarh-cm/article71822971.ece",
-   "paper": "GS-III",
-   "topic": "Internal Security",
-   "exam": "Both"
-  },
-  {
-   "id": "8db0b0cc2188b8a7",
-   "time": "2026-12-17T03:48:39+00:00",
-   "source": "The Hindu",
-   "title": "How J&K Lieutenant Governor’s nomination of five members impacts balance of seats in Assembly? | Explained",
-   "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/how-jk-lieutenant-governors-nomination-of-five-members-impacts-balance-of-seats-in-assembly-explained/article71825539.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "6af493e0cc2effd9",
-   "time": "2026-12-17T03:31:20+00:00",
-   "source": "The Hindu",
-   "title": "Hyderabad accounts for 30% of India’s office space absorption, 47% of GCC leasing",
-   "url": "https://www.thehindu.com/news/cities/Hyderabad/hyderabad-accounts-for-30-of-indias-office-space-absorption-47-of-gcc-leasing/article71823590.ece",
-   "paper": "GS-III",
-   "topic": "Science & Tech",
-   "exam": "Both"
-  },
-  {
-   "id": "0d38092ea2ce7457",
-   "time": "2026-12-17T03:29:01+00:00",
-   "source": "The Hindu",
-   "title": "Colombia announces U.S. trade agreement, ending some tariffs",
-   "url": "https://www.thehindu.com/news/international/colombia-announces-us-trade-agreement-ending-some-tariffs/article71825512.ece",
-   "paper": "GS-II",
-   "topic": "International Relations",
-   "exam": "Both"
-  },
-  {
-   "id": "e1fe5bf8fe782587",
-   "time": "2026-12-17T02:47:42+00:00",
-   "source": "The Hindu",
-   "title": "Supreme Court extends deadline for Maharashtra local body elections to April 30, 2027",
-   "url": "https://www.thehindu.com/news/national/supreme-court-asks-maharashtra-to-complete-local-body-polls-by-april-30-next-year/article71823384.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
    "exam": "Both"
   },
   {
@@ -138,16 +158,6 @@
    "url": "https://ddnews.gov.in/india-us-trade-agreement-to-benefit-msmes-and-industries-cti-sends-a-letter-of-thanks-to-pm-modi/",
    "paper": "GS-III",
    "topic": "Economy",
-   "exam": "Both"
-  },
-  {
-   "id": "f717b53602e9d4b0",
-   "time": "2026-12-16T19:32:20+00:00",
-   "source": "The Hindu",
-   "title": "‘State govt. is clear that mental health initiatives need society’s support’",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/state-govt-is-clear-that-mental-health-initiatives-need-societys-support/article71823744.ece",
-   "paper": "GS-II",
-   "topic": "Health",
    "exam": "Both"
   },
   {
@@ -341,5 +351,5 @@
    "exam": "Both"
   }
  ],
- "updated": "2026-12-17T07:22:52.209269+00:00"
+ "updated": "2026-12-17T18:29:42.978436+00:00"
 }
