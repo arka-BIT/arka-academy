@@ -1,6 +1,146 @@
 {
  "items": [
   {
+   "id": "8796d3023645fb62",
+   "time": "2026-12-18T18:01:58+00:00",
+   "source": "The Hindu",
+   "title": "Traffic diversions around Jubilee Hills TTD temple on Vaikunta Ekadasi on December 20",
+   "url": "https://www.thehindu.com/news/national/telangana/traffic-diversions-around-jubilee-hills-ttd-temple-on-vaikunta-ekadasi-on-december-20/article71831969.ece",
+   "paper": "GS-I",
+   "topic": "Art & Culture",
+   "exam": "Both"
+  },
+  {
+   "id": "d1da07829498a92b",
+   "time": "2026-12-18T17:54:00+00:00",
+   "source": "The Hindu",
+   "title": "APEDA to launch digital platform to link organic farmers with buyers",
+   "url": "https://www.thehindu.com/news/national/karnataka/apeda-to-launch-digital-platform-to-link-organic-farmers-with-buyers/article71832219.ece",
+   "paper": "GS-III",
+   "topic": "Agriculture",
+   "exam": "Both"
+  },
+  {
+   "id": "8072432a69b6fb45",
+   "time": "2026-12-18T17:34:09+00:00",
+   "source": "The Hindu",
+   "title": "Mothers of Vemula, Tadvi challenge choice of ‘paediatrician’ to head UGC panel in Supreme Court",
+   "url": "https://www.thehindu.com/news/national/mothers-of-vemula-tadvi-challenge-choice-of-paediatrician-to-head-ugc-panel-in-supreme-court/article71831382.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "b4bb344ea7e4f22b",
+   "time": "2026-12-18T17:32:52+00:00",
+   "source": "The Hindu",
+   "title": "India to allow 15 EU bank branches over four years under FTA",
+   "url": "https://www.thehindu.com/business/Economy/india-to-allow-15-eu-bank-branches-over-four-years-under-fta/article71832614.ece",
+   "paper": "GS-III",
+   "topic": "Economy",
+   "exam": "Both"
+  },
+  {
+   "id": "b4062053e8b8d787",
+   "time": "2026-12-18T17:22:12+00:00",
+   "source": "The Hindu",
+   "title": "Israel advances approval for more settler homes in the West Bank",
+   "url": "https://www.thehindu.com/news/international/israel-advances-approval-for-more-settler-homes-in-the-west-bank/article71832529.ece",
+   "paper": "GS-III",
+   "topic": "Economy",
+   "exam": "Both"
+  },
+  {
+   "id": "bfc65c0c29b14993",
+   "time": "2026-12-18T17:18:39+00:00",
+   "source": "The Hindu",
+   "title": "Farmers to showcase innovative practices on Agriculture Day in Bidar",
+   "url": "https://www.thehindu.com/news/national/karnataka/farmers-to-showcase-innovative-practices-on-agriculture-day-in-bidar/article71831681.ece",
+   "paper": "GS-III",
+   "topic": "Agriculture",
+   "exam": "Both"
+  },
+  {
+   "id": "a8c0246e8fb7996b",
+   "time": "2026-12-18T17:18:26+00:00",
+   "source": "The Hindu",
+   "title": "Sericulture and dairy farming could provide economic security to farmers, says Karnataka Chief Minister D.K. Shivakumar",
+   "url": "https://www.thehindu.com/news/national/karnataka/sericulture-and-dairy-farming-could-provide-economic-security-to-farmers-says-karnataka-chief-minister-dk-shivakumar/article71831611.ece",
+   "paper": "GS-III",
+   "topic": "Agriculture",
+   "exam": "Both"
+  },
+  {
+   "id": "eb5c92bbc9459ad5",
+   "time": "2026-12-18T17:16:15+00:00",
+   "source": "The Hindu",
+   "title": "Finance Ministry issues taxonomy to define what counts as climate finance",
+   "url": "https://www.thehindu.com/news/national/finance-ministry-issues-taxonomy-to-define-what-counts-as-climate-finance/article71831800.ece",
+   "paper": "GS-III",
+   "topic": "Environment",
+   "exam": "Both"
+  },
+  {
+   "id": "acb3a3cfc35ba665",
+   "time": "2026-12-18T16:52:18+00:00",
+   "source": "The Hindu",
+   "title": "Modi speaks to new Israel PM, commits to strengthening bilateral ties",
+   "url": "https://www.thehindu.com/news/national/modi-new-israel-pm-talk-over-phone-both-reaffirm-further-strengthening-ties/article71831460.ece",
+   "paper": "GS-II",
+   "topic": "International Relations",
+   "exam": "Both"
+  },
+  {
+   "id": "0fd051a404286ec8",
+   "time": "2026-12-18T16:34:32+00:00",
+   "source": "The Hindu",
+   "title": "Govt. to bring Bill to raise FDI limit in public sector banks",
+   "url": "https://www.thehindu.com/business/Economy/govt-to-bring-bill-to-raise-fdi-limit-in-public-sector-banks/article71831540.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "281af2562fd59f24",
+   "time": "2026-12-18T16:19:20+00:00",
+   "source": "The Hindu",
+   "title": "Prevalence of anaemia among anganwadi children declines to 35.6% in Karnataka, says Health Minister",
+   "url": "https://www.thehindu.com/news/national/karnataka/prevalence-of-anaemiaamong-anganwadi-children-declines-to-356-in-karnataka-says-health-minister/article71831852.ece",
+   "paper": "GS-II",
+   "topic": "Health",
+   "exam": "Both"
+  },
+  {
+   "id": "fdddaf6d06738b2b",
+   "time": "2026-12-18T16:10:13+00:00",
+   "source": "The Hindu",
+   "title": "Forest Department will study ‘unusual’ elephant behaviour before deciding on action, says Karnataka Chief Minister D.K. Shivakumar",
+   "url": "https://www.thehindu.com/news/national/karnataka/forest-department-will-study-unusual-elephant-behaviour-before-deciding-on-action-says-karnataka-chief-minister-dk-shivakumar/article71831521.ece",
+   "paper": "GS-III",
+   "topic": "Environment",
+   "exam": "Both"
+  },
+  {
+   "id": "f6188cfee02c0b33",
+   "time": "2026-12-18T09:09:49+00:00",
+   "source": "Indian Express",
+   "title": "Mekedatu survey, project in Amrabad reserve among proposals recommended by wildlife panel",
+   "url": "https://indianexpress.com/article/india/nbwl-mekedatu-survey-tadoba-tiger-corridor-amrabd-dindi-reservoir-11011393/",
+   "paper": "GS-III",
+   "topic": "Environment",
+   "exam": "Both"
+  },
+  {
+   "id": "b888691a65d9ff29",
+   "time": "2026-12-18T09:09:28+00:00",
+   "source": "Indian Express",
+   "title": "Ahead of UP polls, CM Kamal Yojana for women gets Rs 60,325 crore push",
+   "url": "https://indianexpress.com/article/india/uttar-pradesh-second-supplementary-budget-2026-27-yogi-adityanath-11011327/",
+   "paper": "GS-II",
+   "topic": "Schemes",
+   "exam": "Both"
+  },
+  {
    "id": "662c4173a90dbd09",
    "time": "2026-12-18T06:44:23.005008+00:00",
    "source": "DD News",
@@ -8,126 +148,6 @@
    "url": "https://ddnews.gov.in/indias-three-trade-agreements-have-opened-up-new-opportunities-for-farmers-msmes-and-young-entrepreneurs-piyush-goyal/",
    "paper": "GS-III",
    "topic": "Economy",
-   "exam": "Both"
-  },
-  {
-   "id": "e11cb45a7642b027",
-   "time": "2026-12-18T06:36:22+00:00",
-   "source": "The Hindu",
-   "title": "13 trekkers lose their way in forest, rescued near Karnataka-Goa border",
-   "url": "https://www.thehindu.com/news/national/karnataka/13-trekkers-lose-their-way-in-forest-rescued-near-karnataka-goa-border/article71829967.ece",
-   "paper": "GS-III",
-   "topic": "Environment",
-   "exam": "Both"
-  },
-  {
-   "id": "4493f723c5ef44be",
-   "time": "2026-12-18T06:36:17+00:00",
-   "source": "The Hindu",
-   "title": "Supreme Court Collegium recommends ASG K.M. Nataraj as top court judge",
-   "url": "https://www.thehindu.com/news/national/supreme-court-collegium-recommends-asg-km-nataraj-as-top-court-judge/article71830068.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "33f2001be9e0d68d",
-   "time": "2026-12-18T06:19:41+00:00",
-   "source": "The Hindu",
-   "title": "What is Banking Corporate Governance Reforms Bill to be introduced during Winter session?",
-   "url": "https://www.thehindu.com/business/Industry/what-is-banking-corporate-governance-reforms-bill-to-be-introduced-during-winter-session/article71830007.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "738b9b0fab353f67",
-   "time": "2026-12-18T06:05:44+00:00",
-   "source": "The Hindu",
-   "title": "Sambhal mosque row: Supreme Court refuses to stay survey order in Shahi Jama Masjid-Harihar temple dispute",
-   "url": "https://www.thehindu.com/news/national/uttarakhand/sambhal-mosque-row-supreme-court-refuses-to-stay-survey-order-in-shahi-jama-masjid-harihar-temple-dispute/article71830015.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "da7fedb54a6c789f",
-   "time": "2026-12-18T05:50:48+00:00",
-   "source": "The Hindu",
-   "title": "Supreme Court dismisses Pawan Khera’s plea against criminal proceedings over remarks on PM Modi",
-   "url": "https://www.thehindu.com/news/national/supreme-court-dismisses-pawan-kheras-plea-against-criminal-proceedings-over-remarks-on-pm-modi/article71829966.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "707aa58f006d9fc0",
-   "time": "2026-12-18T05:48:39+00:00",
-   "source": "The Hindu",
-   "title": "Drought, deluge, and deepening debts for Andhra’s distressed farmers",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/drought-deluge-and-deepening-debts-for-andhras-distressed-farmers/article71827321.ece",
-   "paper": "GS-III",
-   "topic": "Agriculture",
-   "exam": "Both"
-  },
-  {
-   "id": "0ee39b07dde26af5",
-   "time": "2026-12-18T05:02:44+00:00",
-   "source": "The Hindu",
-   "title": "Winter session of Parliament: Government lists six new Bills, including stricter anti-doping law",
-   "url": "https://www.thehindu.com/news/national/winter-session-of-parliament-government-lists-six-new-bills-including-stricter-anti-doping-law/article71829870.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "44a6ca66992e0975",
-   "time": "2026-12-18T04:55:01+00:00",
-   "source": "The Hindu",
-   "title": "4.3 magnitude earthquake hits Ladakh",
-   "url": "https://www.thehindu.com/news/national/ladakh/earthquake-hits-union-territory-of-ladakh/article71829846.ece",
-   "paper": "GS-III",
-   "topic": "Disaster Management",
-   "exam": "Both"
-  },
-  {
-   "id": "04358e8f140d44d7",
-   "time": "2026-12-18T04:49:19+00:00",
-   "source": "The Hindu",
-   "title": "Amit Shah to visit Ayodhya’s Ram Temple on December 23, inaugurate martyrs’ memorial",
-   "url": "https://www.thehindu.com/news/national/amit-shah-to-visit-ayodhyas-ram-temple-on-december-23-inaugurate-martyrs-memorial/article71827801.ece",
-   "paper": "GS-I",
-   "topic": "Art & Culture",
-   "exam": "Both"
-  },
-  {
-   "id": "721b20593b6b0f2b",
-   "time": "2026-12-18T04:40:05+00:00",
-   "source": "The Hindu",
-   "title": "Pakistan, China agree to deepen bilateral maritime cooperation",
-   "url": "https://www.thehindu.com/news/international/pakistan-china-agree-to-deepen-bilateral-maritime-cooperation/article71829800.ece",
-   "paper": "GS-II",
-   "topic": "International Relations",
-   "exam": "Both"
-  },
-  {
-   "id": "13ca15c7ec091c75",
-   "time": "2026-12-18T04:14:20+00:00",
-   "source": "The Hindu",
-   "title": "Stem cell therapy for autism: What the Supreme Court wants the government to stop, and why? | Explained",
-   "url": "https://www.thehindu.com/sci-tech/health/stem-cell-therapy-for-autism-what-the-supreme-court-wants-the-government-to-stop-and-why-explained/article71829772.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "da3867219de0d056",
-   "time": "2026-12-18T03:45:14+00:00",
-   "source": "The Hindu",
-   "title": "Entrepreneurs use AI for smart urban infrastructure monitoring in Kalaburagi",
-   "url": "https://www.thehindu.com/news/national/karnataka/entrepreneurs-use-ai-for-smart-urban-infrastructure-monitoring-in-kalaburagi/article71827651.ece",
-   "paper": "GS-III",
-   "topic": "Science & Tech",
    "exam": "Both"
   },
   {
@@ -309,27 +329,7 @@
    "paper": "GS-II",
    "topic": "International Relations",
    "exam": "Both"
-  },
-  {
-   "id": "7381529249b754b5",
-   "time": "2026-12-15T07:46:33+00:00",
-   "source": "Indian Express",
-   "title": "‘Price India paying for a compromised PM’: Opp slams US-India trade agreement",
-   "url": "https://indianexpress.com/article/india/pm-narendra-modi-donald-trump-india-us-trade-deal-congress-rahul-gandhi-11006453/",
-   "paper": "GS-II",
-   "topic": "International Relations",
-   "exam": "Both"
-  },
-  {
-   "id": "7c91e90338eb4369",
-   "time": "2026-12-15T07:12:51+00:00",
-   "source": "Indian Express",
-   "title": "‘If health is good’: Siddaramaiah hints he may contest 2028 Karnataka elections",
-   "url": "https://indianexpress.com/article/india/siddaramaiah-hints-contesting-2028-karnataka-election-varuna-after-retirement-health-congress-11006378/",
-   "paper": "GS-II",
-   "topic": "Health",
-   "exam": "Both"
   }
  ],
- "updated": "2026-12-18T06:44:23.005008+00:00"
+ "updated": "2026-12-18T18:11:27.509949+00:00"
 }
