@@ -1,6 +1,116 @@
 {
  "items": [
   {
+   "id": "aea4802908dfeeb1",
+   "time": "2026-12-19T06:17:18+00:00",
+   "source": "The Hindu",
+   "title": "Applied mathematics and computation drive technological innovation, says ISRO scientist",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/applied-mathematics-and-computation-drive-technological-innovation-says-isro-scientist/article71834038.ece",
+   "paper": "GS-III",
+   "topic": "Science & Tech",
+   "exam": "Both"
+  },
+  {
+   "id": "594a82cd5318ef6b",
+   "time": "2026-12-19T06:07:34+00:00",
+   "source": "The Hindu",
+   "title": "Soaring meat prices in Keralam likely to hit Christmas-New Year budget",
+   "url": "https://www.thehindu.com/news/national/kerala/soaring-meat-prices-in-keralam-likely-to-hit-christmas-new-year-budget/article71831775.ece",
+   "paper": "GS-III",
+   "topic": "Economy",
+   "exam": "Both"
+  },
+  {
+   "id": "b6fc2e7dae6f9cdd",
+   "time": "2026-12-19T06:06:32+00:00",
+   "source": "The Hindu",
+   "title": "Powerful floods leave 11 dead, 12 missing in Ecuador",
+   "url": "https://www.thehindu.com/news/international/powerful-floods-leave-11-dead-12-missing-in-ecuador/article71834147.ece",
+   "paper": "GS-III",
+   "topic": "Disaster Management",
+   "exam": "Both"
+  },
+  {
+   "id": "7e8dec0248c352a9",
+   "time": "2026-12-19T06:04:28+00:00",
+   "source": "The Hindu",
+   "title": "Maoist arms, explosives dump unearthed in Karregutta-Tadapala forest area",
+   "url": "https://www.thehindu.com/news/national/telangana/maoist-arms-explosives-dump-unearthed-in-karregutta-tadapala-forest-area/article71832517.ece",
+   "paper": "GS-III",
+   "topic": "Environment",
+   "exam": "Both"
+  },
+  {
+   "id": "7e3f52f82664cc40",
+   "time": "2026-12-19T05:46:23+00:00",
+   "source": "The Hindu",
+   "title": "Journalists allegedly attacked, threatened by Minister Keerthana’s supporters outside Srivilliputhur temple",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/journalists-allegedly-attacked-threatened-by-minister-keerthanas-supporters-outside-srivilliputhur-temple/article71834123.ece",
+   "paper": "GS-I",
+   "topic": "Art & Culture",
+   "exam": "Both"
+  },
+  {
+   "id": "dd3e1e7a08f6091c",
+   "time": "2026-12-19T04:57:54+00:00",
+   "source": "The Hindu",
+   "title": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
+   "url": "https://www.thehindu.com/sci-tech/technology/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-on-key-choices/article71833971.ece",
+   "paper": "GS-III",
+   "topic": "Science & Tech",
+   "exam": "Both"
+  },
+  {
+   "id": "ebf908a1b79b29d9",
+   "time": "2026-12-19T04:32:05+00:00",
+   "source": "The Hindu",
+   "title": "Clinical Establishments Bill passed in Maharashtra Assembly",
+   "url": "https://www.thehindu.com/news/national/maharashtra/clinical-establishments-bill-passed-in-maharashtra-assembly/article71832727.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "2f4598bbd41c895c",
+   "time": "2026-12-19T04:22:22+00:00",
+   "source": "The Hindu",
+   "title": "Second Google engineer resigns publicly amid AI concerns",
+   "url": "https://www.thehindu.com/sci-tech/technology/second-google-engineer-resigns-publicly-amid-ai-concerns/article71833962.ece",
+   "paper": "GS-III",
+   "topic": "Science & Tech",
+   "exam": "Both"
+  },
+  {
+   "id": "744b3bc53861ff5f",
+   "time": "2026-12-18T20:42:47+00:00",
+   "source": "The Hindu",
+   "title": "United Nations to vote on drawdown of nearly 50-year peacekeeping force in Lebanon",
+   "url": "https://www.thehindu.com/news/international/united-nations-to-vote-on-drawdown-of-nearly-50-year-peacekeeping-force-in-lebanon/article71830143.ece",
+   "paper": "GS-II",
+   "topic": "International Relations",
+   "exam": "Both"
+  },
+  {
+   "id": "a102e8649d4a41dd",
+   "time": "2026-12-18T20:28:57+00:00",
+   "source": "The Hindu",
+   "title": "Japan warns of possible major earthquake after magnitude 7.2 quake off Hokkaido",
+   "url": "https://www.thehindu.com/news/international/japan-warns-of-possible-major-earthquake-after-magnitude-72-quake-off-hokkaido/article71832802.ece",
+   "paper": "GS-III",
+   "topic": "Disaster Management",
+   "exam": "Both"
+  },
+  {
+   "id": "c1eca70d6ab36a54",
+   "time": "2026-12-18T20:13:57+00:00",
+   "source": "The Hindu",
+   "title": "Delhi High Court issues contempt notices to four officials over delays in veterinary hospital staffing",
+   "url": "https://www.thehindu.com/news/cities/Delhi/delhi-high-court-issues-contempt-notices-to-four-officials-over-delays-in-veterinary-hospital-staffing/article71831349.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
    "id": "8796d3023645fb62",
    "time": "2026-12-18T18:01:58+00:00",
    "source": "The Hindu",
@@ -8,116 +118,6 @@
    "url": "https://www.thehindu.com/news/national/telangana/traffic-diversions-around-jubilee-hills-ttd-temple-on-vaikunta-ekadasi-on-december-20/article71831969.ece",
    "paper": "GS-I",
    "topic": "Art & Culture",
-   "exam": "Both"
-  },
-  {
-   "id": "d1da07829498a92b",
-   "time": "2026-12-18T17:54:00+00:00",
-   "source": "The Hindu",
-   "title": "APEDA to launch digital platform to link organic farmers with buyers",
-   "url": "https://www.thehindu.com/news/national/karnataka/apeda-to-launch-digital-platform-to-link-organic-farmers-with-buyers/article71832219.ece",
-   "paper": "GS-III",
-   "topic": "Agriculture",
-   "exam": "Both"
-  },
-  {
-   "id": "8072432a69b6fb45",
-   "time": "2026-12-18T17:34:09+00:00",
-   "source": "The Hindu",
-   "title": "Mothers of Vemula, Tadvi challenge choice of ‘paediatrician’ to head UGC panel in Supreme Court",
-   "url": "https://www.thehindu.com/news/national/mothers-of-vemula-tadvi-challenge-choice-of-paediatrician-to-head-ugc-panel-in-supreme-court/article71831382.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "b4bb344ea7e4f22b",
-   "time": "2026-12-18T17:32:52+00:00",
-   "source": "The Hindu",
-   "title": "India to allow 15 EU bank branches over four years under FTA",
-   "url": "https://www.thehindu.com/business/Economy/india-to-allow-15-eu-bank-branches-over-four-years-under-fta/article71832614.ece",
-   "paper": "GS-III",
-   "topic": "Economy",
-   "exam": "Both"
-  },
-  {
-   "id": "b4062053e8b8d787",
-   "time": "2026-12-18T17:22:12+00:00",
-   "source": "The Hindu",
-   "title": "Israel advances approval for more settler homes in the West Bank",
-   "url": "https://www.thehindu.com/news/international/israel-advances-approval-for-more-settler-homes-in-the-west-bank/article71832529.ece",
-   "paper": "GS-III",
-   "topic": "Economy",
-   "exam": "Both"
-  },
-  {
-   "id": "bfc65c0c29b14993",
-   "time": "2026-12-18T17:18:39+00:00",
-   "source": "The Hindu",
-   "title": "Farmers to showcase innovative practices on Agriculture Day in Bidar",
-   "url": "https://www.thehindu.com/news/national/karnataka/farmers-to-showcase-innovative-practices-on-agriculture-day-in-bidar/article71831681.ece",
-   "paper": "GS-III",
-   "topic": "Agriculture",
-   "exam": "Both"
-  },
-  {
-   "id": "a8c0246e8fb7996b",
-   "time": "2026-12-18T17:18:26+00:00",
-   "source": "The Hindu",
-   "title": "Sericulture and dairy farming could provide economic security to farmers, says Karnataka Chief Minister D.K. Shivakumar",
-   "url": "https://www.thehindu.com/news/national/karnataka/sericulture-and-dairy-farming-could-provide-economic-security-to-farmers-says-karnataka-chief-minister-dk-shivakumar/article71831611.ece",
-   "paper": "GS-III",
-   "topic": "Agriculture",
-   "exam": "Both"
-  },
-  {
-   "id": "eb5c92bbc9459ad5",
-   "time": "2026-12-18T17:16:15+00:00",
-   "source": "The Hindu",
-   "title": "Finance Ministry issues taxonomy to define what counts as climate finance",
-   "url": "https://www.thehindu.com/news/national/finance-ministry-issues-taxonomy-to-define-what-counts-as-climate-finance/article71831800.ece",
-   "paper": "GS-III",
-   "topic": "Environment",
-   "exam": "Both"
-  },
-  {
-   "id": "acb3a3cfc35ba665",
-   "time": "2026-12-18T16:52:18+00:00",
-   "source": "The Hindu",
-   "title": "Modi speaks to new Israel PM, commits to strengthening bilateral ties",
-   "url": "https://www.thehindu.com/news/national/modi-new-israel-pm-talk-over-phone-both-reaffirm-further-strengthening-ties/article71831460.ece",
-   "paper": "GS-II",
-   "topic": "International Relations",
-   "exam": "Both"
-  },
-  {
-   "id": "0fd051a404286ec8",
-   "time": "2026-12-18T16:34:32+00:00",
-   "source": "The Hindu",
-   "title": "Govt. to bring Bill to raise FDI limit in public sector banks",
-   "url": "https://www.thehindu.com/business/Economy/govt-to-bring-bill-to-raise-fdi-limit-in-public-sector-banks/article71831540.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "281af2562fd59f24",
-   "time": "2026-12-18T16:19:20+00:00",
-   "source": "The Hindu",
-   "title": "Prevalence of anaemia among anganwadi children declines to 35.6% in Karnataka, says Health Minister",
-   "url": "https://www.thehindu.com/news/national/karnataka/prevalence-of-anaemiaamong-anganwadi-children-declines-to-356-in-karnataka-says-health-minister/article71831852.ece",
-   "paper": "GS-II",
-   "topic": "Health",
-   "exam": "Both"
-  },
-  {
-   "id": "fdddaf6d06738b2b",
-   "time": "2026-12-18T16:10:13+00:00",
-   "source": "The Hindu",
-   "title": "Forest Department will study ‘unusual’ elephant behaviour before deciding on action, says Karnataka Chief Minister D.K. Shivakumar",
-   "url": "https://www.thehindu.com/news/national/karnataka/forest-department-will-study-unusual-elephant-behaviour-before-deciding-on-action-says-karnataka-chief-minister-dk-shivakumar/article71831521.ece",
-   "paper": "GS-III",
-   "topic": "Environment",
    "exam": "Both"
   },
   {
@@ -281,6 +281,16 @@
    "exam": "Both"
   },
   {
+   "id": "438f40b76046db94",
+   "time": "2026-12-15T21:45:00+00:00",
+   "source": "Indian Express",
+   "title": "India, EU set to sign landmark free trade agreement today",
+   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2623fe3a1146b8a66d0f22228789d0&url=https%3a%2f%2findianexpress.com%2farticle%2findia%2findia-eu-european-union-free-trade-agreement-signing-brussels-narendra-modi-2-billion-market-11006264%2f&c=7653674472567904719&mkt=en-us",
+   "paper": "GS-II",
+   "topic": "International Relations",
+   "exam": "Both"
+  },
+  {
    "id": "40bf022846ee2d34",
    "time": "2026-12-15T13:02:00+00:00",
    "source": "Indian Express",
@@ -319,17 +329,7 @@
    "paper": "GS-III",
    "topic": "Economy",
    "exam": "Both"
-  },
-  {
-   "id": "aed7d5851b5f700f",
-   "time": "2026-12-15T08:08:40+00:00",
-   "source": "Indian Express",
-   "title": "India, US have only agreed to a trade agreement. When will the actual trade deal be signed?",
-   "url": "https://indianexpress.com/article/india/india-us-trade-deal-signing-on-hold-section-301-probe-what-next-11006364/",
-   "paper": "GS-II",
-   "topic": "International Relations",
-   "exam": "Both"
   }
  ],
- "updated": "2026-12-18T18:11:27.509949+00:00"
+ "updated": "2026-12-19T06:27:05.646862+00:00"
 }
