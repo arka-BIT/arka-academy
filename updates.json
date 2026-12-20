@@ -1,6 +1,96 @@
 {
  "items": [
   {
+   "id": "39e455e42fd8e3fc",
+   "time": "2026-12-20T06:33:07+00:00",
+   "source": "The Hindu",
+   "title": "Devotees throng Srirangam temple on the occasion of ‘Vaikunta Ekadasi’",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/devotees-throng-srirangam-temple-on-the-occasion-of-vaikunta-ekadasi/article71837540.ece",
+   "paper": "GS-I",
+   "topic": "Art & Culture",
+   "exam": "Both"
+  },
+  {
+   "id": "43345148a4ed8890",
+   "time": "2026-12-20T06:28:17+00:00",
+   "source": "The Hindu",
+   "title": "Seven-day rituals to conclude Karthika Masa Shiva Deeksha begin at Srisailam temple",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/seven-day-rituals-to-conclude-karthika-masa-shiva-deeksha-begin-at-srisailam-temple/article71837543.ece",
+   "paper": "GS-I",
+   "topic": "Art & Culture",
+   "exam": "Both"
+  },
+  {
+   "id": "9447eb2992ae971e",
+   "time": "2026-12-20T06:26:01+00:00",
+   "source": "The Hindu",
+   "title": "A flyover for animals is not a wild idea; check out the wildlife crossings in Canada, Singapore, U.S.",
+   "url": "https://www.thehindu.com/news/national/karnataka/human-animal-elephant-conflictin-karnataka-wallis-annenberg-wildlife-crossing-flyover-solutions/article71817324.ece",
+   "paper": "GS-III",
+   "topic": "Environment",
+   "exam": "Both"
+  },
+  {
+   "id": "fda8081864aff216",
+   "time": "2026-12-20T05:16:24+00:00",
+   "source": "The Hindu",
+   "title": "Medical equipment irregularities case: Allahabad High Court directs Registrar General to keep BHU enquiry reports in custody",
+   "url": "https://www.thehindu.com/news/national/uttar-pradesh/medical-equipment-irregularities-case-allahabad-high-court-directs-registrar-general-to-keep-bhu-enquiry-reports-in-custody/article71837467.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "4221eaa896c92eaa",
+   "time": "2026-12-20T04:03:55+00:00",
+   "source": "The Hindu",
+   "title": "When Madras High Court toyed with the idea of having ‘financial emergency’ declared in Tamil Nadu",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/when-madras-high-court-toyed-with-the-idea-of-having-financial-emergency-declared-in-tamil-nadu/article71835613.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "ed15172f81868f4a",
+   "time": "2026-12-19T19:27:21+00:00",
+   "source": "The Hindu",
+   "title": "Man moves Kerala High Court to trace intellectually challenged son who went missing during Sabarimala pilgrimage",
+   "url": "https://www.thehindu.com/news/national/kerala/man-moves-kerala-high-court-to-trace-intellectually-challenged-son-who-went-missing-during-sabarimala-pilgrimage/article71835996.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "938655083ea1302c",
+   "time": "2026-12-19T19:11:08+00:00",
+   "source": "The Hindu",
+   "title": "HC asks State govt. to rename mental health centres in Keralam as ‘regional institutes of mind and behavioural sciences’",
+   "url": "https://www.thehindu.com/news/national/kerala/hc-asks-state-govt-to-rename-mental-health-centres-in-keralam-as-regional-institutes-of-mind-and-behavioural-sciences/article71835838.ece",
+   "paper": "GS-II",
+   "topic": "Health",
+   "exam": "Both"
+  },
+  {
+   "id": "6aa619579eff5ad5",
+   "time": "2026-12-19T19:07:27+00:00",
+   "source": "The Hindu",
+   "title": "‘Just a brief pause’: Rohit Pawar hospitalised after Nagpur farmers’ protest",
+   "url": "https://www.thehindu.com/news/national/maharashtra/just-a-brief-pause-rohit-pawar-hospitalised-after-sustained-agitation-for-farmers/article71835544.ece",
+   "paper": "GS-III",
+   "topic": "Agriculture",
+   "exam": "Both"
+  },
+  {
+   "id": "7ce0a365876d8dd4",
+   "time": "2026-12-19T18:46:27+00:00",
+   "source": "The Hindu",
+   "title": "Cybercriminals siphon off ₹92 cr from Bank of Maharashtra; BCCI, State scheme accounts hit",
+   "url": "https://www.thehindu.com/news/national/maharashtra/cybercriminals-siphon-off-92-cr-from-bank-of-maharashtra-bcci-state-scheme-accounts-hit/article71836276.ece",
+   "paper": "GS-III",
+   "topic": "Economy",
+   "exam": "Both"
+  },
+  {
    "id": "4bbd1a9cf432f46f",
    "time": "2026-12-19T17:26:43+00:00",
    "source": "The Hindu",
@@ -26,96 +116,6 @@
    "source": "The Hindu",
    "title": "RTI online portal operational across Keralam, State govt. tells High Court",
    "url": "https://www.thehindu.com/news/national/kerala/rti-online-portal-operational-across-keralam-state-govt-tells-high-court/article71835418.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "fa2cea9a8c7925ce",
-   "time": "2026-12-19T16:47:30+00:00",
-   "source": "The Hindu",
-   "title": "UN extends peacekeeping mission in Congo for year",
-   "url": "https://www.thehindu.com/news/international/un-extends-peacekeeping-mission-in-congo-for-year/article71836065.ece",
-   "paper": "GS-II",
-   "topic": "Schemes",
-   "exam": "Both"
-  },
-  {
-   "id": "4cf6ad8a977c1788",
-   "time": "2026-12-19T16:46:48+00:00",
-   "source": "The Hindu",
-   "title": "Bank union opposes Bill to raise limit of FDI in PSU banks, threatens strike",
-   "url": "https://www.thehindu.com/business/Economy/bank-union-opposes-bill-to-raise-limit-of-fdi-in-psu-banks-threatens-strike/article71835513.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "eb5bbad798c85e2c",
-   "time": "2026-12-19T16:27:21+00:00",
-   "source": "The Hindu",
-   "title": "Preventive dose of statins means lower deaths and hospitalisation from cardiac disease: study",
-   "url": "https://www.thehindu.com/sci-tech/health/preventive-dose-of-statins-means-lower-deaths-and-hospitalisation-from-cardiac-disease-study/article71835706.ece",
-   "paper": "GS-II",
-   "topic": "Health",
-   "exam": "Both"
-  },
-  {
-   "id": "d0a75358675ce0a5",
-   "time": "2026-12-19T15:38:32+00:00",
-   "source": "The Hindu",
-   "title": "Rural employment scheme provided only 25 days of work against 125-day guarantee: Report",
-   "url": "https://www.thehindu.com/news/national/rural-employment-scheme-provided-only-25-days-of-work-against-125-day-guarantee-report/article71835144.ece",
-   "paper": "GS-II",
-   "topic": "Schemes",
-   "exam": "Both"
-  },
-  {
-   "id": "89938c007def85a1",
-   "time": "2026-12-19T15:35:07+00:00",
-   "source": "The Hindu",
-   "title": "Winter bird survey records 180 species in Peppara Wildlife Sanctuary",
-   "url": "https://www.thehindu.com/news/national/kerala/winter-bird-survey-records-180-species-in-peppara-wildlife-sanctuary/article71835466.ece",
-   "paper": "GS-III",
-   "topic": "Environment",
-   "exam": "Both"
-  },
-  {
-   "id": "b67098d30295b1bd",
-   "time": "2026-12-19T15:31:36+00:00",
-   "source": "The Hindu",
-   "title": "Chalapathi University showcases 245 innovations at Innoverse 2026",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/chalapathi-university-showcases-245-innovations-at-innoverse-2026/article71834688.ece",
-   "paper": "GS-II",
-   "topic": "Education",
-   "exam": "Both"
-  },
-  {
-   "id": "1d9abf31ef36bdbb",
-   "time": "2026-12-19T15:23:52+00:00",
-   "source": "The Hindu",
-   "title": "Excessive dependence on AI could weaken independent thinking, creativity: Bangalore University Registrar (Evaluation)",
-   "url": "https://www.thehindu.com/news/national/karnataka/excessive-dependence-on-ai-could-weaken-independent-thinking-creativity-bangalore-university-registrar-evaluation/article71835557.ece",
-   "paper": "GS-III",
-   "topic": "Science & Tech",
-   "exam": "Both"
-  },
-  {
-   "id": "f8b2f636bbd9d3cf",
-   "time": "2026-12-19T15:20:05+00:00",
-   "source": "The Hindu",
-   "title": "Attappady tribal hospital gets two new ambulances",
-   "url": "https://www.thehindu.com/news/national/kerala/attappady-tribal-hospital-gets-two-new-ambulances/article71835663.ece",
-   "paper": "GS-II",
-   "topic": "Health",
-   "exam": "Both"
-  },
-  {
-   "id": "26a36376d9d765ac",
-   "time": "2026-12-19T12:57:09+00:00",
-   "source": "The Hindu",
-   "title": "RBI Governor calls for ‘firm and forceful’ response to inflation; MPC minutes reveal 5-1 Vote for 50-bps Hike",
-   "url": "https://www.thehindu.com/business/Economy/rbi-governor-calls-for-firm-and-forceful-response-to-inflation-mpc-minutes-reveal-5-1-vote-for-50-bps-hike/article71834470.ece",
    "paper": "GS-II",
    "topic": "Polity",
    "exam": "Both"
@@ -161,6 +161,16 @@
    "exam": "Both"
   },
   {
+   "id": "29aee47e6fadeec4",
+   "time": "2026-12-17T07:34:00+00:00",
+   "source": "Indian Express",
+   "title": "India-EU FTA: Five takeaways from India’s three trade agreements in one week",
+   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2777312f6b4543889671e22ad02c1d&url=https%3a%2f%2findianexpress.com%2farticle%2fexplained%2fexplained-economics%2findia-trade-deals-us-eu-canada-trade-policy-shift-11008932%2f&c=10018568882147893372&mkt=en-us",
+   "paper": "GS-II",
+   "topic": "International Relations",
+   "exam": "Both"
+  },
+  {
    "id": "86c209514a401dfd",
    "time": "2026-12-16T22:38:35+00:00",
    "source": "Indian Express",
@@ -188,6 +198,16 @@
    "url": "https://ddnews.gov.in/india-us-trade-agreement-to-benefit-msmes-and-industries-cti-sends-a-letter-of-thanks-to-pm-modi/",
    "paper": "GS-III",
    "topic": "Economy",
+   "exam": "Both"
+  },
+  {
+   "id": "929f440ce3543174",
+   "time": "2026-12-16T19:40:00+00:00",
+   "source": "Indian Express",
+   "title": "Meta brings personal AI agent Muse to India: Here’s what makes it different",
+   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2777312f6b4543889671e22ad02c1d&url=https%3a%2f%2findianexpress.com%2farticle%2ftechnology%2fartificial-intelligence%2fmeta-launches-muse-ai-agent-in-india-11007555%2f&c=428798927841916619&mkt=en-us",
+   "paper": "GS-III",
+   "topic": "Science & Tech",
    "exam": "Both"
   },
   {
@@ -239,67 +259,7 @@
    "paper": "GS-III",
    "topic": "Science & Tech",
    "exam": "Both"
-  },
-  {
-   "id": "4aa08a4bad63b3ef",
-   "time": "2026-12-16T00:43:35+00:00",
-   "source": "Indian Express",
-   "title": "Ensuring energy security for a country as vast as India is important for all humanity: PM Modi at G20 leaders’ summit",
-   "url": "https://indianexpress.com/article/india/pm-narendra-modi-g20-summit-energy-security-ai-proposals-11007435/",
-   "paper": "GS-II",
-   "topic": "International Relations",
-   "exam": "Both"
-  },
-  {
-   "id": "2c009c0098617bed",
-   "time": "2026-12-16T00:00:39+00:00",
-   "source": "Indian Express",
-   "title": "Modi put farmers at risk with US trade pact, silent on tax: Rahul Gandhi",
-   "url": "https://indianexpress.com/article/india/rahul-gandhi-punjab-rally-tragets-narendra-modi-us-trade-deal-11007463/",
-   "paper": "GS-III",
-   "topic": "Agriculture",
-   "exam": "Both"
-  },
-  {
-   "id": "859531727bc5b544",
-   "time": "2026-12-15T23:50:18+00:00",
-   "source": "Indian Express",
-   "title": "India, Canada, Australia to deepen cooperation in AI, chip design",
-   "url": "https://indianexpress.com/article/india/india-canada-australia-to-deepen-cooperation-in-ai-chip-design-11007442/",
-   "paper": "GS-III",
-   "topic": "Science & Tech",
-   "exam": "Both"
-  },
-  {
-   "id": "aa692566f5866346",
-   "time": "2026-12-15T21:45:00+00:00",
-   "source": "Indian Express",
-   "title": "India, EU set to sign landmark free trade agreement today",
-   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24d68d9d70451785c8d7a8abe6f251&url=https%3a%2f%2findianexpress.com%2farticle%2findia%2findia-eu-european-union-free-trade-agreement-signing-brussels-narendra-modi-2-billion-market-11006264%2f&c=7653674472567904719&mkt=en-us",
-   "paper": "GS-II",
-   "topic": "International Relations",
-   "exam": "Both"
-  },
-  {
-   "id": "438f40b76046db94",
-   "time": "2026-12-15T21:45:00+00:00",
-   "source": "Indian Express",
-   "title": "India, EU set to sign landmark free trade agreement today",
-   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2623fe3a1146b8a66d0f22228789d0&url=https%3a%2f%2findianexpress.com%2farticle%2findia%2findia-eu-european-union-free-trade-agreement-signing-brussels-narendra-modi-2-billion-market-11006264%2f&c=7653674472567904719&mkt=en-us",
-   "paper": "GS-II",
-   "topic": "International Relations",
-   "exam": "Both"
-  },
-  {
-   "id": "39234eef94bb4ebc",
-   "time": "2026-12-15T21:45:00+00:00",
-   "source": "Indian Express",
-   "title": "India, EU set to sign landmark free trade agreement today",
-   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26c1f72f284d0baf1c2748c190022a&url=https%3a%2f%2findianexpress.com%2farticle%2findia%2findia-eu-european-union-free-trade-agreement-signing-brussels-narendra-modi-2-billion-market-11006264%2f&c=7653674472567904719&mkt=en-us",
-   "paper": "GS-II",
-   "topic": "International Relations",
-   "exam": "Both"
   }
  ],
- "updated": "2026-12-19T17:41:07.322276+00:00"
+ "updated": "2026-12-20T06:34:23.006270+00:00"
 }
