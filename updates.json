@@ -1,6 +1,116 @@
 {
  "items": [
   {
+   "id": "c4a4f0112dd4d169",
+   "time": "2026-12-21T07:21:36.116762+00:00",
+   "source": "DD News",
+   "title": "Parliament Session: सत्र के पहले दिन विपक्ष का हंगामा, लोकसभा की कार्यवाही दोपहर 2 बजे तक के लिए स्थगित",
+   "url": "https://ddnews.gov.in/parliament-session-uproar-by-the-opposition-on-the-first-day-lok-sabha-proceedings-adjourned-until-2-pm/",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "f22f244cdd8f7b62",
+   "time": "2026-12-21T07:15:58+00:00",
+   "source": "The Hindu",
+   "title": "Ensure Ayushman cards for all needy people, U.P. CM tells officials",
+   "url": "https://www.thehindu.com/news/national/uttar-pradesh/ensure-ayushman-cards-for-all-needy-people-up-cm-tells-officials/article71840246.ece",
+   "paper": "GS-II",
+   "topic": "Health",
+   "exam": "Both"
+  },
+  {
+   "id": "e7e6a03d6de6fe8e",
+   "time": "2026-12-21T07:15:16+00:00",
+   "source": "The Hindu",
+   "title": "Parliament Winter Session LIVE: Opposition protests in both Houses for discussion on rights of Scheduled Tribes communities; both Houses adjourn briefly",
+   "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-narendra-modi-rahul-gandhi-bjp-congress-live-updates/article71839971.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "e143fae19950040b",
+   "time": "2026-12-21T06:40:40+00:00",
+   "source": "The Hindu",
+   "title": "‘Short’ Winter Session of Parliament: Modi Government wants to finish off democracy, says Kharge",
+   "url": "https://www.thehindu.com/news/national/short-winter-session-of-parliament-modi-government-wants-to-finish-off-democracy-says-kharge/article71840259.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "40ddffc00d33e2ec",
+   "time": "2026-12-21T04:09:38+00:00",
+   "source": "The Hindu",
+   "title": "Yogi Adityanath invokes Charan Singh, Vajpayee on farmer welfare, highlights Govt schemes",
+   "url": "https://www.thehindu.com/news/national/uttar-pradesh/yogi-adityanath-invokes-charan-singh-vajpayee-on-farmer-welfare-highlights-govt-schemes/article71840038.ece",
+   "paper": "GS-III",
+   "topic": "Agriculture",
+   "exam": "Both"
+  },
+  {
+   "id": "276215ce55891070",
+   "time": "2026-12-21T03:50:28+00:00",
+   "source": "The Hindu",
+   "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+   "url": "https://www.thehindu.com/sci-tech/technology/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals/article71839979.ece",
+   "paper": "GS-III",
+   "topic": "Science & Tech",
+   "exam": "Both"
+  },
+  {
+   "id": "212fe4959891f8db",
+   "time": "2026-12-21T03:39:41+00:00",
+   "source": "The Hindu",
+   "title": "Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defence",
+   "url": "https://www.thehindu.com/sci-tech/technology/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defence/article71839980.ece",
+   "paper": "GS-III",
+   "topic": "Science & Tech",
+   "exam": "Both"
+  },
+  {
+   "id": "e28ea47aa2b769f6",
+   "time": "2026-12-21T03:20:48+00:00",
+   "source": "The Hindu",
+   "title": "Australia’s Home Affairs hit by cyber attack on online services",
+   "url": "https://www.thehindu.com/sci-tech/technology/australias-home-affairs-hit-by-cyber-attack-on-online-services/article71839989.ece",
+   "paper": "GS-III",
+   "topic": "Internal Security",
+   "exam": "Both"
+  },
+  {
+   "id": "c5d6a0509b0329d4",
+   "time": "2026-12-20T18:46:46+00:00",
+   "source": "The Hindu",
+   "title": "Bank of Maharashtra cyber fraud: ₹9 crore traced-frozen, ₹2.5 crore back into original accounts",
+   "url": "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-cyber-fraud-9-crore-traced-frozen-25-crore-back-into-original-accounts/article71839166.ece",
+   "paper": "GS-III",
+   "topic": "Economy",
+   "exam": "Both"
+  },
+  {
+   "id": "84338c6adefc29b9",
+   "time": "2026-12-20T18:44:05+00:00",
+   "source": "The Hindu",
+   "title": "Agriculture success in India but challenges remain",
+   "url": "https://www.thehindu.com/opinion/op-ed/agriculture-success-in-india-but-challenges-remain/article71838757.ece",
+   "paper": "GS-III",
+   "topic": "Agriculture",
+   "exam": "Both"
+  },
+  {
+   "id": "f7ac2fe21f659069",
+   "time": "2026-12-20T18:13:39+00:00",
+   "source": "The Hindu",
+   "title": "Vaikuntha Ekadashi celebrated at Sri Parthasarathi Perumal Temple",
+   "url": "https://www.thehindu.com/news/cities/chennai/vaikuntha-ekadashi-celebrated-at-sri-parthasarathi-perumal-temple/article71838722.ece",
+   "paper": "GS-I",
+   "topic": "Art & Culture",
+   "exam": "Both"
+  },
+  {
    "id": "5d00d789cdbf7257",
    "time": "2026-12-20T17:23:58+00:00",
    "source": "The Hindu",
@@ -18,106 +128,6 @@
    "url": "https://www.thehindu.com/news/international/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal/article71839013.ece",
    "paper": "GS-III",
    "topic": "Economy",
-   "exam": "Both"
-  },
-  {
-   "id": "e575efe7d1b7d8cf",
-   "time": "2026-12-20T16:59:30+00:00",
-   "source": "The Hindu",
-   "title": "Palaniswami slams T.N. government over Mekedatu project, drinking water, and farmers’ concerns",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/palaniswami-slams-tn-government-over-mekedatu-project-drinking-water-and-farmers-concerns/article71838355.ece",
-   "paper": "GS-III",
-   "topic": "Agriculture",
-   "exam": "Both"
-  },
-  {
-   "id": "cec4d348d797ff69",
-   "time": "2026-12-20T16:52:52+00:00",
-   "source": "The Hindu",
-   "title": "Curricula must keep pace with technology, says former Governor",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/curricula-must-keep-pace-with-technology-says-former-governor/article71838210.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "c81f6d38cf1ad3a5",
-   "time": "2026-12-20T16:37:18+00:00",
-   "source": "The Hindu",
-   "title": "728 motorists caught driving under influence in Hyderabad, Cyberabad weekend checks",
-   "url": "https://www.thehindu.com/news/national/telangana/728-motorists-caught-driving-under-influence-in-hyderabad-cyberabad-weekend-checks/article71838476.ece",
-   "paper": "GS-III",
-   "topic": "Internal Security",
-   "exam": "Both"
-  },
-  {
-   "id": "9307536213886ca8",
-   "time": "2026-12-20T16:21:59+00:00",
-   "source": "The Hindu",
-   "title": "Thousands visit temples in Visakhapatnam, Anakapalli for Vaikunta Ekadasi",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/thousands-visit-temples-in-visakhapatnam-anakapalli-for-vaikunta-ekadasi/article71838804.ece",
-   "paper": "GS-I",
-   "topic": "Art & Culture",
-   "exam": "Both"
-  },
-  {
-   "id": "82d24d240f10d91f",
-   "time": "2026-12-20T15:36:55+00:00",
-   "source": "The Hindu",
-   "title": "Karnataka: Mekedatu project will create another Hassan in terms of human-elephant conflict, warns wildlife scientist Sanjay Gubbi",
-   "url": "https://www.thehindu.com/news/national/karnataka/karnataka-mekedatu-project-will-create-another-hassan-in-terms-of-human-elephant-conflict-warns-wildlife-scientist-sanjay-gubbi/article71837945.ece",
-   "paper": "GS-III",
-   "topic": "Environment",
-   "exam": "Both"
-  },
-  {
-   "id": "71f518390861da1f",
-   "time": "2026-12-20T15:32:19+00:00",
-   "source": "The Hindu",
-   "title": "Rock walk at Golconda Fort highlights Hyderabad’s geological heritage",
-   "url": "https://www.thehindu.com/news/cities/Hyderabad/rock-walk-at-golconda-fort-highlights-hyderabads-geological-heritage/article71838646.ece",
-   "paper": "GS-I",
-   "topic": "Art & Culture",
-   "exam": "Both"
-  },
-  {
-   "id": "dfe6424fb44c6df5",
-   "time": "2026-12-20T15:31:28+00:00",
-   "source": "The Hindu",
-   "title": "Telangana govt. institutions shine at 112th SKOCH Summit",
-   "url": "https://www.thehindu.com/news/national/telangana/telangana-govt-institutions-shine-at-112th-skoch-summit/article71838186.ece",
-   "paper": "GS-II",
-   "topic": "International Relations",
-   "exam": "Both"
-  },
-  {
-   "id": "ba1d93614bc457da",
-   "time": "2026-12-20T15:21:32+00:00",
-   "source": "The Hindu",
-   "title": "Madras High Court helps nine-year-old girl reunite with adoptive parents",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/madras-high-court-helps-nine-year-old-girl-reunite-with-adoptive-parents/article71837938.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "d0b0228a02f088cf",
-   "time": "2026-12-20T15:20:19+00:00",
-   "source": "The Hindu",
-   "title": "Several Punjab farmers detained, lathicharged ahead of march, allege opposition leaders",
-   "url": "https://www.thehindu.com/news/national/punjab/several-punjab-farmers-detained-lathicharged-ahead-of-march-allege-opposition-leaders/article71838497.ece",
-   "paper": "GS-III",
-   "topic": "Agriculture",
-   "exam": "Both"
-  },
-  {
-   "id": "547df8b3fe8df83b",
-   "time": "2026-12-20T15:07:14+00:00",
-   "source": "The Hindu",
-   "title": "Devotees throng temples across Hyderabad on Vaikunta Ekadasi",
-   "url": "https://www.thehindu.com/news/cities/Hyderabad/devotees-throng-temples-across-hyderabad-on-vaikunta-ekadasi/article71838553.ece",
-   "paper": "GS-I",
-   "topic": "Art & Culture",
    "exam": "Both"
   },
   {
@@ -171,45 +181,15 @@
    "exam": "Both"
   },
   {
-   "id": "86c209514a401dfd",
-   "time": "2026-12-16T22:38:35+00:00",
+   "id": "0c56eac88a2f2b93",
+   "time": "2026-12-17T07:34:00+00:00",
    "source": "Indian Express",
-   "title": "Modi Global South’s clearest voice at G20, says Misri; Kant flags missing consensus",
-   "url": "https://indianexpress.com/article/india/modi-global-souths-clearest-voice-at-g20-says-misri-kant-flags-missing-consensus-11009181/",
+   "title": "India-EU FTA: Five takeaways from India’s three trade agreements in one week",
+   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28d3c4d84448f98bcc7ec9324984ec&url=https%3a%2f%2findianexpress.com%2farticle%2fexplained%2fexplained-economics%2findia-trade-deals-us-eu-canada-trade-policy-shift-11008932%2f&c=10018568882147893372&mkt=en-us",
    "paper": "GS-II",
    "topic": "International Relations",
-   "exam": "Both"
-  },
-  {
-   "id": "d623a81c53fe4ffc",
-   "time": "2026-12-16T21:49:39.978332+00:00",
-   "source": "DD News",
-   "title": "मियामी में G20 शिखर सम्मेलन में भाग लेने के बाद ब्रेसल्स पहुंचे प्रधानमंत्री मोदी, बोले- भारत-ईयू संबंधों को मिलेगी गति",
-   "url": "https://ddnews.gov.in/speaking-in-miami-following-the-g20-summit-in-brussels-prime-minister-modi-called-for-accelerating-the-india-eu-launch/",
-   "paper": "GS-II",
-   "topic": "International Relations",
-   "exam": "Both"
-  },
-  {
-   "id": "cb6e683431302f18",
-   "time": "2026-12-16T21:49:39.978332+00:00",
-   "source": "DD News",
-   "title": "भारत-अमेरिका व्यापार समझौते से MSME और उद्योगों को होगा फायदा, CTI ने पीएम मोदी को भेजा धन्यवाद पत्र",
-   "url": "https://ddnews.gov.in/india-us-trade-agreement-to-benefit-msmes-and-industries-cti-sends-a-letter-of-thanks-to-pm-modi/",
-   "paper": "GS-III",
-   "topic": "Economy",
-   "exam": "Both"
-  },
-  {
-   "id": "929f440ce3543174",
-   "time": "2026-12-16T19:40:00+00:00",
-   "source": "Indian Express",
-   "title": "Meta brings personal AI agent Muse to India: Here’s what makes it different",
-   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2777312f6b4543889671e22ad02c1d&url=https%3a%2f%2findianexpress.com%2farticle%2ftechnology%2fartificial-intelligence%2fmeta-launches-muse-ai-agent-in-india-11007555%2f&c=428798927841916619&mkt=en-us",
-   "paper": "GS-III",
-   "topic": "Science & Tech",
    "exam": "Both"
   }
  ],
- "updated": "2026-12-20T17:50:06.980416+00:00"
+ "updated": "2026-12-21T07:21:36.116762+00:00"
 }
