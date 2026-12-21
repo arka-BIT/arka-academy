@@ -1,6 +1,166 @@
 {
  "items": [
   {
+   "id": "97b9b41358bcef56",
+   "time": "2026-12-21T21:43:01.625500+00:00",
+   "source": "PIB",
+   "title": "चेन्नई में “स्वस्थ जीवन के लिए सिद्ध चिकित्सा” (Siddha for One Health) थीम के साथ 10वाँ सिद्ध दिवस मनाया गया",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352600",
+   "paper": "GS-II",
+   "topic": "Health",
+   "exam": "Both"
+  },
+  {
+   "id": "2d9ac9585773b86f",
+   "time": "2026-12-21T21:43:01.625500+00:00",
+   "source": "DD News",
+   "title": "AI की मदद से साइबर हमलों का खतरा बढ़ा, सत्या नडेला ने दी चेतावनी",
+   "url": "https://ddnews.gov.in/ai-has-increased-the-threat-of-cyberattacks-warns-satya-nadella/",
+   "paper": "GS-III",
+   "topic": "Science & Tech",
+   "exam": "Both"
+  },
+  {
+   "id": "73f78e859bf1d47c",
+   "time": "2026-12-21T21:43:01.625500+00:00",
+   "source": "DD News",
+   "title": "OpenAI के AI एजेंट्स ने खुद बनाए लक्ष्य, कविता लिखी और रचाया वर्चुअल विवाह",
+   "url": "https://ddnews.gov.in/openais-ai-agents-set-their-own-goals-wrote-poetry-and-staged-a-virtual-wedding/",
+   "paper": "GS-III",
+   "topic": "Science & Tech",
+   "exam": "Both"
+  },
+  {
+   "id": "a2f9a9b9c2bc4cd9",
+   "time": "2026-12-21T21:43:01.625500+00:00",
+   "source": "DD News",
+   "title": "वित्त मंत्री सीतारमण ने लोकसभा में पेश किए तीन GST संशोधन विधेयक, कारोबार और कर अनुपालन होगा आसान",
+   "url": "https://ddnews.gov.in/finance-minister-sitharaman-introduced-three-gst-amendment-bills-in-lok-sabha-business-and-tax-compliance-will-become-easier/",
+   "paper": "GS-III",
+   "topic": "Economy",
+   "exam": "Both"
+  },
+  {
+   "id": "186b9513386d151f",
+   "time": "2026-12-21T18:41:19+00:00",
+   "source": "The Hindu",
+   "title": "Madras High Court launches e-services through Arattai mobile app",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/madras-high-court-launches-e-services-through-arattai-mobile-app/article71842526.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "6f0127d35d7e66f6",
+   "time": "2026-12-21T18:31:03+00:00",
+   "source": "The Hindu",
+   "title": "A case for shifting agriculture to the Concurrent List",
+   "url": "https://www.thehindu.com/opinion/op-ed/a-case-forshifting-agricultureto-the-concurrent-list/article71842589.ece",
+   "paper": "GS-III",
+   "topic": "Agriculture",
+   "exam": "Both"
+  },
+  {
+   "id": "281b1f0f6d6aca62",
+   "time": "2026-12-21T17:31:47+00:00",
+   "source": "The Hindu",
+   "title": "T.N. Ministerial team conducts crop damage assessment in Cuddalore, to submit report to CM",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-ministerial-team-conducts-crop-damage-assessment-in-cuddalore-to-submit-report-to-cm/article71840228.ece",
+   "paper": "GS-III",
+   "topic": "Agriculture",
+   "exam": "Both"
+  },
+  {
+   "id": "a65fa360d9f348ed",
+   "time": "2026-12-21T17:19:05+00:00",
+   "source": "The Hindu",
+   "title": "Encroachers must not be provided with alternative accommodation unless they hand over public property voluntarily: Madras High Court",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/encroachers-must-not-be-provided-with-alternative-accommodation-unless-they-hand-over-public-property-voluntarily-madras-high-court/article71842141.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "ccd2257c1054cf0c",
+   "time": "2026-12-21T17:14:56+00:00",
+   "source": "The Hindu",
+   "title": "Nine Visakhapatnam Cooperative Bank directors resign in line with 10-year tenure cap",
+   "url": "https://www.thehindu.com/news/cities/Visakhapatnam/nine-visakhapatnam-cooperative-bank-directors-resign-in-line-with-10-year-tenure-cap/article71840448.ece",
+   "paper": "GS-III",
+   "topic": "Economy",
+   "exam": "Both"
+  },
+  {
+   "id": "92f19a848d53ff33",
+   "time": "2026-12-21T17:11:18+00:00",
+   "source": "The Hindu",
+   "title": "Bombay High Court restrains AI platforms from using Shreya Ghoshal’s voice",
+   "url": "https://www.thehindu.com/news/national/bombay-high-court-restrains-ai-platforms-from-using-shreya-ghoshals-voice/article71841885.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "91473b3eb8a552f7",
+   "time": "2026-12-21T17:10:22+00:00",
+   "source": "The Hindu",
+   "title": "SC Corporation opens online window for 34 welfare schemes",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/sc-corporation-opens-online-window-for-34-welfare-schemes/article71842375.ece",
+   "paper": "GS-II",
+   "topic": "Schemes",
+   "exam": "Both"
+  },
+  {
+   "id": "fbf863809610f2f6",
+   "time": "2026-12-21T16:52:25+00:00",
+   "source": "The Hindu",
+   "title": "President appoints J. Mishra, Nataraj as Supreme Court judges",
+   "url": "https://www.thehindu.com/news/national/president-appoints-j-mishra-nataraj-as-supreme-court-judges/article71841296.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "6a25e793bbb1deb7",
+   "time": "2026-12-21T16:47:15+00:00",
+   "source": "The Hindu",
+   "title": "Mental health screening in focus at Mega PTM 5.0 in Visakhapatnam schools",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/mental-health-screening-in-focus-at-mega-ptm-50-in-visakhapatnam-schools/article71842302.ece",
+   "paper": "GS-II",
+   "topic": "Health",
+   "exam": "Both"
+  },
+  {
+   "id": "16ab0aed25cd76c8",
+   "time": "2026-12-21T16:42:21+00:00",
+   "source": "The Hindu",
+   "title": "Recent trade deals protect farmer interests and provide new opportunities, says Piyush Goyal",
+   "url": "https://www.thehindu.com/news/national/recent-trade-deals-protect-farmer-interests-and-provide-new-opportunities-says-piyush-goyal/article71841380.ece",
+   "paper": "GS-III",
+   "topic": "Agriculture",
+   "exam": "Both"
+  },
+  {
+   "id": "31f58e5e188dba48",
+   "time": "2026-12-21T16:35:18+00:00",
+   "source": "The Hindu",
+   "title": "Government seeks Lok Sabha nod to spend additional ₹1.1 lakh crore, mostly on subsidies",
+   "url": "https://www.thehindu.com/business/government-seeks-lok-sabha-nod-to-spend-additional-11-lakh-crore-mostly-on-subsidies/article71841146.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "c89e425ad83bfd45",
+   "time": "2026-12-21T16:11:40+00:00",
+   "source": "The Hindu",
+   "title": "Four projects approved under ₹37,500-crore coal gasification scheme",
+   "url": "https://www.thehindu.com/business/Economy/four-projects-approved-under-37500-crore-coal-gasification-scheme/article71842420.ece",
+   "paper": "GS-II",
+   "topic": "Schemes",
+   "exam": "Both"
+  },
+  {
    "id": "c4a4f0112dd4d169",
    "time": "2026-12-21T07:21:36.116762+00:00",
    "source": "DD News",
@@ -8,126 +168,6 @@
    "url": "https://ddnews.gov.in/parliament-session-uproar-by-the-opposition-on-the-first-day-lok-sabha-proceedings-adjourned-until-2-pm/",
    "paper": "GS-II",
    "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "f22f244cdd8f7b62",
-   "time": "2026-12-21T07:15:58+00:00",
-   "source": "The Hindu",
-   "title": "Ensure Ayushman cards for all needy people, U.P. CM tells officials",
-   "url": "https://www.thehindu.com/news/national/uttar-pradesh/ensure-ayushman-cards-for-all-needy-people-up-cm-tells-officials/article71840246.ece",
-   "paper": "GS-II",
-   "topic": "Health",
-   "exam": "Both"
-  },
-  {
-   "id": "e7e6a03d6de6fe8e",
-   "time": "2026-12-21T07:15:16+00:00",
-   "source": "The Hindu",
-   "title": "Parliament Winter Session LIVE: Opposition protests in both Houses for discussion on rights of Scheduled Tribes communities; both Houses adjourn briefly",
-   "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-narendra-modi-rahul-gandhi-bjp-congress-live-updates/article71839971.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "e143fae19950040b",
-   "time": "2026-12-21T06:40:40+00:00",
-   "source": "The Hindu",
-   "title": "‘Short’ Winter Session of Parliament: Modi Government wants to finish off democracy, says Kharge",
-   "url": "https://www.thehindu.com/news/national/short-winter-session-of-parliament-modi-government-wants-to-finish-off-democracy-says-kharge/article71840259.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "40ddffc00d33e2ec",
-   "time": "2026-12-21T04:09:38+00:00",
-   "source": "The Hindu",
-   "title": "Yogi Adityanath invokes Charan Singh, Vajpayee on farmer welfare, highlights Govt schemes",
-   "url": "https://www.thehindu.com/news/national/uttar-pradesh/yogi-adityanath-invokes-charan-singh-vajpayee-on-farmer-welfare-highlights-govt-schemes/article71840038.ece",
-   "paper": "GS-III",
-   "topic": "Agriculture",
-   "exam": "Both"
-  },
-  {
-   "id": "276215ce55891070",
-   "time": "2026-12-21T03:50:28+00:00",
-   "source": "The Hindu",
-   "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-   "url": "https://www.thehindu.com/sci-tech/technology/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals/article71839979.ece",
-   "paper": "GS-III",
-   "topic": "Science & Tech",
-   "exam": "Both"
-  },
-  {
-   "id": "212fe4959891f8db",
-   "time": "2026-12-21T03:39:41+00:00",
-   "source": "The Hindu",
-   "title": "Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defence",
-   "url": "https://www.thehindu.com/sci-tech/technology/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defence/article71839980.ece",
-   "paper": "GS-III",
-   "topic": "Science & Tech",
-   "exam": "Both"
-  },
-  {
-   "id": "e28ea47aa2b769f6",
-   "time": "2026-12-21T03:20:48+00:00",
-   "source": "The Hindu",
-   "title": "Australia’s Home Affairs hit by cyber attack on online services",
-   "url": "https://www.thehindu.com/sci-tech/technology/australias-home-affairs-hit-by-cyber-attack-on-online-services/article71839989.ece",
-   "paper": "GS-III",
-   "topic": "Internal Security",
-   "exam": "Both"
-  },
-  {
-   "id": "c5d6a0509b0329d4",
-   "time": "2026-12-20T18:46:46+00:00",
-   "source": "The Hindu",
-   "title": "Bank of Maharashtra cyber fraud: ₹9 crore traced-frozen, ₹2.5 crore back into original accounts",
-   "url": "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-cyber-fraud-9-crore-traced-frozen-25-crore-back-into-original-accounts/article71839166.ece",
-   "paper": "GS-III",
-   "topic": "Economy",
-   "exam": "Both"
-  },
-  {
-   "id": "84338c6adefc29b9",
-   "time": "2026-12-20T18:44:05+00:00",
-   "source": "The Hindu",
-   "title": "Agriculture success in India but challenges remain",
-   "url": "https://www.thehindu.com/opinion/op-ed/agriculture-success-in-india-but-challenges-remain/article71838757.ece",
-   "paper": "GS-III",
-   "topic": "Agriculture",
-   "exam": "Both"
-  },
-  {
-   "id": "f7ac2fe21f659069",
-   "time": "2026-12-20T18:13:39+00:00",
-   "source": "The Hindu",
-   "title": "Vaikuntha Ekadashi celebrated at Sri Parthasarathi Perumal Temple",
-   "url": "https://www.thehindu.com/news/cities/chennai/vaikuntha-ekadashi-celebrated-at-sri-parthasarathi-perumal-temple/article71838722.ece",
-   "paper": "GS-I",
-   "topic": "Art & Culture",
-   "exam": "Both"
-  },
-  {
-   "id": "5d00d789cdbf7257",
-   "time": "2026-12-20T17:23:58+00:00",
-   "source": "The Hindu",
-   "title": "Social status may influence immune system's response to infectious diseases: study",
-   "url": "https://www.thehindu.com/sci-tech/health/social-status-may-influence-immune-systems-response-to-infectious-diseases-study/article71839072.ece",
-   "paper": "GS-II",
-   "topic": "Health",
-   "exam": "Both"
-  },
-  {
-   "id": "0d4f23a30664cb00",
-   "time": "2026-12-20T17:05:31+00:00",
-   "source": "The Hindu",
-   "title": "U.S. Senate passes chip export restrictions in wake of Nvidia scandal",
-   "url": "https://www.thehindu.com/news/international/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal/article71839013.ece",
-   "paper": "GS-III",
-   "topic": "Economy",
    "exam": "Both"
   },
   {
@@ -159,37 +199,7 @@
    "paper": "GS-III",
    "topic": "Economy",
    "exam": "Both"
-  },
-  {
-   "id": "4bc83573147b165a",
-   "time": "2026-12-17T18:29:42.978436+00:00",
-   "source": "DD News",
-   "title": "G20 शिखर सम्मेलन में बच्चों की ऑनलाइन सुरक्षा पर जोर, स्पाउस प्रोग्राम में उठा अहम मुद्दा",
-   "url": "https://ddnews.gov.in/emphasis-on-childrens-online-safety-at-the-g20-summit-key-issue-raised-during-the-spouse-program/",
-   "paper": "GS-II",
-   "topic": "International Relations",
-   "exam": "Both"
-  },
-  {
-   "id": "29aee47e6fadeec4",
-   "time": "2026-12-17T07:34:00+00:00",
-   "source": "Indian Express",
-   "title": "India-EU FTA: Five takeaways from India’s three trade agreements in one week",
-   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2777312f6b4543889671e22ad02c1d&url=https%3a%2f%2findianexpress.com%2farticle%2fexplained%2fexplained-economics%2findia-trade-deals-us-eu-canada-trade-policy-shift-11008932%2f&c=10018568882147893372&mkt=en-us",
-   "paper": "GS-II",
-   "topic": "International Relations",
-   "exam": "Both"
-  },
-  {
-   "id": "0c56eac88a2f2b93",
-   "time": "2026-12-17T07:34:00+00:00",
-   "source": "Indian Express",
-   "title": "India-EU FTA: Five takeaways from India’s three trade agreements in one week",
-   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28d3c4d84448f98bcc7ec9324984ec&url=https%3a%2f%2findianexpress.com%2farticle%2fexplained%2fexplained-economics%2findia-trade-deals-us-eu-canada-trade-policy-shift-11008932%2f&c=10018568882147893372&mkt=en-us",
-   "paper": "GS-II",
-   "topic": "International Relations",
-   "exam": "Both"
   }
  ],
- "updated": "2026-12-21T07:21:36.116762+00:00"
+ "updated": "2026-12-21T21:43:01.625500+00:00"
 }
