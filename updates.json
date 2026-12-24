@@ -1,123 +1,143 @@
 {
  "items": [
   {
-   "id": "3f8a0c1ccc9f94a5",
-   "time": "2026-12-24T07:24:20+00:00",
-   "source": "The Hindu",
-   "title": "Winter Session of Parliament Day 4 LIVE updates: Banking Reforms Bill referred to Standing Committee of Finance",
-   "url": "https://www.thehindu.com/news/national/winter-session-of-parliament-day-4-live-updates-december-24-2026/article71851324.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "0fa2048698f32add",
-   "time": "2026-12-24T07:13:57+00:00",
-   "source": "The Hindu",
-   "title": "Pressure mounts to complete Jhanjavati irrigation project in Andhra Pradesh after 50 years",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/pressure-mounts-to-complete-jhanjavati-irrigation-project-in-andhra-pradesh-after-50-years/article71851260.ece",
-   "paper": "GS-III",
-   "topic": "Agriculture",
-   "exam": "Both"
-  },
-  {
-   "id": "755d576d32b10249",
-   "time": "2026-12-24T07:07:20+00:00",
-   "source": "The Hindu",
-   "title": "Stalin writes to Centre to revoke wildlife clearance for Mekedatu project",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/stalin-writes-to-centre-to-revoke-wildlife-clearance-for-mekedatu-project/article71851901.ece",
-   "paper": "GS-III",
-   "topic": "Environment",
-   "exam": "Both"
-  },
-  {
-   "id": "110a5afc7d23feaf",
-   "time": "2026-12-24T06:54:27+00:00",
-   "source": "The Hindu",
-   "title": "Bangladesh suspends Indian cargo trains over border security fears",
-   "url": "https://www.thehindu.com/news/international/bangladesh-suspends-indian-cargo-trains-over-border-security-fears/article71851604.ece",
-   "paper": "GS-III",
-   "topic": "Internal Security",
-   "exam": "Both"
-  },
-  {
-   "id": "7cf77747e2398ad3",
-   "time": "2026-12-24T06:33:54+00:00",
-   "source": "The Hindu",
-   "title": "Rajya Sabha MP Mansoor Ali Khan flags rising pendency before National Commission for Minorities",
-   "url": "https://www.thehindu.com/news/cities/bangalore/rajya-sabha-mp-mansoor-ali-khan-flags-rising-pendency-before-national-commission-for-minorities/article71849239.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "add3d21fdf840874",
-   "time": "2026-12-24T05:47:37+00:00",
-   "source": "The Hindu",
-   "title": "NC moves HC against Lieutenant Governor’s nomination of five MLAs, calls it ‘colourable exercise of power’",
-   "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/nc-moves-hc-against-lieutenant-governors-nomination-of-five-mlas-calls-it-colourable-exercise-of-power/article71851650.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "859bbf4ca74f0ce7",
-   "time": "2026-12-24T05:43:34+00:00",
-   "source": "The Hindu",
-   "title": "Andhra Pradesh ranks second in India in implementing NQAS at government hospitals",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-ranks-second-in-india-in-implementing-nqas-at-government-hospitals/article71849567.ece",
-   "paper": "GS-II",
-   "topic": "Health",
-   "exam": "Both"
-  },
-  {
-   "id": "fd1bad667301611d",
-   "time": "2026-12-24T05:39:25+00:00",
-   "source": "The Hindu",
-   "title": "Bombay High Court permits BMC to process 185 lakh tonnes of waste at Deonar",
-   "url": "https://www.thehindu.com/news/national/maharashtra/bombay-high-court-permits-bmc-to-process-185-lakh-tonnes-of-waste-at-deonar/article71849650.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "1493e72f23135447",
-   "time": "2026-12-24T05:34:04+00:00",
-   "source": "The Hindu",
-   "title": "ICICI Bank faces ₹17.16 crore tax demand from West Bengal revenue department",
-   "url": "https://www.thehindu.com/business/icici-bank-faces-1716crore-tax-demand-from-west-bengal-revenue-department/article71849673.ece",
+   "id": "0522606fc5ae891f",
+   "time": "2026-12-24T19:34:17.604042+00:00",
+   "source": "DD News",
+   "title": "GST व्यवस्था में बड़े बदलाव की तैयारी, लोकसभा ने तीन संशोधन विधेयकों को दी मंजूरी",
+   "url": "https://ddnews.gov.in/preparations-underway-for-major-changes-to-the-gst-regime-lok-sabha-approves-three-amendment-bills/",
    "paper": "GS-III",
    "topic": "Economy",
    "exam": "Both"
   },
   {
-   "id": "b94dd328568c44ea",
-   "time": "2026-12-24T05:24:39+00:00",
+   "id": "c90240014aeb1a70",
+   "time": "2026-12-24T19:34:17.604042+00:00",
+   "source": "DD News",
+   "title": "AI के नियमन पर सरकार का रुख स्पष्ट, नए कानून पर तत्काल विचार नहीं: केंद्र सरकार",
+   "url": "https://ddnews.gov.in/governments-stance-on-ai-regulation-is-clear-no-immediate-consideration-for-new-legislation-central-government/",
+   "paper": "GS-III",
+   "topic": "Science & Tech",
+   "exam": "Both"
+  },
+  {
+   "id": "579a779bf7ee091c",
+   "time": "2026-12-24T19:08:21+00:00",
    "source": "The Hindu",
-   "title": "Hijab row cases from Karnataka and Prayagraj in the Supreme Court | Explained",
-   "url": "https://www.thehindu.com/news/national/hijab-row-cases-from-karnataka-and-prayagraj-in-the-supreme-court-explained/article71851531.ece",
+   "title": "Karnataka: Portion of 500-year-old heritage structure collapses at Hampi’s Virupaksha temple",
+   "url": "https://www.thehindu.com/news/national/karnataka/karnataka-portion-of-500-year-old-heritage-structure-collapses-at-hampis-virupaksha-temple/article71853083.ece",
+   "paper": "GS-I",
+   "topic": "Art & Culture",
+   "exam": "Both"
+  },
+  {
+   "id": "4ecf16d7505f16d6",
+   "time": "2026-12-24T19:08:11+00:00",
+   "source": "The Hindu",
+   "title": "A tiger’s escape offers lessons in preparedness",
+   "url": "https://www.thehindu.com/opinion/op-ed/a-tigers-escape-offers-lessons-in-preparedness/article71853689.ece",
+   "paper": "GS-III",
+   "topic": "Environment",
+   "exam": "Both"
+  },
+  {
+   "id": "efa15271d4e146c6",
+   "time": "2026-12-24T17:56:16+00:00",
+   "source": "The Hindu",
+   "title": "Haryana Cong. MPs introduce Bill seeking legal guarantee for MSP",
+   "url": "https://www.thehindu.com/news/national/haryana/haryana-cong-mps-introduce-bill-seeking-legal-guarantee-for-msp/article71854327.ece",
    "paper": "GS-II",
    "topic": "Polity",
    "exam": "Both"
   },
   {
-   "id": "be1e79aef4b5067a",
-   "time": "2026-12-24T05:05:19+00:00",
+   "id": "52d2574304e2413f",
+   "time": "2026-12-24T17:55:19+00:00",
    "source": "The Hindu",
-   "title": "T.N. to implement comprehensive newborn screening programme for 7 rare genetic diseases",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-to-implement-comprehensive-newborn-screening-programme-for-seven-rare-genetic-diseases/article71845452.ece",
-   "paper": "GS-II",
-   "topic": "Health",
+   "title": "IT Ministry puts out AI regulation consultation paper",
+   "url": "https://www.thehindu.com/news/national/it-ministry-puts-out-ai-regulation-consultation-paper/article71853903.ece",
+   "paper": "GS-III",
+   "topic": "Science & Tech",
    "exam": "Both"
   },
   {
-   "id": "afdddb3121522328",
-   "time": "2026-12-24T04:54:59+00:00",
+   "id": "0febca993555830e",
+   "time": "2026-12-24T17:45:37+00:00",
    "source": "The Hindu",
-   "title": "Nepal flood death toll crosses 4,500 as hundreds missing declared dead",
-   "url": "https://www.thehindu.com/news/international/nepal-flood-death-toll-crosses-4500-as-hundreds-missing-declared-dead/article71851516.ece",
+   "title": "Book on Sri Thyagarajaswami Temple in Tiruvarur released",
+   "url": "https://www.thehindu.com/news/cities/chennai/book-on-sri-thyagarajaswami-temple-in-tiruvarur-released/article71853797.ece",
+   "paper": "GS-I",
+   "topic": "Art & Culture",
+   "exam": "Both"
+  },
+  {
+   "id": "e16dcb9a80dcf3c0",
+   "time": "2026-12-24T17:20:40+00:00",
+   "source": "The Hindu",
+   "title": "Madras High Court orders forensic audit of seven T.N. temples",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/madras-high-court-orders-forensic-audit-of-seven-tn-temples/article71854279.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "aaebc33574838be1",
+   "time": "2026-12-24T17:14:24+00:00",
+   "source": "The Hindu",
+   "title": "Bill to raise FDI limit in PSU banks sent to Standing Committee",
+   "url": "https://www.thehindu.com/news/national/fm-introduces-banking-reforms-bill-to-hike-fdi-in-psu-banks-in-lok-sabha-referred-to-standing-committee/article71852061.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "05acc8336b1a6a3d",
+   "time": "2026-12-24T17:13:08+00:00",
+   "source": "The Hindu",
+   "title": "I am here despite the Collegium system: Delhi High Court Justice Kathpalia",
+   "url": "https://www.thehindu.com/news/cities/Delhi/i-am-here-despite-the-collegium-system-delhi-high-court-justice-kathpalia/article71853397.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "8cb22df9c2bf3c37",
+   "time": "2026-12-24T17:09:16+00:00",
+   "source": "The Hindu",
+   "title": "Govt. aid to sportspersons through P4 scheme yielding positive results, says NTR Collector",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/govt-aid-to-sportspersons-through-p4-scheme-yielding-positive-results-says-ntr-collector/article71853490.ece",
+   "paper": "GS-II",
+   "topic": "Schemes",
+   "exam": "Both"
+  },
+  {
+   "id": "8f479c46e553de48",
+   "time": "2026-12-24T17:01:32+00:00",
+   "source": "The Hindu",
+   "title": "Lok Sabha passes GST law amendments to scrap arrest powers of tax officers, raise prosecution threshold",
+   "url": "https://www.thehindu.com/business/Economy/lok-sabha-passes-gst-law-amendments-to-scrap-arrest-powers-of-tax-officers-raise-prosecution-threshold/article71852529.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "e15d1147a7eed868",
+   "time": "2026-12-24T16:50:51+00:00",
+   "source": "The Hindu",
+   "title": "Food inflation broadens as price pressures spread across states: RBI",
+   "url": "https://www.thehindu.com/business/Economy/food-inflation-broadens-as-price-pressures-spread-across-states-rbi/article71854070.ece",
    "paper": "GS-III",
-   "topic": "Disaster Management",
+   "topic": "Economy",
+   "exam": "Both"
+  },
+  {
+   "id": "22fb42ba18f5fac7",
+   "time": "2026-12-24T16:43:41+00:00",
+   "source": "The Hindu",
+   "title": "One Time Settlement scheme voluntary, quarry leases won’t be cancelled for non-participation: Karnataka Mines Division",
+   "url": "https://www.thehindu.com/news/cities/bangalore/one-time-settlement-scheme-voluntary-quarry-leases-wont-be-cancelled-for-non-participation-karnataka-mines-division/article71853511.ece",
+   "paper": "GS-II",
+   "topic": "Schemes",
    "exam": "Both"
   },
   {
@@ -179,57 +199,7 @@
    "paper": "GS-III",
    "topic": "Agriculture",
    "exam": "Both"
-  },
-  {
-   "id": "6fe1502f3cec6c2f",
-   "time": "2026-12-20T14:24:00+00:00",
-   "source": "Indian Express",
-   "title": "Killing of border intruder: India, Pak summon each other’s diplomats",
-   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a28ff4d364508903c5b984631ae08&url=https%3a%2f%2findianexpress.com%2farticle%2findia%2fpakistan-summons-indian-deputy-high-commissioner-day-after-bsf-rejects-border-killing-claims-11013608%2f&c=265501958034035129&mkt=en-us",
-   "paper": "GS-III",
-   "topic": "Internal Security",
-   "exam": "Both"
-  },
-  {
-   "id": "7a5628cfa71b7504",
-   "time": "2026-12-20T14:24:00+00:00",
-   "source": "Indian Express",
-   "title": "Killing of border intruder: India, Pak summon each other’s diplomats",
-   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ad64388a94745aa04e50c11cf4715&url=https%3a%2f%2findianexpress.com%2farticle%2findia%2fpakistan-summons-indian-deputy-high-commissioner-day-after-bsf-rejects-border-killing-claims-11013608%2f&c=265501958034035129&mkt=en-us",
-   "paper": "GS-III",
-   "topic": "Internal Security",
-   "exam": "Both"
-  },
-  {
-   "id": "b2397032605036e2",
-   "time": "2026-12-20T14:24:00+00:00",
-   "source": "Indian Express",
-   "title": "Killing of border intruder: India, Pak summon each other’s diplomats",
-   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b76cc223b4f3f98c3991973af2747&url=https%3a%2f%2findianexpress.com%2farticle%2findia%2fpakistan-summons-indian-deputy-high-commissioner-day-after-bsf-rejects-border-killing-claims-11013608%2f&c=265501958034035129&mkt=en-us",
-   "paper": "GS-III",
-   "topic": "Internal Security",
-   "exam": "Both"
-  },
-  {
-   "id": "0e2a9855ee968eda",
-   "time": "2026-12-20T14:24:00+00:00",
-   "source": "Indian Express",
-   "title": "Killing of border intruder: India, Pak summon each other’s diplomats",
-   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c2362706245b58b9e5d6fd249e717&url=https%3a%2f%2findianexpress.com%2farticle%2findia%2fpakistan-summons-indian-deputy-high-commissioner-day-after-bsf-rejects-border-killing-claims-11013608%2f&c=265501958034035129&mkt=en-us",
-   "paper": "GS-III",
-   "topic": "Internal Security",
-   "exam": "Both"
-  },
-  {
-   "id": "93cd60bbcb7cdafc",
-   "time": "2026-12-20T14:24:00+00:00",
-   "source": "Indian Express",
-   "title": "Killing of border intruder: India, Pak summon each other’s diplomats",
-   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2cca34f4834c37bdece53b06ae24c8&url=https%3a%2f%2findianexpress.com%2farticle%2findia%2fpakistan-summons-indian-deputy-high-commissioner-day-after-bsf-rejects-border-killing-claims-11013608%2f&c=265501958034035129&mkt=en-us",
-   "paper": "GS-III",
-   "topic": "Internal Security",
-   "exam": "Both"
   }
  ],
- "updated": "2026-12-24T07:29:52.908596+00:00"
+ "updated": "2026-12-24T19:34:17.604042+00:00"
 }
