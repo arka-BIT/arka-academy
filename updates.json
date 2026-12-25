@@ -1,6 +1,156 @@
 {
  "items": [
   {
+   "id": "a8fc9cf96a8f811d",
+   "time": "2026-12-25T07:32:46+00:00",
+   "source": "The Hindu",
+   "title": "Sena MP introduces private bill to repeal Places of Worship Act",
+   "url": "https://www.thehindu.com/news/national/sena-mp-introduces-private-bill-to-repeal-places-of-worship-act/article71855819.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "23c8f1e155dc0c20",
+   "time": "2026-12-25T07:28:45+00:00",
+   "source": "The Hindu",
+   "title": "Irula families in Agaram Then to get own homes under Vetri Veedu Scheme",
+   "url": "https://www.thehindu.com/news/cities/chennai/irula-families-in-agaram-then-to-get-own-homes-under-vetri-veedu-scheme/article71854257.ece",
+   "paper": "GS-II",
+   "topic": "Schemes",
+   "exam": "Both"
+  },
+  {
+   "id": "4bacece7fe91590d",
+   "time": "2026-12-25T07:16:18+00:00",
+   "source": "The Hindu",
+   "title": "Why did a Madras High Court judge warn of President’s rule in Tamil Nadu? | Explained",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/why-did-a-madras-high-court-judge-warn-of-presidents-rule-in-tamil-nadu-explained/article71855615.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "1a9d14bc2308b9cf",
+   "time": "2026-12-25T06:46:15+00:00",
+   "source": "The Hindu",
+   "title": "Banking cyberattacks mount as BoI, CSB Bank report security breaches",
+   "url": "https://www.thehindu.com/business/banking-cyberattacks-mount-as-boi-csb-bank-report-security-breaches/article71853812.ece",
+   "paper": "GS-III",
+   "topic": "Economy",
+   "exam": "Both"
+  },
+  {
+   "id": "853758524cffdbb8",
+   "time": "2026-12-25T06:30:31+00:00",
+   "source": "The Hindu",
+   "title": "Bombay High Court asks lawyers to refrain from seeking pass-overs",
+   "url": "https://www.thehindu.com/news/national/maharashtra/bombay-high-court-asks-lawyers-to-refrain-from-seeking-pass-overs/article71853614.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "25c70e16563a685a",
+   "time": "2026-12-25T06:25:31+00:00",
+   "source": "The Hindu",
+   "title": "Sashastra Seema Bal played major role in ending Maoism, tackling terrorism in Kashmir: Shah",
+   "url": "https://www.thehindu.com/news/national/madhya-pradesh/63rd-raising-day-ceremony-amit-shah-sashastra-seema-bal/article71855752.ece",
+   "paper": "GS-III",
+   "topic": "Internal Security",
+   "exam": "Both"
+  },
+  {
+   "id": "a7babb5b4df96f21",
+   "time": "2026-12-25T06:05:52+00:00",
+   "source": "The Hindu",
+   "title": "Rajya Sabha member seeks rehabilitation and protection to pastoralists",
+   "url": "https://www.thehindu.com/news/national/karnataka/rajya-sabha-member-seeks-rehabilitation-and-protection-to-pastoralists/article71853218.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "28f46d6887aa2e2d",
+   "time": "2026-12-25T05:31:37+00:00",
+   "source": "The Hindu",
+   "title": "High Court orders demarcation of Arunachal NIT land within a month",
+   "url": "https://www.thehindu.com/news/national/arunachal-pradesh/high-court-orders-demarcation-of-arunachal-nit-land-within-a-month/article71853204.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "fd211c43b25ab892",
+   "time": "2026-12-25T05:29:55+00:00",
+   "source": "The Hindu",
+   "title": "Tiger mauls 82-year-old coffee grower to death in Kodagu in Karnataka",
+   "url": "https://www.thehindu.com/news/national/karnataka/tiger-mauls-82-year-old-coffee-grower-to-death-in-kodagu-in-karnataka/article71852585.ece",
+   "paper": "GS-III",
+   "topic": "Environment",
+   "exam": "Both"
+  },
+  {
+   "id": "1df3b0e397845f23",
+   "time": "2026-12-25T05:20:11+00:00",
+   "source": "The Hindu",
+   "title": "OpenAI's Altman warns AI reached turning point, urges stronger federal oversight",
+   "url": "https://www.thehindu.com/news/international/openais-altman-warns-ai-reached-turning-point-urges-stronger-federal-oversight/article71855650.ece",
+   "paper": "GS-III",
+   "topic": "Science & Tech",
+   "exam": "Both"
+  },
+  {
+   "id": "6e96f45ad445664f",
+   "time": "2026-12-25T05:16:37+00:00",
+   "source": "The Hindu",
+   "title": "GST law amendment to validate bunched SCNs will remove ambiguity due to conflicting rulings: FM",
+   "url": "https://www.thehindu.com/news/national/gst-law-amendment-to-validate-bunched-scns-will-remove-ambiguity-due-to-conflicting-rulings-fm/article71852465.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "424213d60093a018",
+   "time": "2026-12-25T04:53:52+00:00",
+   "source": "The Hindu",
+   "title": "From electoral integrity to children’s internet access: Supreme Court’s defining judgments in 2026",
+   "url": "https://www.thehindu.com/news/national/from-electoral-integrity-to-childrens-internet-access-supreme-courts-defining-judgments-in-2026/article71847849.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "b66c082187e3e77a",
+   "time": "2026-12-25T02:48:37+00:00",
+   "source": "Indian Express",
+   "title": "Christmas 2026: Are banks open or closed today, December 25? Check details",
+   "url": "https://indianexpress.com/article/india/bank-holiday-today-are-banks-nse-bse-open-or-closed-december-25-christmas-2026-11020417/",
+   "paper": "GS-III",
+   "topic": "Economy",
+   "exam": "Both"
+  },
+  {
+   "id": "d412805467846440",
+   "time": "2026-12-24T21:27:44+00:00",
+   "source": "Indian Express",
+   "title": "India has signed 34 migration and mobility pacts with 30 countries: Jaishankar in Rajya Sabha",
+   "url": "https://indianexpress.com/article/india/india-has-signed-34-migration-and-mobility-pacts-with-30-countries-jaishankar-in-rajya-sabha-11020231/",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "3b4f1641d0807f24",
+   "time": "2026-12-24T19:54:59+00:00",
+   "source": "Indian Express",
+   "title": "Lok Sabha passes 3 GST amendment Bills; officers’ arrest powers curbed, prosecution limit raised to Rs 5 cr",
+   "url": "https://indianexpress.com/article/india/lok-sabha-passes-3-gst-amendment-bills-officers-arrest-powers-curbed-11020234/",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
    "id": "0522606fc5ae891f",
    "time": "2026-12-24T19:34:17.604042+00:00",
    "source": "DD News",
@@ -21,123 +171,93 @@
    "exam": "Both"
   },
   {
-   "id": "579a779bf7ee091c",
-   "time": "2026-12-24T19:08:21+00:00",
-   "source": "The Hindu",
-   "title": "Karnataka: Portion of 500-year-old heritage structure collapses at Hampi’s Virupaksha temple",
-   "url": "https://www.thehindu.com/news/national/karnataka/karnataka-portion-of-500-year-old-heritage-structure-collapses-at-hampis-virupaksha-temple/article71853083.ece",
-   "paper": "GS-I",
-   "topic": "Art & Culture",
-   "exam": "Both"
-  },
-  {
-   "id": "4ecf16d7505f16d6",
-   "time": "2026-12-24T19:08:11+00:00",
-   "source": "The Hindu",
-   "title": "A tiger’s escape offers lessons in preparedness",
-   "url": "https://www.thehindu.com/opinion/op-ed/a-tigers-escape-offers-lessons-in-preparedness/article71853689.ece",
-   "paper": "GS-III",
-   "topic": "Environment",
-   "exam": "Both"
-  },
-  {
-   "id": "efa15271d4e146c6",
-   "time": "2026-12-24T17:56:16+00:00",
-   "source": "The Hindu",
-   "title": "Haryana Cong. MPs introduce Bill seeking legal guarantee for MSP",
-   "url": "https://www.thehindu.com/news/national/haryana/haryana-cong-mps-introduce-bill-seeking-legal-guarantee-for-msp/article71854327.ece",
+   "id": "e34349620c28965e",
+   "time": "2026-12-24T18:49:29+00:00",
+   "source": "Indian Express",
+   "title": "Rajya Sabha takes up private Bill for 45-day paid elderly care leave",
+   "url": "https://indianexpress.com/article/india/rajya-sabha-takes-up-private-bill-for-45-day-paid-elderly-care-leave-11020211/",
    "paper": "GS-II",
    "topic": "Polity",
    "exam": "Both"
   },
   {
-   "id": "52d2574304e2413f",
-   "time": "2026-12-24T17:55:19+00:00",
-   "source": "The Hindu",
-   "title": "IT Ministry puts out AI regulation consultation paper",
-   "url": "https://www.thehindu.com/news/national/it-ministry-puts-out-ai-regulation-consultation-paper/article71853903.ece",
+   "id": "76899984e0053f82",
+   "time": "2026-12-24T14:32:03+00:00",
+   "source": "Indian Express",
+   "title": "Who gets to nominate J&K MLAs? NC challenges LG’s move in high court",
+   "url": "https://indianexpress.com/article/india/jk-nc-challenges-lg-manoj-sinha-assembly-nominations-high-court-omar-abdullah-11020031/",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "6170a21753df85e9",
+   "time": "2026-12-24T13:11:40+00:00",
+   "source": "Indian Express",
+   "title": "‘Fertiliser jihad’ is back in Assam CM Himanta’s lexicon: Post deleted, he mentions ‘certain section of farmers’",
+   "url": "https://indianexpress.com/article/india/himanta-biswa-sarma-fertiliser-jihad-post-removed-x-urges-organic-cultivation-11019931/",
+   "paper": "GS-III",
+   "topic": "Agriculture",
+   "exam": "Both"
+  },
+  {
+   "id": "1c0f6ff4e2659458",
+   "time": "2026-12-24T07:45:19+00:00",
+   "source": "Indian Express",
+   "title": "Gaganyaan delay: India’s first uncrewed space mission pushed to 2027",
+   "url": "https://indianexpress.com/article/india/isro-gaganyaan-first-uncrewed-g1-mission-delayed-2027-jitendra-singh-11019342/",
    "paper": "GS-III",
    "topic": "Science & Tech",
    "exam": "Both"
   },
   {
-   "id": "0febca993555830e",
-   "time": "2026-12-24T17:45:37+00:00",
-   "source": "The Hindu",
-   "title": "Book on Sri Thyagarajaswami Temple in Tiruvarur released",
-   "url": "https://www.thehindu.com/news/cities/chennai/book-on-sri-thyagarajaswami-temple-in-tiruvarur-released/article71853797.ece",
-   "paper": "GS-I",
-   "topic": "Art & Culture",
-   "exam": "Both"
-  },
-  {
-   "id": "e16dcb9a80dcf3c0",
-   "time": "2026-12-24T17:20:40+00:00",
-   "source": "The Hindu",
-   "title": "Madras High Court orders forensic audit of seven T.N. temples",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/madras-high-court-orders-forensic-audit-of-seven-tn-temples/article71854279.ece",
+   "id": "d5b66922fc05af3e",
+   "time": "2026-12-24T03:26:44+00:00",
+   "source": "Indian Express",
+   "title": "Parliament Winter Session highlights: How can you ‘drink and govern’? Raghav Chadha attacks Punjab CM",
+   "url": "https://indianexpress.com/article/india/parliament-winter-session-live-updates-nirmala-sitharaman-banking-reforms-bill-gst-bills-lok-sabha-rajya-sabha-11018925/",
    "paper": "GS-II",
    "topic": "Polity",
    "exam": "Both"
   },
   {
-   "id": "aaebc33574838be1",
-   "time": "2026-12-24T17:14:24+00:00",
-   "source": "The Hindu",
-   "title": "Bill to raise FDI limit in PSU banks sent to Standing Committee",
-   "url": "https://www.thehindu.com/news/national/fm-introduces-banking-reforms-bill-to-hike-fdi-in-psu-banks-in-lok-sabha-referred-to-standing-committee/article71852061.ece",
+   "id": "15eab36f9195022d",
+   "time": "2026-12-24T01:20:05+00:00",
+   "source": "Indian Express",
+   "title": "Have Muslim students vanished from J&K’s higher education? Parliament data sparks fears",
+   "url": "https://indianexpress.com/article/india/this-is-a-structural-collapse-alarm-over-33-5-fall-in-muslim-students-enrolment-in-jk-11018746/",
    "paper": "GS-II",
    "topic": "Polity",
    "exam": "Both"
   },
   {
-   "id": "05acc8336b1a6a3d",
-   "time": "2026-12-24T17:13:08+00:00",
-   "source": "The Hindu",
-   "title": "I am here despite the Collegium system: Delhi High Court Justice Kathpalia",
-   "url": "https://www.thehindu.com/news/cities/Delhi/i-am-here-despite-the-collegium-system-delhi-high-court-justice-kathpalia/article71853397.ece",
+   "id": "234d3450f0c7f166",
+   "time": "2026-12-23T22:38:32+00:00",
+   "source": "Indian Express",
+   "title": "Anti-doping Bill with jail term for aiding violations gets RS approval",
+   "url": "https://indianexpress.com/article/india/anti-doping-bill-with-jail-term-for-aiding-violations-gets-rs-approval-11018817/",
    "paper": "GS-II",
    "topic": "Polity",
    "exam": "Both"
   },
   {
-   "id": "8cb22df9c2bf3c37",
-   "time": "2026-12-24T17:09:16+00:00",
-   "source": "The Hindu",
-   "title": "Govt. aid to sportspersons through P4 scheme yielding positive results, says NTR Collector",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/govt-aid-to-sportspersons-through-p4-scheme-yielding-positive-results-says-ntr-collector/article71853490.ece",
-   "paper": "GS-II",
-   "topic": "Schemes",
-   "exam": "Both"
-  },
-  {
-   "id": "8f479c46e553de48",
-   "time": "2026-12-24T17:01:32+00:00",
-   "source": "The Hindu",
-   "title": "Lok Sabha passes GST law amendments to scrap arrest powers of tax officers, raise prosecution threshold",
-   "url": "https://www.thehindu.com/business/Economy/lok-sabha-passes-gst-law-amendments-to-scrap-arrest-powers-of-tax-officers-raise-prosecution-threshold/article71852529.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "e15d1147a7eed868",
-   "time": "2026-12-24T16:50:51+00:00",
-   "source": "The Hindu",
-   "title": "Food inflation broadens as price pressures spread across states: RBI",
-   "url": "https://www.thehindu.com/business/Economy/food-inflation-broadens-as-price-pressures-spread-across-states-rbi/article71854070.ece",
+   "id": "1348e11484f4edc1",
+   "time": "2026-12-23T22:37:24+00:00",
+   "source": "Indian Express",
+   "title": "Upper House MPs raise CLAT exam paper ‘irregularities’, cyberattacks",
+   "url": "https://indianexpress.com/article/india/upper-house-mps-raise-clat-exam-paper-irregularities-cyberattacks-11018816/",
    "paper": "GS-III",
-   "topic": "Economy",
+   "topic": "Internal Security",
    "exam": "Both"
   },
   {
-   "id": "22fb42ba18f5fac7",
-   "time": "2026-12-24T16:43:41+00:00",
-   "source": "The Hindu",
-   "title": "One Time Settlement scheme voluntary, quarry leases won’t be cancelled for non-participation: Karnataka Mines Division",
-   "url": "https://www.thehindu.com/news/cities/bangalore/one-time-settlement-scheme-voluntary-quarry-leases-wont-be-cancelled-for-non-participation-karnataka-mines-division/article71853511.ece",
-   "paper": "GS-II",
-   "topic": "Schemes",
+   "id": "398f942b66d090e8",
+   "time": "2026-12-23T22:35:19+00:00",
+   "source": "Indian Express",
+   "title": "Fertiliser, natural gas price surge behind need for more funds: FM Nirmala Sitharaman",
+   "url": "https://indianexpress.com/article/india/fertiliser-natural-gas-price-surge-behind-need-for-more-funds-fm-nirmala-sitharaman-11018815/",
+   "paper": "GS-III",
+   "topic": "Agriculture",
    "exam": "Both"
   },
   {
@@ -179,27 +299,7 @@
    "paper": "GS-III",
    "topic": "Economy",
    "exam": "Both"
-  },
-  {
-   "id": "c4a4f0112dd4d169",
-   "time": "2026-12-21T07:21:36.116762+00:00",
-   "source": "DD News",
-   "title": "Parliament Session: सत्र के पहले दिन विपक्ष का हंगामा, लोकसभा की कार्यवाही दोपहर 2 बजे तक के लिए स्थगित",
-   "url": "https://ddnews.gov.in/parliament-session-uproar-by-the-opposition-on-the-first-day-lok-sabha-proceedings-adjourned-until-2-pm/",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "329e1e4629d01c4d",
-   "time": "2026-12-21T06:19:00+00:00",
-   "source": "Indian Express",
-   "title": "India news Updates, 21 December 2026: NCW forms panel to probe alleged illegal fertility racket in Telangana",
-   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2cca34f4834c37bdece53b06ae24c8&url=https%3a%2f%2findianexpress.com%2farticle%2findia%2ftoday-india-breaking-news-updates-21-december-2026-punjab-cop-double-murder-pm-modi-bank-of-maharashtra-cyberattack-jaipur-hotel-death-tamil-nadu-telangana-11014468%2f&c=6242366383777915800&mkt=en-us",
-   "paper": "GS-III",
-   "topic": "Agriculture",
-   "exam": "Both"
   }
  ],
- "updated": "2026-12-24T19:34:17.604042+00:00"
+ "updated": "2026-12-25T07:44:45.369427+00:00"
 }
