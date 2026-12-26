@@ -1,6 +1,66 @@
 {
  "items": [
   {
+   "id": "903c06febdb3fce3",
+   "time": "2026-12-26T07:22:40.483646+00:00",
+   "source": "DD News",
+   "title": "DRDO ने हाई एंड्योरेंस ऑटोनॉमस अंडरवाटर व्हीकल के गहरे समुद्र में सफल परीक्षण किए",
+   "url": "https://ddnews.gov.in/drdo-has-successfully-conducted-deep-sea-trials-of-a-high-endurance-autonomous-underwater-vehicle/",
+   "paper": "GS-III",
+   "topic": "Science & Tech",
+   "exam": "Both"
+  },
+  {
+   "id": "3048468b388d17bc",
+   "time": "2026-12-26T06:51:44+00:00",
+   "source": "The Hindu",
+   "title": "Cuddalore Collector reviews crop damage assessment",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/cuddalore-collector-reviews-crop-damage-assessment/article71858434.ece",
+   "paper": "GS-III",
+   "topic": "Agriculture",
+   "exam": "Both"
+  },
+  {
+   "id": "f3f7a230cc46bc6a",
+   "time": "2026-12-26T06:47:22+00:00",
+   "source": "The Hindu",
+   "title": "Sharnbasva University faculty felicitates Chancellor for NBA accreditation",
+   "url": "https://www.thehindu.com/news/national/karnataka/sharnbasva-university-faculty-felicitates-chancellor-for-nba-accreditation/article71856416.ece",
+   "paper": "GS-II",
+   "topic": "Education",
+   "exam": "Both"
+  },
+  {
+   "id": "a368803f0b59ae84",
+   "time": "2026-12-26T05:39:40+00:00",
+   "source": "The Hindu",
+   "title": "Bombay High Court permits woman to end 23-week pregnancy",
+   "url": "https://www.thehindu.com/news/national/maharashtra/bombay-high-court-permits-woman-to-end-23-week-pregnancy/article71856943.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "dd40ccb5043fd57e",
+   "time": "2026-12-26T02:01:31+00:00",
+   "source": "The Hindu",
+   "title": "DRDO successfully completes deep-dive trials of indigenous autonomous underwater vehicle in Arabian Sea",
+   "url": "https://www.thehindu.com/news/national/drdo-successfully-completes-deep-dive-trials-of-indigenous-autonomous-underwater-vehicle-in-arabian-sea/article71856358.ece",
+   "paper": "GS-III",
+   "topic": "Science & Tech",
+   "exam": "Both"
+  },
+  {
+   "id": "f700f43fe4fb8883",
+   "time": "2026-12-25T20:23:39+00:00",
+   "source": "The Hindu",
+   "title": "DR Congo’s capital Kinshasa floods leave at least 115 dead",
+   "url": "https://www.thehindu.com/news/international/dr-congos-capital-kinshasa-floods-leave-at-least-115-dead/article71857440.ece",
+   "paper": "GS-III",
+   "topic": "Disaster Management",
+   "exam": "Both"
+  },
+  {
    "id": "a73096158aed0984",
    "time": "2026-12-25T18:57:03+00:00",
    "source": "The Hindu",
@@ -68,56 +128,6 @@
    "url": "https://www.thehindu.com/news/national/telangana/ai-morphed-images-of-female-mbbs-students-found-on-classmates-devices/article71857204.ece",
    "paper": "GS-III",
    "topic": "Science & Tech",
-   "exam": "Both"
-  },
-  {
-   "id": "d4c0c4f661c19944",
-   "time": "2026-12-25T16:23:32+00:00",
-   "source": "The Hindu",
-   "title": "Karnataka drafts ‘Ruthu Taare’ policy to put midlife women’s health on public radar",
-   "url": "https://www.thehindu.com/news/national/karnataka/karnataka-drafts-ruthu-taare-policy-to-put-midlife-womens-health-on-public-radar/article71856505.ece",
-   "paper": "GS-II",
-   "topic": "Health",
-   "exam": "Both"
-  },
-  {
-   "id": "8ba7c3a3a0fcc5e3",
-   "time": "2026-12-25T15:44:00+00:00",
-   "source": "The Hindu",
-   "title": "Andhra Pradesh will become a platform for future space projects, says Chief Minister Chandrababu Naidu",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-will-become-a-platform-for-future-space-projects-says-chief-minister-chandrababu-naidu/article71856807.ece",
-   "paper": "GS-III",
-   "topic": "Science & Tech",
-   "exam": "Both"
-  },
-  {
-   "id": "ad6adf5c4f4e87af",
-   "time": "2026-12-25T15:32:38+00:00",
-   "source": "The Hindu",
-   "title": "Forest officials detect movement of 22 wild elephants in Khanapur",
-   "url": "https://www.thehindu.com/news/national/karnataka/forest-officials-detect-movement-of-22-wild-elephants-in-khanapur/article71856838.ece",
-   "paper": "GS-III",
-   "topic": "Environment",
-   "exam": "Both"
-  },
-  {
-   "id": "008a21bbcbc3c743",
-   "time": "2026-12-25T15:27:20+00:00",
-   "source": "The Hindu",
-   "title": "Irked by reckless disposal, residents dump waste back on hospital premises",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/irked-by-reckless-disposal-residents-dump-waste-back-on-hospital-premises/article71856899.ece",
-   "paper": "GS-II",
-   "topic": "Health",
-   "exam": "Both"
-  },
-  {
-   "id": "8597c6dcf1a8eb15",
-   "time": "2026-12-25T15:16:59+00:00",
-   "source": "The Hindu",
-   "title": "Anganwadi workers’ demands will be examined in next Budget, says Karnataka Chief Minister D.K. Shivakumar",
-   "url": "https://www.thehindu.com/news/national/karnataka/anganwadi-workers-demands-will-be-examined-in-next-budget-says-karnataka-chief-minister-dk-shivakumar/article71856860.ece",
-   "paper": "GS-III",
-   "topic": "Economy",
    "exam": "Both"
   },
   {
@@ -259,47 +269,7 @@
    "paper": "GS-III",
    "topic": "Internal Security",
    "exam": "Both"
-  },
-  {
-   "id": "97b9b41358bcef56",
-   "time": "2026-12-21T21:43:01.625500+00:00",
-   "source": "PIB",
-   "title": "चेन्नई में “स्वस्थ जीवन के लिए सिद्ध चिकित्सा” (Siddha for One Health) थीम के साथ 10वाँ सिद्ध दिवस मनाया गया",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352600",
-   "paper": "GS-II",
-   "topic": "Health",
-   "exam": "Both"
-  },
-  {
-   "id": "2d9ac9585773b86f",
-   "time": "2026-12-21T21:43:01.625500+00:00",
-   "source": "DD News",
-   "title": "AI की मदद से साइबर हमलों का खतरा बढ़ा, सत्या नडेला ने दी चेतावनी",
-   "url": "https://ddnews.gov.in/ai-has-increased-the-threat-of-cyberattacks-warns-satya-nadella/",
-   "paper": "GS-III",
-   "topic": "Science & Tech",
-   "exam": "Both"
-  },
-  {
-   "id": "73f78e859bf1d47c",
-   "time": "2026-12-21T21:43:01.625500+00:00",
-   "source": "DD News",
-   "title": "OpenAI के AI एजेंट्स ने खुद बनाए लक्ष्य, कविता लिखी और रचाया वर्चुअल विवाह",
-   "url": "https://ddnews.gov.in/openais-ai-agents-set-their-own-goals-wrote-poetry-and-staged-a-virtual-wedding/",
-   "paper": "GS-III",
-   "topic": "Science & Tech",
-   "exam": "Both"
-  },
-  {
-   "id": "a2f9a9b9c2bc4cd9",
-   "time": "2026-12-21T21:43:01.625500+00:00",
-   "source": "DD News",
-   "title": "वित्त मंत्री सीतारमण ने लोकसभा में पेश किए तीन GST संशोधन विधेयक, कारोबार और कर अनुपालन होगा आसान",
-   "url": "https://ddnews.gov.in/finance-minister-sitharaman-introduced-three-gst-amendment-bills-in-lok-sabha-business-and-tax-compliance-will-become-easier/",
-   "paper": "GS-III",
-   "topic": "Economy",
-   "exam": "Both"
   }
  ],
- "updated": "2026-12-25T19:21:58.662266+00:00"
+ "updated": "2026-12-26T07:22:40.483646+00:00"
 }
