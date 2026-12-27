@@ -1,6 +1,86 @@
 {
  "items": [
   {
+   "id": "fcc0e89ddcfdab52",
+   "time": "2026-12-27T06:13:19+00:00",
+   "source": "The Hindu",
+   "title": "Parliamentary Panel warns about DGMS staff shortage two weeks after Chinakuri mine blast",
+   "url": "https://www.thehindu.com/news/national/west-bengal/parliamentary-panel-warns-about-dgms-staff-shortage-two-weeks-after-chinakuri-mine-blast/article71861388.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "eb291d358da4f5e9",
+   "time": "2026-12-27T05:53:59+00:00",
+   "source": "The Hindu",
+   "title": "Delhi High Court and the ordinary citizen: Rulings that shaped everyday lives in 2026",
+   "url": "https://www.thehindu.com/news/cities/Delhi/the-high-court-and-the-ordinary-citizen-rulings-that-shaped-everyday-lives-in-2026/article71859014.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "0369b388d0f9f149",
+   "time": "2026-12-27T05:14:42+00:00",
+   "source": "The Hindu",
+   "title": "Pondicherry University to launch five online degrees in January 2027",
+   "url": "https://www.thehindu.com/education/pondicherry-university-to-launch-five-online-degrees-in-january-2027/article71861315.ece",
+   "paper": "GS-II",
+   "topic": "Education",
+   "exam": "Both"
+  },
+  {
+   "id": "7aa0f5d6f26d4983",
+   "time": "2026-12-26T21:42:31+00:00",
+   "source": "The Hindu",
+   "title": "‘Sanjeevani’ to provide health cover to 5.3 crore people, says Minister Satya Kumar Yadav",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/sanjeevani-to-provide-health-cover-to-53-crore-people-says-minister-satya-kumar-yadav/article71859231.ece",
+   "paper": "GS-II",
+   "topic": "Health",
+   "exam": "Both"
+  },
+  {
+   "id": "374ffc817f126f62",
+   "time": "2026-12-26T21:07:15+00:00",
+   "source": "The Hindu",
+   "title": "25 years of Vijayawada edition: A journey through the city’s history and heritage",
+   "url": "https://www.thehindu.com/news/cities/Vijayawada/25-years-of-vijayawada-edition-a-journey-through-the-citys-history-and-heritage/article71857426.ece",
+   "paper": "GS-I",
+   "topic": "Art & Culture",
+   "exam": "Both"
+  },
+  {
+   "id": "c129772984d22036",
+   "time": "2026-12-26T18:54:13+00:00",
+   "source": "The Hindu",
+   "title": "Amritsar court allows jailed MP Amritpal to attend Parliament from December 28-30",
+   "url": "https://www.thehindu.com/news/national/amritsar-court-allows-jailed-mp-amritpal-to-attend-parliament-from-december-28-30/article71860192.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "90c003b0510e2570",
+   "time": "2026-12-26T18:43:38+00:00",
+   "source": "The Hindu",
+   "title": "Karnataka united on all irrigation projects, including Mekedatu: Bommai",
+   "url": "https://www.thehindu.com/news/national/karnataka/karnataka-united-on-all-irrigation-projects-including-mekedatu-bommai/article71859815.ece",
+   "paper": "GS-III",
+   "topic": "Agriculture",
+   "exam": "Both"
+  },
+  {
+   "id": "fa5e18bc90f63842",
+   "time": "2026-12-26T18:10:29+00:00",
+   "source": "The Hindu",
+   "title": "Naidu asks officials to remain alert as pilgrim footfalls rise at major temples",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-asks-officials-to-remain-alert-as-pilgrim-footfalls-rise-at-major-temples/article71859983.ece",
+   "paper": "GS-I",
+   "topic": "Art & Culture",
+   "exam": "Both"
+  },
+  {
    "id": "6493dc7ab281c803",
    "time": "2026-12-26T17:27:13+00:00",
    "source": "The Hindu",
@@ -41,86 +121,6 @@
    "exam": "Both"
   },
   {
-   "id": "a3be9d2b70d55217",
-   "time": "2026-12-26T16:11:16+00:00",
-   "source": "The Hindu",
-   "title": "Sacred texts go missing from Kumarakottam Murugan temple walls",
-   "url": "https://www.thehindu.com/news/cities/chennai/sacred-texts-go-missing-from-kumarakottam-murugan-temple-walls/article71859804.ece",
-   "paper": "GS-I",
-   "topic": "Art & Culture",
-   "exam": "Both"
-  },
-  {
-   "id": "cd02e7fc08046201",
-   "time": "2026-12-26T15:41:38+00:00",
-   "source": "The Hindu",
-   "title": "Weavers seek clarity on govt. decision on saree procurement for Annan Seer scheme",
-   "url": "https://www.thehindu.com/news/cities/Coimbatore/weavers-seek-clarity-on-govt-decision-on-saree-procurement-for-annan-seer-scheme/article71859467.ece",
-   "paper": "GS-II",
-   "topic": "Schemes",
-   "exam": "Both"
-  },
-  {
-   "id": "8609e70912eb7fb4",
-   "time": "2026-12-26T15:34:03+00:00",
-   "source": "The Hindu",
-   "title": "Between temple bells and election drums",
-   "url": "https://www.thehindu.com/news/national/uttar-pradesh/between-temple-bells-and-election-drums/article71850176.ece",
-   "paper": "GS-I",
-   "topic": "Art & Culture",
-   "exam": "Both"
-  },
-  {
-   "id": "f06886810753fbdc",
-   "time": "2026-12-26T15:33:11+00:00",
-   "source": "The Hindu",
-   "title": "Case against temple functionaries at Puthiyappa in Kozhikode as 10 people injured during fireworks",
-   "url": "https://www.thehindu.com/news/national/kerala/case-against-temple-functionaries-at-puthiyappa-in-kozhikode-as-10-people-injured-during-fireworks/article71859643.ece",
-   "paper": "GS-I",
-   "topic": "Art & Culture",
-   "exam": "Both"
-  },
-  {
-   "id": "bea3c67546b2c81a",
-   "time": "2026-12-26T15:30:45+00:00",
-   "source": "The Hindu",
-   "title": "Hyderabad cybercrime cases fall 62%, but losses still cross ₹161 crore",
-   "url": "https://www.thehindu.com/news/national/telangana/hyderabad-cybercrime-cases-fall-62-but-losses-still-cross-161-crore/article71859574.ece",
-   "paper": "GS-III",
-   "topic": "Internal Security",
-   "exam": "Both"
-  },
-  {
-   "id": "2d0ac1fd9d06fcac",
-   "time": "2026-12-26T15:26:18+00:00",
-   "source": "The Hindu",
-   "title": "Call to harmonise economic progress with India’s cultural and spiritual heritage",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/kanchi-shankaracharya-praises-sri-city-md-for-local-job-creation/article71859542.ece",
-   "paper": "GS-I",
-   "topic": "Art & Culture",
-   "exam": "Both"
-  },
-  {
-   "id": "6e0e10de6f19af92",
-   "time": "2026-12-26T15:25:17+00:00",
-   "source": "The Hindu",
-   "title": "Foreign medical graduates in Keralam claim denial of stipend despite High Court order",
-   "url": "https://www.thehindu.com/news/national/kerala/foreign-medical-graduates-in-keralam-claim-denial-of-stipend-despite-high-court-order/article71859392.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "a88e28e5b1c8caac",
-   "time": "2026-12-26T07:56:55+00:00",
-   "source": "The Hindu",
-   "title": "Now agentic AI can perform complex lab research, and maybe cheaper too",
-   "url": "https://www.thehindu.com/education/now-agentic-ai-can-perform-complex-lab-research-and-maybe-cheaper-too/article71692756.ece",
-   "paper": "GS-III",
-   "topic": "Science & Tech",
-   "exam": "Both"
-  },
-  {
    "id": "903c06febdb3fce3",
    "time": "2026-12-26T07:22:40.483646+00:00",
    "source": "DD News",
@@ -146,6 +146,16 @@
    "source": "Indian Express",
    "title": "Opinion How do you prevent an AI takeover? India’s reservation policy has a model",
    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ec29abcf94460a04d65e58f9a4d45&url=https%3a%2f%2findianexpress.com%2farticle%2fopinion%2fcolumns%2fhow-do-you-prevent-an-ai-takeover-indias-reservation-policy-has-a-model-11020799%2f&c=4834647364928670026&mkt=en-us",
+   "paper": "GS-III",
+   "topic": "Science & Tech",
+   "exam": "Both"
+  },
+  {
+   "id": "a4888eecc64ef7f5",
+   "time": "2026-12-25T02:15:00+00:00",
+   "source": "Indian Express",
+   "title": "Opinion How do you prevent an AI takeover? India’s reservation policy has a model",
+   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30bd338314424ebf6c5360b3340bb6&url=https%3a%2f%2findianexpress.com%2farticle%2fopinion%2fcolumns%2fhow-do-you-prevent-an-ai-takeover-indias-reservation-policy-has-a-model-11020799%2f&c=4834647364928670026&mkt=en-us",
    "paper": "GS-III",
    "topic": "Science & Tech",
    "exam": "Both"
@@ -259,17 +269,7 @@
    "paper": "GS-II",
    "topic": "Polity",
    "exam": "Both"
-  },
-  {
-   "id": "1348e11484f4edc1",
-   "time": "2026-12-23T22:37:24+00:00",
-   "source": "Indian Express",
-   "title": "Upper House MPs raise CLAT exam paper ‘irregularities’, cyberattacks",
-   "url": "https://indianexpress.com/article/india/upper-house-mps-raise-clat-exam-paper-irregularities-cyberattacks-11018816/",
-   "paper": "GS-III",
-   "topic": "Internal Security",
-   "exam": "Both"
   }
  ],
- "updated": "2026-12-26T18:11:15.423552+00:00"
+ "updated": "2026-12-27T07:22:58.523805+00:00"
 }
