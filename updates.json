@@ -1,123 +1,133 @@
 {
  "items": [
   {
-   "id": "73db62b6b97b9628",
-   "time": "2026-12-28T07:24:35+00:00",
+   "id": "424cad6a41b000f7",
+   "time": "2026-12-28T23:25:26.177310+00:00",
+   "source": "DD News",
+   "title": "नव वर्ष से पहले साइबर हमलों से दहली दुनिया: FBI, CIA तक इन हमलों का शिकार, क्या हैं ARTEX, CyberStrike AI जैसे चीनी प्लेटफॉर्म, जिनसे भारत को भी है खतरा!",
+   "url": "https://ddnews.gov.in/the-world-is-reeling-from-cyberattacks-ahead-of-the-new-year-with-even-the-fbi-and-cia-falling-victim-what-are-chinese-platforms-like-artex-and-cyberstrike-ai-which-also-pose-a-threat-to-ind/",
+   "paper": "GS-III",
+   "topic": "Science & Tech",
+   "exam": "Both"
+  },
+  {
+   "id": "6d791a6bb0b05dd0",
+   "time": "2026-12-28T21:46:39+00:00",
    "source": "The Hindu",
-   "title": "Supreme Court in 2026: On finding finality in questions of urgency",
-   "url": "https://www.thehindu.com/news/national/supreme-court-in-2026-on-finding-finality-in-questions-of-urgency/article71864003.ece",
+   "title": "Lok Sabha debate on tribal issues turns into war of words between Treasury, Opposition benches",
+   "url": "https://www.thehindu.com/news/national/opposition-raises-tribal-rights-land-acquisition-and-reservation-issues-in-lok-sabha/article71864910.ece",
    "paper": "GS-II",
    "topic": "Polity",
    "exam": "Both"
   },
   {
-   "id": "6baaaa2825ad51ef",
-   "time": "2026-12-28T07:18:38+00:00",
+   "id": "c392fc7c586a4ff6",
+   "time": "2026-12-28T21:18:22+00:00",
    "source": "The Hindu",
-   "title": "Back-to-back earthquakes hit parts of Assam and Arunachal Pradesh",
-   "url": "https://www.thehindu.com/news/national/back-to-back-earthquakes-hit-parts-of-assam-and-arunachal-pradesh/article71864306.ece",
-   "paper": "GS-III",
-   "topic": "Disaster Management",
-   "exam": "Both"
-  },
-  {
-   "id": "37395eed47b96516",
-   "time": "2026-12-28T07:14:33+00:00",
-   "source": "The Hindu",
-   "title": "Parliamentary panel calls for shorter sentences for Tamil Nadu fishermen by Sri Lankan courts",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/parliamentary-panel-calls-for-shorter-sentences-for-tamil-nadu-fishermen-in-sri-lankan-courts/article71863795.ece",
+   "title": "Calcutta High Court directs DIG CID to probe into Rubel Sheikh’s encounter",
+   "url": "https://www.thehindu.com/news/national/west-bengal/calcutta-high-court-directs-dig-cid-to-probe-into-rubel-sheikhs-encounter/article71865734.ece",
    "paper": "GS-II",
    "topic": "Polity",
    "exam": "Both"
   },
   {
-   "id": "d587cb730fa8b079",
-   "time": "2026-12-28T07:09:24+00:00",
+   "id": "c065b4d5a5386625",
+   "time": "2026-12-28T20:38:09+00:00",
    "source": "The Hindu",
-   "title": "Saraswat Bank’s digital banking services likely to be restored by Monday evening",
-   "url": "https://www.thehindu.com/business/saraswat-banks-digital-banking-services-likely-to-be-restored-by-monday-evening/article71864217.ece",
-   "paper": "GS-III",
-   "topic": "Economy",
-   "exam": "Both"
-  },
-  {
-   "id": "1400767dbb361217",
-   "time": "2026-12-28T06:59:13+00:00",
-   "source": "The Hindu",
-   "title": "Vizianagaram to spend ₹200 crore on irrigation works under Jala Dhara-Jala Harathi",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/vizianagaram-to-spend-200-crore-on-irrigation-works-under-jala-dhara-jala-harathi/article71863803.ece",
-   "paper": "GS-III",
-   "topic": "Agriculture",
-   "exam": "Both"
-  },
-  {
-   "id": "695a6c4d388d9851",
-   "time": "2026-12-28T06:48:04+00:00",
-   "source": "The Hindu",
-   "title": "Hyderabad, Cyberabad book 271 drunk-driving cases; 47 caught between 6 a.m. and 6 p.m.",
-   "url": "https://www.thehindu.com/news/cities/Hyderabad/hyderabad-cyberabad-book-271-drunk-driving-cases-47-caught-between-6-am-and-6-pm/article71862489.ece",
-   "paper": "GS-III",
-   "topic": "Internal Security",
-   "exam": "Both"
-  },
-  {
-   "id": "e7921f917c297df2",
-   "time": "2026-12-28T06:42:51+00:00",
-   "source": "The Hindu",
-   "title": "Explained: The LBP irrigation system and how it is distributing water to farmers of three districts in T.N. in an El Niño year",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/explained-the-lbp-irrigation-system-and-how-it-is-distributing-water-to-farmers-of-three-districts-in-tn-in-an-el-nino-year/article71864073.ece",
-   "paper": "GS-III",
-   "topic": "Agriculture",
-   "exam": "Both"
-  },
-  {
-   "id": "dcdd72825f07669f",
-   "time": "2026-12-28T06:24:03+00:00",
-   "source": "The Hindu",
-   "title": "Donald Trump won’t sign China AI chip Bill but will let it become law",
-   "url": "https://www.thehindu.com/news/international/donald-trump-wont-sign-china-ai-chip-bill-but-will-let-it-become-law/article71863136.ece",
+   "title": "Illegal coal mining in Meghalaya will continue unless accountability fixed: High Court panel",
+   "url": "https://www.thehindu.com/news/national/meghalaya/illegal-coal-mining-in-meghalaya-will-continue-unless-accountability-fixed-high-court-panel/article71865850.ece",
    "paper": "GS-II",
    "topic": "Polity",
    "exam": "Both"
   },
   {
-   "id": "2a2f582f32c83ee2",
-   "time": "2026-12-28T06:01:36+00:00",
+   "id": "b9e8b85603195b53",
+   "time": "2026-12-28T20:16:24+00:00",
    "source": "The Hindu",
-   "title": "A mixed bag for Keralam’s coastal people, but Mission Samudra unites them in unease",
-   "url": "https://www.thehindu.com/news/national/kerala/a-mixed-bag-for-keralams-coastal-people-but-mission-samudra-unites-them-in-unease/article71861708.ece",
+   "title": "Forest dept. steps up vigil after leopard sighting report at Panunda in Kannur",
+   "url": "https://www.thehindu.com/news/national/kerala/forest-dept-steps-up-vigil-after-leopard-sighting-report-at-panunda-in-kannur/article71865920.ece",
+   "paper": "GS-III",
+   "topic": "Environment",
+   "exam": "Both"
+  },
+  {
+   "id": "29e48a791afdc604",
+   "time": "2026-12-28T19:20:33+00:00",
+   "source": "The Hindu",
+   "title": "Beware of roaming tiger, Arunachal town warned",
+   "url": "https://www.thehindu.com/news/national/arunachal-pradesh/beware-of-roaming-tiger-arunachal-town-warned/article71865064.ece",
+   "paper": "GS-III",
+   "topic": "Environment",
+   "exam": "Both"
+  },
+  {
+   "id": "f1fcde7b6fe630f0",
+   "time": "2026-12-28T19:16:42+00:00",
+   "source": "The Hindu",
+   "title": "Eight Anganwadi students hospitalised after ‘consuming milk’ in Guntur district",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/eight-anganwadi-students-hospitalised-after-consuming-milk-in-guntur-district/article71865975.ece",
    "paper": "GS-II",
-   "topic": "Schemes",
+   "topic": "Health",
    "exam": "Both"
   },
   {
-   "id": "1b24a71924f1ed57",
-   "time": "2026-12-28T05:44:57+00:00",
+   "id": "071901ec34af8f98",
+   "time": "2026-12-28T19:02:34+00:00",
    "source": "The Hindu",
-   "title": "Axis Bank detects cybersecurity incident, shares slip 1%",
-   "url": "https://www.thehindu.com/business/Industry/axis-bank-says-it-detected-cybersecurity-incident-but-no-impact-on-operations/article71862963.ece",
+   "title": "Corbett gypsy operators refuse rides for Uttarakhand Governor’s visit, cite pending dues from past VIP visits",
+   "url": "https://www.thehindu.com/news/national/uttarakhand/corbett-gypsy-operators-refuse-rides-for-uttarakhand-governors-visit-cite-pending-dues-from-past-vip-visits/article71865199.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "3d21b6ece4ec378e",
+   "time": "2026-12-28T18:10:30+00:00",
+   "source": "The Hindu",
+   "title": "Adivasis are angry throughout the country, say JMM and Bharat Adivasi Party in Lok Sabha",
+   "url": "https://www.thehindu.com/news/national/adivasis-are-angry-throughout-the-country-say-jmm-and-bharat-adivasi-party-in-lok-sabha/article71866309.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "2ed0424b29e0531f",
+   "time": "2026-12-28T17:56:51+00:00",
+   "source": "The Hindu",
+   "title": "Amaravati Quantum Valley to host online meet on testbed for start-ups",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/amaravati-quantum-valley-to-host-online-meet-on-testbed-for-start-ups/article71866116.ece",
    "paper": "GS-III",
-   "topic": "Economy",
+   "topic": "Science & Tech",
    "exam": "Both"
   },
   {
-   "id": "5bf7d71f028e66fe",
-   "time": "2026-12-28T05:00:49+00:00",
+   "id": "5e67f7aa7935ab4e",
+   "time": "2026-12-28T17:50:09+00:00",
    "source": "The Hindu",
-   "title": "Sheikh Hasina arrives in Kolkata, heads for Petrapole border: Awami League leader",
-   "url": "https://www.thehindu.com/news/international/former-bangladesh-pm-sheikh-hasina-homecoming-updates/article71863834.ece",
-   "paper": "GS-III",
-   "topic": "Internal Security",
+   "title": "Lawyer appeals against Madras High Court order scrapping BC quota for Christian communities, converts",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/lawyer-appeals-against-madras-high-court-order-scrapping-bc-quota-for-christian-communities-converts/article71866018.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
    "exam": "Both"
   },
   {
-   "id": "b58dba3417b71b8e",
-   "time": "2026-12-28T04:43:32+00:00",
+   "id": "e4d9618ece405ee5",
+   "time": "2026-12-28T17:43:00+00:00",
    "source": "The Hindu",
-   "title": "Security beefed up in Puri for pilgrim rush at Jagannath Temple on New Year's day",
-   "url": "https://www.thehindu.com/news/national/odisha/security-beefed-up-in-puri-for-pilgrim-rush-at-jagannath-temple-on-new-years-day/article71863937.ece",
-   "paper": "GS-I",
-   "topic": "Art & Culture",
+   "title": "GST amendments will help small businesses, says Finance Minister",
+   "url": "https://www.thehindu.com/news/national/parliament-approves-3-gst-amendment-bills/article71865179.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "b554d6bc645546a9",
+   "time": "2026-12-28T17:35:06+00:00",
+   "source": "The Hindu",
+   "title": "Rajya Sabha clears Railways Amendment Bill",
+   "url": "https://www.thehindu.com/news/national/rajya-sabha-clears-railways-amendment-bill/article71866286.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
    "exam": "Both"
   },
   {
@@ -159,77 +169,7 @@
    "paper": "GS-III",
    "topic": "Science & Tech",
    "exam": "Both"
-  },
-  {
-   "id": "d412805467846440",
-   "time": "2026-12-24T21:27:44+00:00",
-   "source": "Indian Express",
-   "title": "India has signed 34 migration and mobility pacts with 30 countries: Jaishankar in Rajya Sabha",
-   "url": "https://indianexpress.com/article/india/india-has-signed-34-migration-and-mobility-pacts-with-30-countries-jaishankar-in-rajya-sabha-11020231/",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "3b4f1641d0807f24",
-   "time": "2026-12-24T19:54:59+00:00",
-   "source": "Indian Express",
-   "title": "Lok Sabha passes 3 GST amendment Bills; officers’ arrest powers curbed, prosecution limit raised to Rs 5 cr",
-   "url": "https://indianexpress.com/article/india/lok-sabha-passes-3-gst-amendment-bills-officers-arrest-powers-curbed-11020234/",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "0522606fc5ae891f",
-   "time": "2026-12-24T19:34:17.604042+00:00",
-   "source": "DD News",
-   "title": "GST व्यवस्था में बड़े बदलाव की तैयारी, लोकसभा ने तीन संशोधन विधेयकों को दी मंजूरी",
-   "url": "https://ddnews.gov.in/preparations-underway-for-major-changes-to-the-gst-regime-lok-sabha-approves-three-amendment-bills/",
-   "paper": "GS-III",
-   "topic": "Economy",
-   "exam": "Both"
-  },
-  {
-   "id": "c90240014aeb1a70",
-   "time": "2026-12-24T19:34:17.604042+00:00",
-   "source": "DD News",
-   "title": "AI के नियमन पर सरकार का रुख स्पष्ट, नए कानून पर तत्काल विचार नहीं: केंद्र सरकार",
-   "url": "https://ddnews.gov.in/governments-stance-on-ai-regulation-is-clear-no-immediate-consideration-for-new-legislation-central-government/",
-   "paper": "GS-III",
-   "topic": "Science & Tech",
-   "exam": "Both"
-  },
-  {
-   "id": "e34349620c28965e",
-   "time": "2026-12-24T18:49:29+00:00",
-   "source": "Indian Express",
-   "title": "Rajya Sabha takes up private Bill for 45-day paid elderly care leave",
-   "url": "https://indianexpress.com/article/india/rajya-sabha-takes-up-private-bill-for-45-day-paid-elderly-care-leave-11020211/",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "76899984e0053f82",
-   "time": "2026-12-24T14:32:03+00:00",
-   "source": "Indian Express",
-   "title": "Who gets to nominate J&K MLAs? NC challenges LG’s move in high court",
-   "url": "https://indianexpress.com/article/india/jk-nc-challenges-lg-manoj-sinha-assembly-nominations-high-court-omar-abdullah-11020031/",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "6170a21753df85e9",
-   "time": "2026-12-24T13:11:40+00:00",
-   "source": "Indian Express",
-   "title": "‘Fertiliser jihad’ is back in Assam CM Himanta’s lexicon: Post deleted, he mentions ‘certain section of farmers’",
-   "url": "https://indianexpress.com/article/india/himanta-biswa-sarma-fertiliser-jihad-post-removed-x-urges-organic-cultivation-11019931/",
-   "paper": "GS-III",
-   "topic": "Agriculture",
-   "exam": "Both"
   }
  ],
- "updated": "2026-12-28T08:18:57.235193+00:00"
+ "updated": "2026-12-28T23:25:26.177310+00:00"
 }
