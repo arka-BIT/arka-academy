@@ -1,6 +1,126 @@
 {
  "items": [
   {
+   "id": "2366cc82647fd345",
+   "time": "2026-12-29T07:35:56+00:00",
+   "source": "The Hindu",
+   "title": "Trade resumes at South Bengal’s border land ports day after Hasina’s failed bid to return to Bangladesh",
+   "url": "https://www.thehindu.com/news/national/trade-resumes-at-south-bengals-border-land-ports-day-after-hasinas-failed-bid-to-return-to-bangladesh/article71867721.ece",
+   "paper": "GS-III",
+   "topic": "Internal Security",
+   "exam": "Both"
+  },
+  {
+   "id": "021fb85d18e00cfb",
+   "time": "2026-12-29T07:23:54+00:00",
+   "source": "The Hindu",
+   "title": "Disaster preparedness measures led to sharp decline in deaths: Nityanand Rai",
+   "url": "https://www.thehindu.com/news/national/disaster-preparedness-measures-led-to-sharp-decline-in-deaths-nityanand-rai/article71867735.ece",
+   "paper": "GS-III",
+   "topic": "Disaster Management",
+   "exam": "Both"
+  },
+  {
+   "id": "259f19d2660e421f",
+   "time": "2026-12-29T07:04:26+00:00",
+   "source": "The Hindu",
+   "title": "Singur farmers given consent forms for land purchase; signing doesn't bind them to sell: Official",
+   "url": "https://www.thehindu.com/news/national/singur-farmers-given-consent-forms-for-land-purchase-signing-doesnt-bind-them-to-sell-official/article71867791.ece",
+   "paper": "GS-III",
+   "topic": "Agriculture",
+   "exam": "Both"
+  },
+  {
+   "id": "1a05e54ad6d1bfca",
+   "time": "2026-12-29T07:02:51+00:00",
+   "source": "The Hindu",
+   "title": "Cuba breaks off diplomatic ties with U.S.: Foreign Minister",
+   "url": "https://www.thehindu.com/news/international/cuba-breaks-off-diplomatic-ties-with-us-foreign-minister/article71867160.ece",
+   "paper": "GS-II",
+   "topic": "International Relations",
+   "exam": "Both"
+  },
+  {
+   "id": "566efdac390726c4",
+   "time": "2026-12-29T04:36:45+00:00",
+   "source": "The Hindu",
+   "title": "Chinese Foreign Minister hails ‘historic’ year in U.S. ties",
+   "url": "https://www.thehindu.com/news/international/chinese-foreign-minister-hails-historic-year-in-us-ties/article71867431.ece",
+   "paper": "GS-II",
+   "topic": "International Relations",
+   "exam": "Both"
+  },
+  {
+   "id": "6d2b28aaaf8e7eb4",
+   "time": "2026-12-29T04:16:08+00:00",
+   "source": "The Hindu",
+   "title": "Why are Indian and U.K. regulators taking on Meta over WhatsApp’s AI restrictions?",
+   "url": "https://www.thehindu.com/sci-tech/technology/why-are-indian-and-uk-regulators-taking-on-meta-over-whatsapps-ai-restrictions/article71867335.ece",
+   "paper": "GS-III",
+   "topic": "Science & Tech",
+   "exam": "Both"
+  },
+  {
+   "id": "ad48ca0fe499e7ec",
+   "time": "2026-12-29T04:10:43+00:00",
+   "source": "The Hindu",
+   "title": "Hospital declares newborn dead, tries to sell baby in Telangana’s Medak",
+   "url": "https://www.thehindu.com/news/national/telangana/hospital-declares-newborn-dead-tries-to-sell-baby-in-medak/article71865679.ece",
+   "paper": "GS-II",
+   "topic": "Health",
+   "exam": "Both"
+  },
+  {
+   "id": "7083c175a36e2957",
+   "time": "2026-12-29T04:07:01+00:00",
+   "source": "The Hindu",
+   "title": "TB wards to be set up in five government hospitals in Tamil Nadu",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/tb-wards-to-be-set-up-in-five-government-hospitals-in-tamil-nadu/article71865367.ece",
+   "paper": "GS-II",
+   "topic": "Health",
+   "exam": "Both"
+  },
+  {
+   "id": "abf8714a666a9c43",
+   "time": "2026-12-29T04:06:46+00:00",
+   "source": "The Hindu",
+   "title": "Health and education as job creators",
+   "url": "https://www.thehindu.com/business/Economy/health-and-education-as-job-creators/article71865097.ece",
+   "paper": "GS-II",
+   "topic": "Health",
+   "exam": "Both"
+  },
+  {
+   "id": "4a23733c613cf9b8",
+   "time": "2026-12-29T03:46:56+00:00",
+   "source": "The Hindu",
+   "title": "Karnataka Chief Minister rules out release of water for irrigation",
+   "url": "https://www.thehindu.com/news/national/karnataka/karnataka-chief-minister-rules-out-release-of-water-for-irrigation/article71864838.ece",
+   "paper": "GS-III",
+   "topic": "Agriculture",
+   "exam": "Both"
+  },
+  {
+   "id": "f92fbfe34ba9ccaf",
+   "time": "2026-12-29T03:14:49+00:00",
+   "source": "The Hindu",
+   "title": "In 2026, India’s space economy fell out of step with the space programme",
+   "url": "https://www.thehindu.com/sci-tech/science/in-2026-india-space-economy-out-of-step-space-programme/article71862390.ece",
+   "paper": "GS-III",
+   "topic": "Science & Tech",
+   "exam": "Both"
+  },
+  {
+   "id": "12ef60eedf98301f",
+   "time": "2026-12-29T00:41:04+00:00",
+   "source": "The Hindu",
+   "title": "FinMin asks public sector banks to step up cyber vigilance, review response plans",
+   "url": "https://www.thehindu.com/business/Economy/finmin-asks-public-sector-banks-to-step-up-cyber-vigilance-review-response-plans/article71866481.ece",
+   "paper": "GS-III",
+   "topic": "Economy",
+   "exam": "Both"
+  },
+  {
    "id": "424cad6a41b000f7",
    "time": "2026-12-28T23:25:26.177310+00:00",
    "source": "DD News",
@@ -8,126 +128,6 @@
    "url": "https://ddnews.gov.in/the-world-is-reeling-from-cyberattacks-ahead-of-the-new-year-with-even-the-fbi-and-cia-falling-victim-what-are-chinese-platforms-like-artex-and-cyberstrike-ai-which-also-pose-a-threat-to-ind/",
    "paper": "GS-III",
    "topic": "Science & Tech",
-   "exam": "Both"
-  },
-  {
-   "id": "6d791a6bb0b05dd0",
-   "time": "2026-12-28T21:46:39+00:00",
-   "source": "The Hindu",
-   "title": "Lok Sabha debate on tribal issues turns into war of words between Treasury, Opposition benches",
-   "url": "https://www.thehindu.com/news/national/opposition-raises-tribal-rights-land-acquisition-and-reservation-issues-in-lok-sabha/article71864910.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "c392fc7c586a4ff6",
-   "time": "2026-12-28T21:18:22+00:00",
-   "source": "The Hindu",
-   "title": "Calcutta High Court directs DIG CID to probe into Rubel Sheikh’s encounter",
-   "url": "https://www.thehindu.com/news/national/west-bengal/calcutta-high-court-directs-dig-cid-to-probe-into-rubel-sheikhs-encounter/article71865734.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "c065b4d5a5386625",
-   "time": "2026-12-28T20:38:09+00:00",
-   "source": "The Hindu",
-   "title": "Illegal coal mining in Meghalaya will continue unless accountability fixed: High Court panel",
-   "url": "https://www.thehindu.com/news/national/meghalaya/illegal-coal-mining-in-meghalaya-will-continue-unless-accountability-fixed-high-court-panel/article71865850.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "b9e8b85603195b53",
-   "time": "2026-12-28T20:16:24+00:00",
-   "source": "The Hindu",
-   "title": "Forest dept. steps up vigil after leopard sighting report at Panunda in Kannur",
-   "url": "https://www.thehindu.com/news/national/kerala/forest-dept-steps-up-vigil-after-leopard-sighting-report-at-panunda-in-kannur/article71865920.ece",
-   "paper": "GS-III",
-   "topic": "Environment",
-   "exam": "Both"
-  },
-  {
-   "id": "29e48a791afdc604",
-   "time": "2026-12-28T19:20:33+00:00",
-   "source": "The Hindu",
-   "title": "Beware of roaming tiger, Arunachal town warned",
-   "url": "https://www.thehindu.com/news/national/arunachal-pradesh/beware-of-roaming-tiger-arunachal-town-warned/article71865064.ece",
-   "paper": "GS-III",
-   "topic": "Environment",
-   "exam": "Both"
-  },
-  {
-   "id": "f1fcde7b6fe630f0",
-   "time": "2026-12-28T19:16:42+00:00",
-   "source": "The Hindu",
-   "title": "Eight Anganwadi students hospitalised after ‘consuming milk’ in Guntur district",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/eight-anganwadi-students-hospitalised-after-consuming-milk-in-guntur-district/article71865975.ece",
-   "paper": "GS-II",
-   "topic": "Health",
-   "exam": "Both"
-  },
-  {
-   "id": "071901ec34af8f98",
-   "time": "2026-12-28T19:02:34+00:00",
-   "source": "The Hindu",
-   "title": "Corbett gypsy operators refuse rides for Uttarakhand Governor’s visit, cite pending dues from past VIP visits",
-   "url": "https://www.thehindu.com/news/national/uttarakhand/corbett-gypsy-operators-refuse-rides-for-uttarakhand-governors-visit-cite-pending-dues-from-past-vip-visits/article71865199.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "3d21b6ece4ec378e",
-   "time": "2026-12-28T18:10:30+00:00",
-   "source": "The Hindu",
-   "title": "Adivasis are angry throughout the country, say JMM and Bharat Adivasi Party in Lok Sabha",
-   "url": "https://www.thehindu.com/news/national/adivasis-are-angry-throughout-the-country-say-jmm-and-bharat-adivasi-party-in-lok-sabha/article71866309.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "2ed0424b29e0531f",
-   "time": "2026-12-28T17:56:51+00:00",
-   "source": "The Hindu",
-   "title": "Amaravati Quantum Valley to host online meet on testbed for start-ups",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/amaravati-quantum-valley-to-host-online-meet-on-testbed-for-start-ups/article71866116.ece",
-   "paper": "GS-III",
-   "topic": "Science & Tech",
-   "exam": "Both"
-  },
-  {
-   "id": "5e67f7aa7935ab4e",
-   "time": "2026-12-28T17:50:09+00:00",
-   "source": "The Hindu",
-   "title": "Lawyer appeals against Madras High Court order scrapping BC quota for Christian communities, converts",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/lawyer-appeals-against-madras-high-court-order-scrapping-bc-quota-for-christian-communities-converts/article71866018.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "e4d9618ece405ee5",
-   "time": "2026-12-28T17:43:00+00:00",
-   "source": "The Hindu",
-   "title": "GST amendments will help small businesses, says Finance Minister",
-   "url": "https://www.thehindu.com/news/national/parliament-approves-3-gst-amendment-bills/article71865179.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "b554d6bc645546a9",
-   "time": "2026-12-28T17:35:06+00:00",
-   "source": "The Hindu",
-   "title": "Rajya Sabha clears Railways Amendment Bill",
-   "url": "https://www.thehindu.com/news/national/rajya-sabha-clears-railways-amendment-bill/article71866286.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
    "exam": "Both"
   },
   {
@@ -139,37 +139,7 @@
    "paper": "GS-III",
    "topic": "Science & Tech",
    "exam": "Both"
-  },
-  {
-   "id": "b66c082187e3e77a",
-   "time": "2026-12-25T02:48:37+00:00",
-   "source": "Indian Express",
-   "title": "Christmas 2026: Are banks open or closed today, December 25? Check details",
-   "url": "https://indianexpress.com/article/india/bank-holiday-today-are-banks-nse-bse-open-or-closed-december-25-christmas-2026-11020417/",
-   "paper": "GS-III",
-   "topic": "Economy",
-   "exam": "Both"
-  },
-  {
-   "id": "dfe563e4d02890ec",
-   "time": "2026-12-25T02:15:00+00:00",
-   "source": "Indian Express",
-   "title": "Opinion How do you prevent an AI takeover? India’s reservation policy has a model",
-   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ec29abcf94460a04d65e58f9a4d45&url=https%3a%2f%2findianexpress.com%2farticle%2fopinion%2fcolumns%2fhow-do-you-prevent-an-ai-takeover-indias-reservation-policy-has-a-model-11020799%2f&c=4834647364928670026&mkt=en-us",
-   "paper": "GS-III",
-   "topic": "Science & Tech",
-   "exam": "Both"
-  },
-  {
-   "id": "a4888eecc64ef7f5",
-   "time": "2026-12-25T02:15:00+00:00",
-   "source": "Indian Express",
-   "title": "Opinion How do you prevent an AI takeover? India’s reservation policy has a model",
-   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30bd338314424ebf6c5360b3340bb6&url=https%3a%2f%2findianexpress.com%2farticle%2fopinion%2fcolumns%2fhow-do-you-prevent-an-ai-takeover-indias-reservation-policy-has-a-model-11020799%2f&c=4834647364928670026&mkt=en-us",
-   "paper": "GS-III",
-   "topic": "Science & Tech",
-   "exam": "Both"
   }
  ],
- "updated": "2026-12-28T23:25:26.177310+00:00"
+ "updated": "2026-12-29T08:26:04.123588+00:00"
 }
