@@ -1,123 +1,133 @@
 {
  "items": [
   {
-   "id": "1914b1d600e8472b",
-   "time": "2026-12-30T07:52:56+00:00",
-   "source": "The Hindu",
-   "title": "Parliament Winter Session Day 7 LIVE: Parliament adjourned sine die, ending the shortest Winter Session",
-   "url": "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-30-2026/article71871175.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "3f397a43df0ea978",
-   "time": "2026-12-30T07:50:57+00:00",
-   "source": "The Hindu",
-   "title": "House panel flags India’s ‘absent’ capacity in key solar inputs, calls for new scheme",
-   "url": "https://www.thehindu.com/news/national/the-specific-concern-regarding-the-absence-of-domestic-manufacturing-capacity-in-polysilicon-and-the-limited-capacity-in-ingots-and-wafers-remains-unaddressed-the-panel-stated/article71871727.ece",
+   "id": "0e14de6be5326d8d",
+   "time": "2026-12-30T20:18:32.112066+00:00",
+   "source": "DD News",
+   "title": "RBI ने बिना गारंटी वाले कर्ज, एक ही आय वर्ग में भारी उधारी पर जताई चिंता",
+   "url": "https://ddnews.gov.in/the-rbi-has-expressed-concern-over-unsecured-loans-and-heavy-borrowing-within-the-same-income-segment/",
    "paper": "GS-III",
-   "topic": "Environment",
+   "topic": "Economy",
    "exam": "Both"
   },
   {
-   "id": "b53171e3a825394c",
-   "time": "2026-12-30T07:42:01+00:00",
+   "id": "643b841ad11fe5ff",
+   "time": "2026-12-30T19:17:00+00:00",
    "source": "The Hindu",
-   "title": "Govt preparing guidelines for ₹2,814-crore scheme to promote critical mineral processing: Reddy",
-   "url": "https://www.thehindu.com/news/national/govt-preparing-guidelines-for-2814-crore-scheme-to-promote-critical-mineral-processing-reddy/article71871804.ece",
+   "title": "Bird flu: Health department issues alert in Kozhikode",
+   "url": "https://www.thehindu.com/news/national/kerala/bird-flu-health-department-issues-alert-in-kozhikode/article71873112.ece",
    "paper": "GS-II",
-   "topic": "Schemes",
+   "topic": "Health",
    "exam": "Both"
   },
   {
-   "id": "c6a4a2e414f0229a",
-   "time": "2026-12-30T07:26:14+00:00",
+   "id": "2cea5769aa64d662",
+   "time": "2026-12-30T19:10:34+00:00",
    "source": "The Hindu",
-   "title": "Maoist arms manufacturing unit busted in forest in Polavaram district of Andhra Pradesh",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/maoist-arms-manufacturing-unit-busted-in-forest-in-polavaram-district-of-andhra-pradesh/article71871618.ece",
+   "title": "T.N. govt. may not favour another crop loan waiver despite State-wide drought",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-govt-may-not-favour-another-crop-loan-waiver-despite-state-wide-drought/article71873237.ece",
    "paper": "GS-III",
-   "topic": "Environment",
+   "topic": "Agriculture",
    "exam": "Both"
   },
   {
-   "id": "11102ee1caec4fe5",
-   "time": "2026-12-30T07:16:31+00:00",
+   "id": "8289bbe544a17260",
+   "time": "2026-12-30T18:52:37+00:00",
    "source": "The Hindu",
-   "title": "Parliament Winter Session: Lok Sabha adjourned sine die, records over 141% productivity",
-   "url": "https://www.thehindu.com/news/national/lok-sabha-winter-session-parliament-adjourned-sine-die-productivity/article71871729.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "95761b92b7e58130",
-   "time": "2026-12-30T06:58:25+00:00",
-   "source": "The Hindu",
-   "title": "Srisailam temple gets record hundi collection of more than ₹8.44 crore in 33 days",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/srisailam-temple-gets-record-hundi-collection-of-more-than-844-crore-in-33-days/article71871248.ece",
+   "title": "35,000 devotees relinquish Bhavani Deeksha at Kanaka Durga temple in Vijayawada",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/35000-devotees-relinquish-bhavani-deeksha-at-kanaka-durga-temple-in-vijayawada/article71871641.ece",
    "paper": "GS-I",
    "topic": "Art & Culture",
    "exam": "Both"
   },
   {
-   "id": "86cd7586dea36116",
-   "time": "2026-12-30T06:32:58+00:00",
+   "id": "8ffc53d302039ff6",
+   "time": "2026-12-30T17:46:40+00:00",
    "source": "The Hindu",
-   "title": "Disasters that shook the world in 2026",
-   "url": "https://www.thehindu.com/news/international/world-disasters-accidents-natural-calamities-2026/article71871151.ece",
-   "paper": "GS-III",
-   "topic": "Disaster Management",
-   "exam": "Both"
-  },
-  {
-   "id": "1502a675260e5060",
-   "time": "2026-12-30T05:54:05+00:00",
-   "source": "The Hindu",
-   "title": "Google says hacker accessed code from two AI models",
-   "url": "https://www.thehindu.com/sci-tech/technology/google-says-hacker-accessed-code-from-two-ai-models/article71871462.ece",
-   "paper": "GS-III",
-   "topic": "Science & Tech",
-   "exam": "Both"
-  },
-  {
-   "id": "f8f3be8d8094b81b",
-   "time": "2026-12-30T05:52:15+00:00",
-   "source": "The Hindu",
-   "title": "How 2026 reshaped Keralam’s Gen Z: protests, AI and migration anxieties",
-   "url": "https://www.thehindu.com/news/national/kerala/how-2026-reshaped-keralams-gen-z-protests-ai-and-migration-anxieties/article71871116.ece",
-   "paper": "GS-III",
-   "topic": "Science & Tech",
-   "exam": "Both"
-  },
-  {
-   "id": "b61c8964a4f45ede",
-   "time": "2026-12-30T05:20:27+00:00",
-   "source": "The Hindu",
-   "title": "China blames Taiwan for betraying its own interests over U.S. chip bill",
-   "url": "https://www.thehindu.com/news/international/china-blames-taiwan-for-betraying-its-own-interests-over-us-chip-bill/article71871361.ece",
+   "title": "CM offers probe by sitting High Court judge into everyone’s role in oocyte controversy",
+   "url": "https://www.thehindu.com/news/national/telangana/cm-offers-probe-by-sitting-high-court-judge-into-role-of-ktrs-and-his-family-in-oocyte-controversy/article71873913.ece",
    "paper": "GS-II",
    "topic": "Polity",
    "exam": "Both"
   },
   {
-   "id": "39bf69c9cd09ec3c",
-   "time": "2026-12-30T04:41:29+00:00",
+   "id": "8029de3801e2d610",
+   "time": "2026-12-30T17:41:18+00:00",
    "source": "The Hindu",
-   "title": "Trump likely violates Constitution with Truth Social posts fed first to Wall Street, says Judge",
-   "url": "https://www.thehindu.com/news/international/trump-likely-violates-constitution-with-truth-social-posts-fed-first-to-wall-street-says-judge/article71870410.ece",
+   "title": "‘Govt. will not remain silent if women’s health and dignity are exploited’",
+   "url": "https://www.thehindu.com/news/national/telangana/govt-will-not-remain-silent-if-womens-health-and-dignity-are-exploited-cm/article71874031.ece",
+   "paper": "GS-II",
+   "topic": "Health",
+   "exam": "Both"
+  },
+  {
+   "id": "dc56e3ee64fca852",
+   "time": "2026-12-30T17:14:37+00:00",
+   "source": "The Hindu",
+   "title": "Farmer, three boys die as tractor falls into well near Thanjavur",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/farmer-three-boys-die-as-tractor-falls-into-well-near-thanjavur/article71873897.ece",
+   "paper": "GS-III",
+   "topic": "Agriculture",
+   "exam": "Both"
+  },
+  {
+   "id": "91193b3effa07b8d",
+   "time": "2026-12-30T16:50:18+00:00",
+   "source": "The Hindu",
+   "title": "J&K High Court allows L-G, Centre as parties in petitions challenging nominations of members to Assembly",
+   "url": "https://www.thehindu.com/news/national/jk-high-court-allows-l-g-centre-as-parties-in-petitionschallenging-nominations-of-members-to-assembly/article71873529.ece",
    "paper": "GS-II",
    "topic": "Polity",
    "exam": "Both"
   },
   {
-   "id": "b4a5bf57bd4dce06",
-   "time": "2026-12-30T04:41:27+00:00",
+   "id": "f18c60de288ac73f",
+   "time": "2026-12-30T16:39:46+00:00",
    "source": "The Hindu",
-   "title": "Ageing mother wants experts to decide if her disabled daughter needs hysterectomy; moves Gujarat High Court",
-   "url": "https://www.thehindu.com/news/national/gujarat/aging-mother-wants-experts-to-decide-if-her-disabled-daughter-needs-hysterectomy-moves-high-court/article71869259.ece",
+   "title": "NCERT’s new Class 10 Social Science book talks about Dharma, Operation Sindoor, Naxal-free India",
+   "url": "https://www.thehindu.com/education/ncerts-new-class-10-social-science-book-talks-about-dharma-operation-sindoor-naxal-free-india/article71873591.ece",
+   "paper": "GS-III",
+   "topic": "Internal Security",
+   "exam": "Both"
+  },
+  {
+   "id": "16d16467dc996dc6",
+   "time": "2026-12-30T16:39:03+00:00",
+   "source": "The Hindu",
+   "title": "KTR denies involvement in illegal egg trade, demands probe into all fertility centres",
+   "url": "https://www.thehindu.com/news/national/telangana/ktr-denies-involvement-in-illegal-egg-trade-demands-probe-into-all-fertility-centres/article71873882.ece",
+   "paper": "GS-III",
+   "topic": "Agriculture",
+   "exam": "Both"
+  },
+  {
+   "id": "2c83fe893391771c",
+   "time": "2026-12-30T16:34:24+00:00",
+   "source": "The Hindu",
+   "title": "New NCERT textbook explains how ‘colonial powers stole India’s wealth’",
+   "url": "https://www.thehindu.com/news/national/new-ncert-textbook-explains-how-colonial-powers-stole-indias-wealth/article69820188.ece",
    "paper": "GS-II",
-   "topic": "Polity",
+   "topic": "Education",
+   "exam": "Both"
+  },
+  {
+   "id": "4e9663348389d990",
+   "time": "2026-12-30T16:12:13+00:00",
+   "source": "The Hindu",
+   "title": "Don’t organise jeep safaris at night, don’t chase wildlife: Telangana Vikarabad DFO’s instructions ahead 2027 NY long weekend",
+   "url": "https://www.thehindu.com/news/national/telangana/ahead-of-tourist-influx-for-2027-ny-weekend-vikarabad-officials-take-measures-to-conserve-wildlife-public-safety/article71872724.ece",
+   "paper": "GS-III",
+   "topic": "Environment",
+   "exam": "Both"
+  },
+  {
+   "id": "429e0cc000df17f0",
+   "time": "2026-12-30T16:07:37+00:00",
+   "source": "The Hindu",
+   "title": "Calicut varsity Syndicate approves ‘Mission ASCENT’ project",
+   "url": "https://www.thehindu.com/news/national/kerala/calicut-varsity-syndicate-approves-mission-ascent-project/article71873381.ece",
+   "paper": "GS-II",
+   "topic": "Schemes",
    "exam": "Both"
   },
   {
@@ -171,6 +181,16 @@
    "exam": "Both"
   },
   {
+   "id": "84204e548c63ed3b",
+   "time": "2026-12-27T22:02:00+00:00",
+   "source": "Indian Express",
+   "title": "EU Ambassador Jean-Eric Paquet: ‘We are placing India as a central strategic partner in the geopolitical space’",
+   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35677ac5714526abd8d11399f910cd&url=https%3a%2f%2findianexpress.com%2farticle%2fidea-exchange%2findia-eu-strategic-partnership-free-trade-agreement-ambassador-jean-eric-paquet-interview-11023267%2f&c=9323812311662360816&mkt=en-us",
+   "paper": "GS-III",
+   "topic": "Science & Tech",
+   "exam": "Both"
+  },
+  {
    "id": "c4d1435814a2c29d",
    "time": "2026-12-27T15:59:00+00:00",
    "source": "Indian Express",
@@ -179,7 +199,17 @@
    "paper": "GS-III",
    "topic": "Internal Security",
    "exam": "Both"
+  },
+  {
+   "id": "6e18de8dd3dfd3e7",
+   "time": "2026-12-27T15:59:00+00:00",
+   "source": "Indian Express",
+   "title": "All eyes on India-Bangladesh border as Sheikh Hasina plans to return home today",
+   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35677ac5714526abd8d11399f910cd&url=https%3a%2f%2findianexpress.com%2farticle%2findia%2fsheikh-hasina-return-bangladesh-border-petrapole-security-awami-league-11023297%2f&c=4094252659790275174&mkt=en-us",
+   "paper": "GS-III",
+   "topic": "Internal Security",
+   "exam": "Both"
   }
  ],
- "updated": "2026-12-30T08:00:16.080505+00:00"
+ "updated": "2026-12-30T20:18:32.112066+00:00"
 }
