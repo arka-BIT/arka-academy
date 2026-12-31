@@ -1,123 +1,133 @@
 {
  "items": [
   {
-   "id": "38f2b40de38e088c",
-   "time": "2026-12-31T07:53:07+00:00",
-   "source": "The Hindu",
-   "title": "Heat alert: Keralam disaster management authority cautions public as temperatures set to rise",
-   "url": "https://www.thehindu.com/news/national/kerala/heat-alert-keralam-disaster-management-authority-cautions-public-as-temperatures-set-to-rise/article71875807.ece",
-   "paper": "GS-III",
-   "topic": "Disaster Management",
-   "exam": "Both"
-  },
-  {
-   "id": "e1adb66e508e2e88",
-   "time": "2026-12-31T07:44:40+00:00",
-   "source": "The Hindu",
-   "title": "Smothered by crushing traffic, Lucknow residents call for adaptive traffic signals and AI sensors",
-   "url": "https://www.thehindu.com/news/national/uttar-pradesh/lucknow-is-no-longer-a-slow-nawabi-city-it-is-a-fast-growing-capital-with-metro-expressways-it-hubs-and-lakhs-of-new-vehicles-every-year-the-traffic-system-though-still-runs-on-a-20-year-old-model/article71873734.ece",
+   "id": "d5c175cb764a29b8",
+   "time": "2026-12-31T20:35:45.961402+00:00",
+   "source": "DD News",
+   "title": "मशीनों की बुद्धिमत्ता, इंसान का हुनर : AI से बदलती रोजगार और अर्थव्यवस्था की दुनिया",
+   "url": "https://ddnews.gov.in/machine-intelligence-human-skill-how-ai-is-transforming-the-world-of-employment-and-the-economy/",
    "paper": "GS-III",
    "topic": "Science & Tech",
    "exam": "Both"
   },
   {
-   "id": "7020116d15ed90c1",
-   "time": "2026-12-31T07:24:21+00:00",
+   "id": "833a9998623bee57",
+   "time": "2026-12-31T19:33:34+00:00",
    "source": "The Hindu",
-   "title": "Justice Satish Chandra Sharma: A short walk from the Supreme Court to the Delimitation Commission",
-   "url": "https://www.thehindu.com/news/national/justice-satish-chandra-sharma-a-short-walk-from-the-supreme-court-to-the-delimitation-commission/article71875689.ece",
+   "title": "P.C. Mody relinquishes charge as Rajya Sabha Secretary General",
+   "url": "https://www.thehindu.com/news/national/pc-mody-relinquishes-charge-as-rajya-sabha-secretary-general/article71877860.ece",
    "paper": "GS-II",
    "topic": "Polity",
    "exam": "Both"
   },
   {
-   "id": "bab6b0bd61410650",
-   "time": "2026-12-31T07:21:27+00:00",
+   "id": "4d43c90a8443928b",
+   "time": "2026-12-31T18:35:31+00:00",
    "source": "The Hindu",
-   "title": "2.5 crore books, AI-recreated Chief Ministers to feature in Keralam Assembly literary fest",
-   "url": "https://www.thehindu.com/news/national/kerala/25-crore-books-ai-recreated-chief-ministers-to-feature-in-keralam-assembly-literary-fest/article71875706.ece",
-   "paper": "GS-III",
-   "topic": "Science & Tech",
+   "title": "JNTUA V-C conferred with National Technological University Promotion Award",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/jntua-v-c-conferred-with-national-technological-university-promotion-award/article71876436.ece",
+   "paper": "GS-II",
+   "topic": "Education",
    "exam": "Both"
   },
   {
-   "id": "d8283b4d3091b4c8",
-   "time": "2026-12-31T07:01:42+00:00",
+   "id": "0b1c5adc7322f3d1",
+   "time": "2026-12-31T17:07:24+00:00",
    "source": "The Hindu",
-   "title": "Madhya Pradesh records highest number of tiger deaths in 2026 at 65; Maharashtra, Tamil Nadu follow",
-   "url": "https://www.thehindu.com/news/national//article71875600.ece",
-   "paper": "GS-III",
-   "topic": "Environment",
+   "title": "Upper Caste groups hold protest in Lucknow against UGC equity rules",
+   "url": "https://www.thehindu.com/news/national/uttar-pradesh/upper-caste-groups-hold-protest-in-lucknow-against-ugc-equity-rules/article71876829.ece",
+   "paper": "GS-II",
+   "topic": "Education",
    "exam": "Both"
   },
   {
-   "id": "ed562da2986f8fce",
-   "time": "2026-12-31T06:40:22+00:00",
+   "id": "408b23222a15798b",
+   "time": "2026-12-31T16:42:10+00:00",
    "source": "The Hindu",
-   "title": "Tamil Nadu drought relief package: Farmers to get 12-month moratorium on agricultural loan repayment",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-drought-relief-package-farmers-to-get-12-month-moratorium-on-agricultural-loan-repayment/article71875420.ece",
+   "title": "Centre appoints Chief Justices to five High Courts",
+   "url": "https://www.thehindu.com/news/national/centre-appoints-chief-justices-to-five-high-courts/article71876954.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "e28baf27eb39e8fb",
+   "time": "2026-12-31T16:13:43+00:00",
+   "source": "The Hindu",
+   "title": "CJP launches initiative for drought-hit farmers in Maharashtra, alleges data on farmers’ death manipulated",
+   "url": "https://www.thehindu.com/news/national/maharashtra/cjp-launches-initiative-for-drought-hit-farmers-in-maharashtra-alleges-data-on-farmers-death-manipulated/article71877256.ece",
    "paper": "GS-III",
    "topic": "Agriculture",
    "exam": "Both"
   },
   {
-   "id": "48a2632265c33f66",
-   "time": "2026-12-31T05:56:33+00:00",
+   "id": "5331911e3eac3841",
+   "time": "2026-12-31T16:01:26+00:00",
    "source": "The Hindu",
-   "title": "Investment scams and UPI frauds dominate Delhi cybercrime crackdown; arrests rise 72% in 2026",
-   "url": "https://www.thehindu.com/news/cities/Delhi/investment-scams-account-takeovers-upi-frauds-dominate-delhi-cybercrime-crackdown-arrests-rise-72-in-2026/article71872972.ece",
+   "title": "SECI proposes ₹5,000-crore renewable energy project in Bhadradri Kothagudem district",
+   "url": "https://www.thehindu.com/news/national/telangana/seci-proposes-5000-crore-renewable-energy-project-in-bhadradri-kothagudem-district/article71877347.ece",
+   "paper": "GS-III",
+   "topic": "Environment",
+   "exam": "Both"
+  },
+  {
+   "id": "405c3b689e5863f4",
+   "time": "2026-12-31T15:57:53+00:00",
+   "source": "The Hindu",
+   "title": "Justice Tapabrata Chakraborty appointed as Chief Justice of Telangana High Court",
+   "url": "https://www.thehindu.com/news/national/telangana/justice-tapabrata-chakraborty-appointed-as-chief-justice-of-telangana-high-court/article71877281.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "c1047c033bde7352",
+   "time": "2026-12-31T15:48:09+00:00",
+   "source": "The Hindu",
+   "title": "Beak-a-boo! Best wildlife photos from The Hindu",
+   "url": "https://www.thehindu.com/society/beak-a-boo-best-wildlife-photos-from-the-hindu/article71865146.ece",
+   "paper": "GS-III",
+   "topic": "Environment",
+   "exam": "Both"
+  },
+  {
+   "id": "b2d2a1cabce979d0",
+   "time": "2026-12-31T15:36:48+00:00",
+   "source": "The Hindu",
+   "title": "Six district hospitals in A.P. to get MRI, digital mammography equipment worth ₹52 crore",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/six-district-hospitals-in-ap-to-get-mri-digital-mammography-equipment-worth-52-crore/article71877019.ece",
+   "paper": "GS-II",
+   "topic": "Health",
+   "exam": "Both"
+  },
+  {
+   "id": "b1018e387742610e",
+   "time": "2026-12-31T15:34:22+00:00",
+   "source": "The Hindu",
+   "title": "Authorities step up safety, pilgrim facilities on Sabarimala forest paths for Makaravilakku fete",
+   "url": "https://www.thehindu.com/news/national/kerala/authorities-step-up-safety-pilgrim-facilities-on-sabarimala-forest-paths-for-makaravilakku-fete/article71877124.ece",
+   "paper": "GS-III",
+   "topic": "Environment",
+   "exam": "Both"
+  },
+  {
+   "id": "3eeecab16907280e",
+   "time": "2026-12-31T10:35:44+00:00",
+   "source": "The Hindu",
+   "title": "U.S. widens Section 232 tariffs to include refined copper, experts say Indian exports won’t be hit",
+   "url": "https://www.thehindu.com/business/Economy/us-widens-section-232-tariffs-to-include-refined-copper-experts-say-indian-exports-wont-be-hit/article71876190.ece",
    "paper": "GS-III",
    "topic": "Economy",
    "exam": "Both"
   },
   {
-   "id": "1b7622c9b8c82f78",
-   "time": "2026-12-31T05:16:11+00:00",
+   "id": "ef75b608d0b6f883",
+   "time": "2026-12-31T10:31:34+00:00",
    "source": "The Hindu",
-   "title": "When lives slip through the cracks in Keralam’s health-care system",
-   "url": "https://www.thehindu.com/news/national/kerala/when-lives-slip-through-the-cracks-in-keralams-health-care-system/article71872004.ece",
+   "title": "India needs a clean air programme that puts public health first, says new report",
+   "url": "https://www.thehindu.com/sci-tech/health/india-needs-a-clean-air-programme-that-puts-public-health-first-says-new-report/article71875782.ece",
    "paper": "GS-II",
    "topic": "Health",
-   "exam": "Both"
-  },
-  {
-   "id": "2ffd81fdb66226d7",
-   "time": "2026-12-31T05:13:27+00:00",
-   "source": "The Hindu",
-   "title": "Elon Musk downplays use of Anthropic's AI to train Grok",
-   "url": "https://www.thehindu.com/sci-tech/technology/elon-musk-downplays-use-of-anthropics-ai-to-train-grok/article71875153.ece",
-   "paper": "GS-III",
-   "topic": "Science & Tech",
-   "exam": "Both"
-  },
-  {
-   "id": "56f4f40a87510a63",
-   "time": "2026-12-31T04:57:37+00:00",
-   "source": "The Hindu",
-   "title": "Caution urged on spread of food- and water-borne diseases in Kochi",
-   "url": "https://www.thehindu.com/news/national/kerala/caution-urged-on-spread-of-food-and-water-borne-diseases-in-kochi/article71873442.ece",
-   "paper": "GS-II",
-   "topic": "Health",
-   "exam": "Both"
-  },
-  {
-   "id": "d9954d01d187d098",
-   "time": "2026-12-31T04:25:40+00:00",
-   "source": "The Hindu",
-   "title": "Parents stage protest against school closure under KPS-MAGNET scheme in Hubballi",
-   "url": "https://www.thehindu.com/news/national/karnataka/parents-stage-protest-against-school-closure-under-kps-magnet-scheme-in-hubballi/article71872821.ece",
-   "paper": "GS-II",
-   "topic": "Schemes",
-   "exam": "Both"
-  },
-  {
-   "id": "9e3e748bdc24621d",
-   "time": "2026-12-31T04:20:20+00:00",
-   "source": "The Hindu",
-   "title": "Magnitude 6 earthquake strikes off Indonesia's Java island",
-   "url": "https://www.thehindu.com/news/international/magnitude-6-earthquake-strikes-off-indonesias-java-island/article71875295.ece",
-   "paper": "GS-III",
-   "topic": "Disaster Management",
    "exam": "Both"
   },
   {
@@ -291,5 +301,5 @@
    "exam": "Both"
   }
  ],
- "updated": "2026-12-31T08:00:31.362031+00:00"
+ "updated": "2026-12-31T20:35:45.961402+00:00"
 }
