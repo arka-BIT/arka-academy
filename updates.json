@@ -1,6 +1,126 @@
 {
  "items": [
   {
+   "id": "edb6b443db4f3783",
+   "time": "2027-01-01T08:28:19+00:00",
+   "source": "The Hindu",
+   "title": "Multi storey integrated outpatient block to come up at Chengalpattu govt. medical college hospital",
+   "url": "https://www.thehindu.com/news/cities/chennai/multi-storey-integrated-outpatient-block-to-come-up-at-chengalpattu-govt-medical-college-hospital/article71876581.ece",
+   "paper": "GS-II",
+   "topic": "Health",
+   "exam": "Both"
+  },
+  {
+   "id": "204feafb0d449bc0",
+   "time": "2027-01-01T08:08:51+00:00",
+   "source": "The Hindu",
+   "title": "How a Keralam priest’s grassroots housing mission is expanding to Chhattisgarh",
+   "url": "https://www.thehindu.com/news/national/kerala/how-a-keralam-priests-grassroots-housing-mission-is-expanding-to-chhattisgarh/article71879197.ece",
+   "paper": "GS-II",
+   "topic": "Schemes",
+   "exam": "Both"
+  },
+  {
+   "id": "c230d1aedd78601c",
+   "time": "2027-01-01T07:41:59+00:00",
+   "source": "The Hindu",
+   "title": "Sharad Pawar admitted to south Mumbai hospital for follow-up tests: Supriya Sule",
+   "url": "https://www.thehindu.com/news/cities/mumbai/sharad-pawar-hospitalised-mumbai-supriya-sule-updates/article71879458.ece",
+   "paper": "GS-II",
+   "topic": "Health",
+   "exam": "Both"
+  },
+  {
+   "id": "cecf233f798061ee",
+   "time": "2027-01-01T07:38:53+00:00",
+   "source": "The Hindu",
+   "title": "Forest Department staff injured in elephant attack in Kodagu district",
+   "url": "https://www.thehindu.com/news/national/karnataka/forest-department-staff-injured-in-elephant-attack-in-kodagu-district/article71879283.ece",
+   "paper": "GS-III",
+   "topic": "Environment",
+   "exam": "Both"
+  },
+  {
+   "id": "fa8ac59dead95475",
+   "time": "2027-01-01T07:35:34+00:00",
+   "source": "The Hindu",
+   "title": "Gross GST collections up 24% to over ₹2.16 lakh crore in December",
+   "url": "https://www.thehindu.com/business/Economy/gst-collections-december-data/article71879452.ece",
+   "paper": "GS-III",
+   "topic": "Economy",
+   "exam": "Both"
+  },
+  {
+   "id": "dd9a8b027e1c06b7",
+   "time": "2027-01-01T07:33:47+00:00",
+   "source": "The Hindu",
+   "title": "New RBI rules from January 1: Key changes for bank customers and borrowers",
+   "url": "https://www.thehindu.com/business/Economy/new-rbi-rules-from-january-1-key-changes-for-bank-customers-and-borrowers/article71877827.ece",
+   "paper": "GS-III",
+   "topic": "Economy",
+   "exam": "Both"
+  },
+  {
+   "id": "422577fbb13799f0",
+   "time": "2027-01-01T07:33:12+00:00",
+   "source": "The Hindu",
+   "title": "Devotees throng Vizianagaram temples on New Year’s Day 2027 to offer special prayers",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/devotees-throng-vizianagaram-temples-on-new-years-day-2027-to-offer-special-prayers/article71878927.ece",
+   "paper": "GS-I",
+   "topic": "Art & Culture",
+   "exam": "Both"
+  },
+  {
+   "id": "10a23393cdbfcab7",
+   "time": "2027-01-01T07:23:11+00:00",
+   "source": "The Hindu",
+   "title": "The worrying lifestyle: Keralam’s NCD challenges continue despite public health efforts",
+   "url": "https://www.thehindu.com/news/national/kerala/the-worrying-lifestyle/article71870252.ece",
+   "paper": "GS-II",
+   "topic": "Health",
+   "exam": "Both"
+  },
+  {
+   "id": "10088e4885344db4",
+   "time": "2027-01-01T07:19:09+00:00",
+   "source": "The Hindu",
+   "title": "Crimes in Bapatla district fall 29.23% in 2026 while cybercrime cases rise, says SP",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/crimes-in-bapatla-district-fall-2923-in-2026-while-cybercrime-cases-rise-says-sp/article71876194.ece",
+   "paper": "GS-III",
+   "topic": "Internal Security",
+   "exam": "Both"
+  },
+  {
+   "id": "6b840c3af91fb087",
+   "time": "2027-01-01T06:43:52+00:00",
+   "source": "The Hindu",
+   "title": "Bank holiday today: Are banks open or closed on January 1?",
+   "url": "https://www.thehindu.com/news/national/are-banks-open-or-closed-today-across-india-sbi-icici-hdfc-axis-pnb-rbi-holiday-list-january-1-2027/article71878911.ece",
+   "paper": "GS-III",
+   "topic": "Economy",
+   "exam": "Both"
+  },
+  {
+   "id": "31ec223e2de1cadc",
+   "time": "2027-01-01T06:35:43+00:00",
+   "source": "The Hindu",
+   "title": "Nishant Kumar doing well as Bihar Health Minister, will lead party in future: JDU chief Sanjay Jha",
+   "url": "https://www.thehindu.com/news/national/bihar/nishant-kumar-doing-well-as-bihar-health-minister-will-lead-party-in-future-jdu-chief-sanjay-jha/article71879297.ece",
+   "paper": "GS-II",
+   "topic": "Health",
+   "exam": "Both"
+  },
+  {
+   "id": "105f40ef4326f279",
+   "time": "2027-01-01T06:13:11+00:00",
+   "source": "The Hindu",
+   "title": "NIUM, HYDRAA sign deal to protect heritage water structures",
+   "url": "https://www.thehindu.com/news/national/telangana/nium-hydraa-sign-deal-to-protect-heritage-water-structures/article71877162.ece",
+   "paper": "GS-I",
+   "topic": "Art & Culture",
+   "exam": "Both"
+  },
+  {
    "id": "d5c175cb764a29b8",
    "time": "2026-12-31T20:35:45.961402+00:00",
    "source": "DD News",
@@ -8,126 +128,6 @@
    "url": "https://ddnews.gov.in/machine-intelligence-human-skill-how-ai-is-transforming-the-world-of-employment-and-the-economy/",
    "paper": "GS-III",
    "topic": "Science & Tech",
-   "exam": "Both"
-  },
-  {
-   "id": "833a9998623bee57",
-   "time": "2026-12-31T19:33:34+00:00",
-   "source": "The Hindu",
-   "title": "P.C. Mody relinquishes charge as Rajya Sabha Secretary General",
-   "url": "https://www.thehindu.com/news/national/pc-mody-relinquishes-charge-as-rajya-sabha-secretary-general/article71877860.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "4d43c90a8443928b",
-   "time": "2026-12-31T18:35:31+00:00",
-   "source": "The Hindu",
-   "title": "JNTUA V-C conferred with National Technological University Promotion Award",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/jntua-v-c-conferred-with-national-technological-university-promotion-award/article71876436.ece",
-   "paper": "GS-II",
-   "topic": "Education",
-   "exam": "Both"
-  },
-  {
-   "id": "0b1c5adc7322f3d1",
-   "time": "2026-12-31T17:07:24+00:00",
-   "source": "The Hindu",
-   "title": "Upper Caste groups hold protest in Lucknow against UGC equity rules",
-   "url": "https://www.thehindu.com/news/national/uttar-pradesh/upper-caste-groups-hold-protest-in-lucknow-against-ugc-equity-rules/article71876829.ece",
-   "paper": "GS-II",
-   "topic": "Education",
-   "exam": "Both"
-  },
-  {
-   "id": "408b23222a15798b",
-   "time": "2026-12-31T16:42:10+00:00",
-   "source": "The Hindu",
-   "title": "Centre appoints Chief Justices to five High Courts",
-   "url": "https://www.thehindu.com/news/national/centre-appoints-chief-justices-to-five-high-courts/article71876954.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "e28baf27eb39e8fb",
-   "time": "2026-12-31T16:13:43+00:00",
-   "source": "The Hindu",
-   "title": "CJP launches initiative for drought-hit farmers in Maharashtra, alleges data on farmers’ death manipulated",
-   "url": "https://www.thehindu.com/news/national/maharashtra/cjp-launches-initiative-for-drought-hit-farmers-in-maharashtra-alleges-data-on-farmers-death-manipulated/article71877256.ece",
-   "paper": "GS-III",
-   "topic": "Agriculture",
-   "exam": "Both"
-  },
-  {
-   "id": "5331911e3eac3841",
-   "time": "2026-12-31T16:01:26+00:00",
-   "source": "The Hindu",
-   "title": "SECI proposes ₹5,000-crore renewable energy project in Bhadradri Kothagudem district",
-   "url": "https://www.thehindu.com/news/national/telangana/seci-proposes-5000-crore-renewable-energy-project-in-bhadradri-kothagudem-district/article71877347.ece",
-   "paper": "GS-III",
-   "topic": "Environment",
-   "exam": "Both"
-  },
-  {
-   "id": "405c3b689e5863f4",
-   "time": "2026-12-31T15:57:53+00:00",
-   "source": "The Hindu",
-   "title": "Justice Tapabrata Chakraborty appointed as Chief Justice of Telangana High Court",
-   "url": "https://www.thehindu.com/news/national/telangana/justice-tapabrata-chakraborty-appointed-as-chief-justice-of-telangana-high-court/article71877281.ece",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "c1047c033bde7352",
-   "time": "2026-12-31T15:48:09+00:00",
-   "source": "The Hindu",
-   "title": "Beak-a-boo! Best wildlife photos from The Hindu",
-   "url": "https://www.thehindu.com/society/beak-a-boo-best-wildlife-photos-from-the-hindu/article71865146.ece",
-   "paper": "GS-III",
-   "topic": "Environment",
-   "exam": "Both"
-  },
-  {
-   "id": "b2d2a1cabce979d0",
-   "time": "2026-12-31T15:36:48+00:00",
-   "source": "The Hindu",
-   "title": "Six district hospitals in A.P. to get MRI, digital mammography equipment worth ₹52 crore",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/six-district-hospitals-in-ap-to-get-mri-digital-mammography-equipment-worth-52-crore/article71877019.ece",
-   "paper": "GS-II",
-   "topic": "Health",
-   "exam": "Both"
-  },
-  {
-   "id": "b1018e387742610e",
-   "time": "2026-12-31T15:34:22+00:00",
-   "source": "The Hindu",
-   "title": "Authorities step up safety, pilgrim facilities on Sabarimala forest paths for Makaravilakku fete",
-   "url": "https://www.thehindu.com/news/national/kerala/authorities-step-up-safety-pilgrim-facilities-on-sabarimala-forest-paths-for-makaravilakku-fete/article71877124.ece",
-   "paper": "GS-III",
-   "topic": "Environment",
-   "exam": "Both"
-  },
-  {
-   "id": "3eeecab16907280e",
-   "time": "2026-12-31T10:35:44+00:00",
-   "source": "The Hindu",
-   "title": "U.S. widens Section 232 tariffs to include refined copper, experts say Indian exports won’t be hit",
-   "url": "https://www.thehindu.com/business/Economy/us-widens-section-232-tariffs-to-include-refined-copper-experts-say-indian-exports-wont-be-hit/article71876190.ece",
-   "paper": "GS-III",
-   "topic": "Economy",
-   "exam": "Both"
-  },
-  {
-   "id": "ef75b608d0b6f883",
-   "time": "2026-12-31T10:31:34+00:00",
-   "source": "The Hindu",
-   "title": "India needs a clean air programme that puts public health first, says new report",
-   "url": "https://www.thehindu.com/sci-tech/health/india-needs-a-clean-air-programme-that-puts-public-health-first-says-new-report/article71875782.ece",
-   "paper": "GS-II",
-   "topic": "Health",
    "exam": "Both"
   },
   {
@@ -301,5 +301,5 @@
    "exam": "Both"
   }
  ],
- "updated": "2026-12-31T20:35:45.961402+00:00"
+ "updated": "2027-01-01T08:32:10.813759+00:00"
 }
