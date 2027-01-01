@@ -1,123 +1,153 @@
 {
  "items": [
   {
-   "id": "edb6b443db4f3783",
-   "time": "2027-01-01T08:28:19+00:00",
-   "source": "The Hindu",
-   "title": "Multi storey integrated outpatient block to come up at Chengalpattu govt. medical college hospital",
-   "url": "https://www.thehindu.com/news/cities/chennai/multi-storey-integrated-outpatient-block-to-come-up-at-chengalpattu-govt-medical-college-hospital/article71876581.ece",
-   "paper": "GS-II",
-   "topic": "Health",
-   "exam": "Both"
-  },
-  {
-   "id": "204feafb0d449bc0",
-   "time": "2027-01-01T08:08:51+00:00",
-   "source": "The Hindu",
-   "title": "How a Keralam priest’s grassroots housing mission is expanding to Chhattisgarh",
-   "url": "https://www.thehindu.com/news/national/kerala/how-a-keralam-priests-grassroots-housing-mission-is-expanding-to-chhattisgarh/article71879197.ece",
-   "paper": "GS-II",
-   "topic": "Schemes",
-   "exam": "Both"
-  },
-  {
-   "id": "c230d1aedd78601c",
-   "time": "2027-01-01T07:41:59+00:00",
-   "source": "The Hindu",
-   "title": "Sharad Pawar admitted to south Mumbai hospital for follow-up tests: Supriya Sule",
-   "url": "https://www.thehindu.com/news/cities/mumbai/sharad-pawar-hospitalised-mumbai-supriya-sule-updates/article71879458.ece",
-   "paper": "GS-II",
-   "topic": "Health",
-   "exam": "Both"
-  },
-  {
-   "id": "cecf233f798061ee",
-   "time": "2027-01-01T07:38:53+00:00",
-   "source": "The Hindu",
-   "title": "Forest Department staff injured in elephant attack in Kodagu district",
-   "url": "https://www.thehindu.com/news/national/karnataka/forest-department-staff-injured-in-elephant-attack-in-kodagu-district/article71879283.ece",
-   "paper": "GS-III",
-   "topic": "Environment",
-   "exam": "Both"
-  },
-  {
-   "id": "fa8ac59dead95475",
-   "time": "2027-01-01T07:35:34+00:00",
-   "source": "The Hindu",
-   "title": "Gross GST collections up 24% to over ₹2.16 lakh crore in December",
-   "url": "https://www.thehindu.com/business/Economy/gst-collections-december-data/article71879452.ece",
+   "id": "52ee9cf6438dffe4",
+   "time": "2027-01-01T20:54:32.909498+00:00",
+   "source": "DD News",
+   "title": "GST संग्रह दिसंबर में 24 प्रतिशत बढ़कर 2.16 लाख करोड़ रुपए हुआ",
+   "url": "https://ddnews.gov.in/gst-collection-rose-by-24-percent-in-december-to-rs-2-16-lakh-crore/",
    "paper": "GS-III",
    "topic": "Economy",
    "exam": "Both"
   },
   {
-   "id": "dd9a8b027e1c06b7",
-   "time": "2027-01-01T07:33:47+00:00",
+   "id": "4ad22de188c2e2ba",
+   "time": "2027-01-01T20:54:32.909498+00:00",
+   "source": "DD News",
+   "title": "फर्जी आवाज से लेकर डिजिटल अरेस्ट तक, साइबर अपराध में AI का बढ़ता दुरुपयोग",
+   "url": "https://ddnews.gov.in/from-fake-voices-to-digital-arrests-the-growing-misuse-of-ai-in-cybercrime/",
+   "paper": "GS-III",
+   "topic": "Science & Tech",
+   "exam": "Both"
+  },
+  {
+   "id": "f9614a7fbeccda34",
+   "time": "2027-01-01T20:54:32.909498+00:00",
+   "source": "DD News",
+   "title": "AI से बने फर्जी फोटो और वीडियो पर लगाम लगाने की तैयारी, डिजिटल वॉटरमार्किंग और लेबलिंग पर जोर",
+   "url": "https://ddnews.gov.in/moves-underway-to-curb-ai-generated-fake-photos-and-videos-focus-placed-on-digital-watermarking-and-labeling/",
+   "paper": "GS-III",
+   "topic": "Science & Tech",
+   "exam": "Both"
+  },
+  {
+   "id": "3b133d7659876a6d",
+   "time": "2027-01-01T19:26:00+00:00",
    "source": "The Hindu",
-   "title": "New RBI rules from January 1: Key changes for bank customers and borrowers",
-   "url": "https://www.thehindu.com/business/Economy/new-rbi-rules-from-january-1-key-changes-for-bank-customers-and-borrowers/article71877827.ece",
+   "title": "Farmers demand water release from Kuppanatham dam in Tiruvannamalai for standing crops",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/farmers-demand-water-release-from-kuppanatham-dam-in-tiruvannamalai-for-standing-crops/article71880268.ece",
+   "paper": "GS-III",
+   "topic": "Agriculture",
+   "exam": "Both"
+  },
+  {
+   "id": "dcca1cdfbb0696c2",
+   "time": "2027-01-01T19:24:35+00:00",
+   "source": "The Hindu",
+   "title": "Karnataka: Tomato prices plunge, farmers struggle to recover money invested for cultivation",
+   "url": "https://www.thehindu.com/news/national/karnataka/karnataka-tomato-prices-plunge-farmers-struggle-to-recover-money-invested-for-cultivation/article71880389.ece",
+   "paper": "GS-III",
+   "topic": "Agriculture",
+   "exam": "Both"
+  },
+  {
+   "id": "0a783ce421773ce8",
+   "time": "2027-01-01T19:22:55+00:00",
+   "source": "The Hindu",
+   "title": "Telangana High Court sets norms for AI usage in administration",
+   "url": "https://www.thehindu.com/news/national/telangana/officer-passing-orders-using-ai-is-responsible-for-legality-consequences-hc/article71881214.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "efe64ea141672a5f",
+   "time": "2027-01-01T19:18:00+00:00",
+   "source": "The Hindu",
+   "title": "Tamil Nadu sees marginal dip in PE-VC investment deals, but emerging ventures attract funding",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-sees-marginal-dip-in-pe-vc-investment-deals-but-emerging-ventures-attract-funding/article71881094.ece",
    "paper": "GS-III",
    "topic": "Economy",
    "exam": "Both"
   },
   {
-   "id": "422577fbb13799f0",
-   "time": "2027-01-01T07:33:12+00:00",
+   "id": "2c34ae31ca55cdf1",
+   "time": "2027-01-01T19:03:53+00:00",
    "source": "The Hindu",
-   "title": "Devotees throng Vizianagaram temples on New Year’s Day 2027 to offer special prayers",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/devotees-throng-vizianagaram-temples-on-new-years-day-2027-to-offer-special-prayers/article71878927.ece",
-   "paper": "GS-I",
-   "topic": "Art & Culture",
+   "title": "CBI arrests three Union Bank of India officials in bribery case",
+   "url": "https://www.thehindu.com/news/international/cbi-arrests-three-union-bank-of-india-officials-in-bribery-case/article71881457.ece",
+   "paper": "GS-III",
+   "topic": "Economy",
    "exam": "Both"
   },
   {
-   "id": "10a23393cdbfcab7",
-   "time": "2027-01-01T07:23:11+00:00",
+   "id": "1ed0b01c7e5db06a",
+   "time": "2027-01-01T18:57:32+00:00",
    "source": "The Hindu",
-   "title": "The worrying lifestyle: Keralam’s NCD challenges continue despite public health efforts",
-   "url": "https://www.thehindu.com/news/national/kerala/the-worrying-lifestyle/article71870252.ece",
-   "paper": "GS-II",
-   "topic": "Health",
-   "exam": "Both"
-  },
-  {
-   "id": "10088e4885344db4",
-   "time": "2027-01-01T07:19:09+00:00",
-   "source": "The Hindu",
-   "title": "Crimes in Bapatla district fall 29.23% in 2026 while cybercrime cases rise, says SP",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/crimes-in-bapatla-district-fall-2923-in-2026-while-cybercrime-cases-rise-says-sp/article71876194.ece",
+   "title": "New bus routes in Cyberabad promise services every 12 to 30 minutes",
+   "url": "https://www.thehindu.com/news/cities/Hyderabad/new-bus-routes-in-cyberabad-promise-services-every-12-to-30-minutes/article71880397.ece",
    "paper": "GS-III",
    "topic": "Internal Security",
    "exam": "Both"
   },
   {
-   "id": "6b840c3af91fb087",
-   "time": "2027-01-01T06:43:52+00:00",
+   "id": "010967a6cb1399ae",
+   "time": "2027-01-01T18:23:01+00:00",
    "source": "The Hindu",
-   "title": "Bank holiday today: Are banks open or closed on January 1?",
-   "url": "https://www.thehindu.com/news/national/are-banks-open-or-closed-today-across-india-sbi-icici-hdfc-axis-pnb-rbi-holiday-list-january-1-2027/article71878911.ece",
-   "paper": "GS-III",
-   "topic": "Economy",
+   "title": "U.S.-Iran Islamabad MoU not a ‘dead’ pact: Pakistan",
+   "url": "https://www.thehindu.com/news/international/us-iran-islamabad-mou-not-a-dead-pact-pakistan/article71881460.ece",
+   "paper": "GS-II",
+   "topic": "International Relations",
    "exam": "Both"
   },
   {
-   "id": "31ec223e2de1cadc",
-   "time": "2027-01-01T06:35:43+00:00",
+   "id": "b647d91a0db12821",
+   "time": "2027-01-01T17:10:38+00:00",
    "source": "The Hindu",
-   "title": "Nishant Kumar doing well as Bihar Health Minister, will lead party in future: JDU chief Sanjay Jha",
-   "url": "https://www.thehindu.com/news/national/bihar/nishant-kumar-doing-well-as-bihar-health-minister-will-lead-party-in-future-jdu-chief-sanjay-jha/article71879297.ece",
+   "title": "Partnership scales up volunteer network for youth mental health",
+   "url": "https://www.thehindu.com/news/national/karnataka/partnership-scales-up-volunteer-network-for-youth-mental-health/article71881038.ece",
    "paper": "GS-II",
    "topic": "Health",
    "exam": "Both"
   },
   {
-   "id": "105f40ef4326f279",
-   "time": "2027-01-01T06:13:11+00:00",
+   "id": "1ee787731d422b09",
+   "time": "2027-01-01T16:52:23+00:00",
    "source": "The Hindu",
-   "title": "NIUM, HYDRAA sign deal to protect heritage water structures",
-   "url": "https://www.thehindu.com/news/national/telangana/nium-hydraa-sign-deal-to-protect-heritage-water-structures/article71877162.ece",
+   "title": "DGP stresses need to embrace AI to meet future challenges",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/dgp-stresses-need-to-embrace-ai-to-meet-future-challenges/article71881259.ece",
+   "paper": "GS-III",
+   "topic": "Science & Tech",
+   "exam": "Both"
+  },
+  {
+   "id": "8f39826a41d66f9f",
+   "time": "2027-01-01T16:51:42+00:00",
+   "source": "The Hindu",
+   "title": "Keralam govt. sparks controversy by marking Ayodhya temple consecration day on State calendar",
+   "url": "https://www.thehindu.com/news/national/kerala/keralam-govt-sparks-controversy-by-marking-ayodhya-temple-consecration-day-on-state-calendar/article71881122.ece",
    "paper": "GS-I",
    "topic": "Art & Culture",
+   "exam": "Both"
+  },
+  {
+   "id": "c0e8517a8ab13b1d",
+   "time": "2027-01-01T16:23:13+00:00",
+   "source": "The Hindu",
+   "title": "UGC equity rules, reservation debates gain momentum in U.P. as Assembly election approaches",
+   "url": "https://www.thehindu.com/news/national/ugc-equity-rules-reservation-debates-gain-momentum-in-up-as-assembly-election-approaches/article71880526.ece",
+   "paper": "GS-II",
+   "topic": "Education",
+   "exam": "Both"
+  },
+  {
+   "id": "dd5feaa73acdff92",
+   "time": "2027-01-01T16:02:34+00:00",
+   "source": "The Hindu",
+   "title": "Karnataka government will act against private finance companies that harass farmers: Minister",
+   "url": "https://www.thehindu.com/news/national/karnataka/karnataka-government-will-act-against-private-finance-companies-that-harass-farmers-minister/article71880660.ece",
+   "paper": "GS-III",
+   "topic": "Agriculture",
    "exam": "Both"
   },
   {
@@ -301,5 +331,5 @@
    "exam": "Both"
   }
  ],
- "updated": "2027-01-01T08:32:10.813759+00:00"
+ "updated": "2027-01-01T20:54:32.909498+00:00"
 }
