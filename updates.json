@@ -1,6 +1,96 @@
 {
  "items": [
   {
+   "id": "e61a0116b392349c",
+   "time": "2027-01-02T07:19:31+00:00",
+   "source": "The Hindu",
+   "title": "Madhya Pradesh records highest number of tiger deaths in 2026 at 65; Maharashtra, Tamil Nadu follow",
+   "url": "https://www.thehindu.com/news/national/madhya-pradesh-records-highest-number-of-tiger-deaths-in-2026-at-65-maharashtra-tamil-nadu-follow/article71875600.ece",
+   "paper": "GS-III",
+   "topic": "Environment",
+   "exam": "Both"
+  },
+  {
+   "id": "39dd2b24f5f1065c",
+   "time": "2027-01-02T07:18:35+00:00",
+   "source": "The Hindu",
+   "title": "CBI arrests three Union Bank of India officials in bribery case",
+   "url": "https://www.thehindu.com/news/national/cbi-arrests-three-union-bank-of-india-officials-in-bribery-case/article71881457.ece",
+   "paper": "GS-III",
+   "topic": "Economy",
+   "exam": "Both"
+  },
+  {
+   "id": "4f50d3128be89acc",
+   "time": "2027-01-02T06:50:11+00:00",
+   "source": "The Hindu",
+   "title": "U.S. restricts China's access to AI chips following Nvidia scandal",
+   "url": "https://www.thehindu.com/news/international/us-restricts-chinas-access-to-ai-chips-following-nvidia-scandal/article71882798.ece",
+   "paper": "GS-III",
+   "topic": "Science & Tech",
+   "exam": "Both"
+  },
+  {
+   "id": "cdf5484978c8c9da",
+   "time": "2027-01-02T06:27:45+00:00",
+   "source": "The Hindu",
+   "title": "Air India, AI Express, IndiGo international flights face disruptions due to West Asia situation",
+   "url": "https://www.thehindu.com/news/national/air-india-ai-express-indigo-international-flights-face-disruptions-due-to-west-asia-situation/article71882677.ece",
+   "paper": "GS-III",
+   "topic": "Science & Tech",
+   "exam": "Both"
+  },
+  {
+   "id": "b0d8c91a1b6cabb6",
+   "time": "2027-01-02T06:04:07+00:00",
+   "source": "The Hindu",
+   "title": "Arunachal Pradesh: ED attaches nearly ₹37-crore assets in fisheries department fund scam",
+   "url": "https://www.thehindu.com/news/national/arunachal-pradesh/arunachal-pradesh-ed-attaches-nearly-37-crore-assets-in-fisheries-department-fund-scam/article71882727.ece",
+   "paper": "GS-III",
+   "topic": "Agriculture",
+   "exam": "Both"
+  },
+  {
+   "id": "7e79ced47e49c1d7",
+   "time": "2027-01-02T05:07:30+00:00",
+   "source": "The Hindu",
+   "title": "Why is the GI amendment Bill in focus amid EU trade talks | Explained",
+   "url": "https://www.thehindu.com/business/why-is-the-gi-amendment-bill-in-focus-amid-eu-trade-talks/article71882646.ece",
+   "paper": "GS-II",
+   "topic": "Polity",
+   "exam": "Both"
+  },
+  {
+   "id": "00b2b59fd7f43e73",
+   "time": "2027-01-02T03:50:21+00:00",
+   "source": "The Hindu",
+   "title": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+   "url": "https://www.thehindu.com/sci-tech/technology/new-yorks-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours/article71882555.ece",
+   "paper": "GS-III",
+   "topic": "Science & Tech",
+   "exam": "Both"
+  },
+  {
+   "id": "053dd317abc3a560",
+   "time": "2027-01-02T00:45:43+00:00",
+   "source": "The Hindu",
+   "title": "Five taken to hospital after JetBlue plane slides off Florida runway after landing gear failure",
+   "url": "https://www.thehindu.com/news/international/five-taken-to-hospital-after-jetblue-plane-slides-off-florida-runway-after-landing-gear-failure/article71882500.ece",
+   "paper": "GS-II",
+   "topic": "Health",
+   "exam": "Both"
+  },
+  {
+   "id": "6d2d9f1980c7358b",
+   "time": "2027-01-01T22:07:16+00:00",
+   "source": "The Hindu",
+   "title": "ACB to use AI to track assets held by benamis of corrupt officials: DG",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/acb-to-use-ai-to-track-assets-held-by-benamis-of-corrupt-officials-dg/article71880360.ece",
+   "paper": "GS-III",
+   "topic": "Science & Tech",
+   "exam": "Both"
+  },
+  {
    "id": "52ee9cf6438dffe4",
    "time": "2027-01-01T20:54:32.909498+00:00",
    "source": "DD News",
@@ -58,96 +148,6 @@
    "url": "https://www.thehindu.com/news/national/telangana/officer-passing-orders-using-ai-is-responsible-for-legality-consequences-hc/article71881214.ece",
    "paper": "GS-II",
    "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "efe64ea141672a5f",
-   "time": "2027-01-01T19:18:00+00:00",
-   "source": "The Hindu",
-   "title": "Tamil Nadu sees marginal dip in PE-VC investment deals, but emerging ventures attract funding",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-sees-marginal-dip-in-pe-vc-investment-deals-but-emerging-ventures-attract-funding/article71881094.ece",
-   "paper": "GS-III",
-   "topic": "Economy",
-   "exam": "Both"
-  },
-  {
-   "id": "2c34ae31ca55cdf1",
-   "time": "2027-01-01T19:03:53+00:00",
-   "source": "The Hindu",
-   "title": "CBI arrests three Union Bank of India officials in bribery case",
-   "url": "https://www.thehindu.com/news/international/cbi-arrests-three-union-bank-of-india-officials-in-bribery-case/article71881457.ece",
-   "paper": "GS-III",
-   "topic": "Economy",
-   "exam": "Both"
-  },
-  {
-   "id": "1ed0b01c7e5db06a",
-   "time": "2027-01-01T18:57:32+00:00",
-   "source": "The Hindu",
-   "title": "New bus routes in Cyberabad promise services every 12 to 30 minutes",
-   "url": "https://www.thehindu.com/news/cities/Hyderabad/new-bus-routes-in-cyberabad-promise-services-every-12-to-30-minutes/article71880397.ece",
-   "paper": "GS-III",
-   "topic": "Internal Security",
-   "exam": "Both"
-  },
-  {
-   "id": "010967a6cb1399ae",
-   "time": "2027-01-01T18:23:01+00:00",
-   "source": "The Hindu",
-   "title": "U.S.-Iran Islamabad MoU not a ‘dead’ pact: Pakistan",
-   "url": "https://www.thehindu.com/news/international/us-iran-islamabad-mou-not-a-dead-pact-pakistan/article71881460.ece",
-   "paper": "GS-II",
-   "topic": "International Relations",
-   "exam": "Both"
-  },
-  {
-   "id": "b647d91a0db12821",
-   "time": "2027-01-01T17:10:38+00:00",
-   "source": "The Hindu",
-   "title": "Partnership scales up volunteer network for youth mental health",
-   "url": "https://www.thehindu.com/news/national/karnataka/partnership-scales-up-volunteer-network-for-youth-mental-health/article71881038.ece",
-   "paper": "GS-II",
-   "topic": "Health",
-   "exam": "Both"
-  },
-  {
-   "id": "1ee787731d422b09",
-   "time": "2027-01-01T16:52:23+00:00",
-   "source": "The Hindu",
-   "title": "DGP stresses need to embrace AI to meet future challenges",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/dgp-stresses-need-to-embrace-ai-to-meet-future-challenges/article71881259.ece",
-   "paper": "GS-III",
-   "topic": "Science & Tech",
-   "exam": "Both"
-  },
-  {
-   "id": "8f39826a41d66f9f",
-   "time": "2027-01-01T16:51:42+00:00",
-   "source": "The Hindu",
-   "title": "Keralam govt. sparks controversy by marking Ayodhya temple consecration day on State calendar",
-   "url": "https://www.thehindu.com/news/national/kerala/keralam-govt-sparks-controversy-by-marking-ayodhya-temple-consecration-day-on-state-calendar/article71881122.ece",
-   "paper": "GS-I",
-   "topic": "Art & Culture",
-   "exam": "Both"
-  },
-  {
-   "id": "c0e8517a8ab13b1d",
-   "time": "2027-01-01T16:23:13+00:00",
-   "source": "The Hindu",
-   "title": "UGC equity rules, reservation debates gain momentum in U.P. as Assembly election approaches",
-   "url": "https://www.thehindu.com/news/national/ugc-equity-rules-reservation-debates-gain-momentum-in-up-as-assembly-election-approaches/article71880526.ece",
-   "paper": "GS-II",
-   "topic": "Education",
-   "exam": "Both"
-  },
-  {
-   "id": "dd5feaa73acdff92",
-   "time": "2027-01-01T16:02:34+00:00",
-   "source": "The Hindu",
-   "title": "Karnataka government will act against private finance companies that harass farmers: Minister",
-   "url": "https://www.thehindu.com/news/national/karnataka/karnataka-government-will-act-against-private-finance-companies-that-harass-farmers-minister/article71880660.ece",
-   "paper": "GS-III",
-   "topic": "Agriculture",
    "exam": "Both"
   },
   {
@@ -299,37 +299,7 @@
    "paper": "GS-III",
    "topic": "Economy",
    "exam": "Both"
-  },
-  {
-   "id": "01d2561e9501ebc7",
-   "time": "2026-12-29T03:39:25+00:00",
-   "source": "Indian Express",
-   "title": "India news Updates, 29 December 2026: India, Nepal step up border security ahead of UP polls",
-   "url": "https://indianexpress.com/article/india/india-breaking-news-today-live-updates-29-december-2026-train-flight-delay-jaipur-child-abuse-parliament-tribal-rights-modi-rahul-gandhi-11024974/",
-   "paper": "GS-III",
-   "topic": "Internal Security",
-   "exam": "Both"
-  },
-  {
-   "id": "e349885b85ca451f",
-   "time": "2026-12-29T01:09:11+00:00",
-   "source": "Indian Express",
-   "title": "GST amendments passed: Officials’ arrest powers scrapped, offences decriminalised",
-   "url": "https://indianexpress.com/article/india/gst-amendments-passed-officials-arrest-powers-scrapped-offences-decriminalised-11024841/",
-   "paper": "GS-II",
-   "topic": "Polity",
-   "exam": "Both"
-  },
-  {
-   "id": "424cad6a41b000f7",
-   "time": "2026-12-28T23:25:26.177310+00:00",
-   "source": "DD News",
-   "title": "नव वर्ष से पहले साइबर हमलों से दहली दुनिया: FBI, CIA तक इन हमलों का शिकार, क्या हैं ARTEX, CyberStrike AI जैसे चीनी प्लेटफॉर्म, जिनसे भारत को भी है खतरा!",
-   "url": "https://ddnews.gov.in/the-world-is-reeling-from-cyberattacks-ahead-of-the-new-year-with-even-the-fbi-and-cia-falling-victim-what-are-chinese-platforms-like-artex-and-cyberstrike-ai-which-also-pose-a-threat-to-ind/",
-   "paper": "GS-III",
-   "topic": "Science & Tech",
-   "exam": "Both"
   }
  ],
- "updated": "2027-01-01T20:54:32.909498+00:00"
+ "updated": "2027-01-02T07:50:02.135690+00:00"
 }
